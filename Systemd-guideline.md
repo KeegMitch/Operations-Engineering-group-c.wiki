@@ -7,9 +7,9 @@ Starts the service
 
 Stops the service
 
-systemctl stop example.service
+```systemctl stop example.service```
 
 Prints a report on the services status
 
-systemctl status example.service
+```systemctl status example.service```
 
