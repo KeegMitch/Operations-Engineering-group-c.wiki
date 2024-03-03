@@ -29,7 +29,9 @@ ExecStart=/home/group-c/hello.sh
 `systemctl list-unit-files | grep hello.service`
 
 In this demo it should output this:
+
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/dcf41fe0-cfe0-4c07-91e9-de60bc27adb4)
+
 The "static" state means that it's not 
 
 
