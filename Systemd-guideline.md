@@ -1,4 +1,4 @@
-# How to create a .service file
+# How to create a systemd service
 
 
 Starts the service
