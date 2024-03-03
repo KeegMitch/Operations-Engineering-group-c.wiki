@@ -32,7 +32,7 @@ In this demo it should output this:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/dcf41fe0-cfe0-4c07-91e9-de60bc27adb4)
 
-The "static" state means that it's not 
+The "static" state means that it's missing an [Install] section in the file, so that means you cannot automatically enable or disable it.
 
 
 Starts the service
