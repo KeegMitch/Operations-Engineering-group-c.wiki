@@ -8,7 +8,7 @@
 ## What is an Emergency?
 
 - Server is down
-- An attack on the servers (e.g. Ddos attack)
+- An attack on the servers (e.g. ddos attack)
 
 ## What is supported?
 
