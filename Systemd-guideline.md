@@ -3,7 +3,7 @@
 
 Starts the service
 
-systemctl start example.service
+```systemctl start example.service```
 
 Stops the service
 
