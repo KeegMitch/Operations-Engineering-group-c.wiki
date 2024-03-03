@@ -56,3 +56,8 @@ Prints a report on the services status
 
 ```systemctl status hello.service```
 
+See if a service is active
+
+```systemctl is-active hello.service``` 
+
+
