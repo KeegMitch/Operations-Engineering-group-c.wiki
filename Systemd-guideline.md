@@ -1,5 +1,12 @@
 # How to create a .service file
 
+
+Starts the service
 systemctl start example.service
 
-systemctl start example.servic
+Stops the service
+systemctl stop example.service
+
+Prints a report on the services status
+systemctl status example.service
+
