@@ -60,4 +60,13 @@ See if a service is active
 
 ```systemctl is-active hello.service``` 
 
+Read all the service options
+
+```man systemd.service```
+
+Control whether service loads on boot
+
+```sudo systemctl enable hello.service```
+
+```sudo systemctl disable hello.service```
 
