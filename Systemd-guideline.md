@@ -70,3 +70,10 @@ Control whether service loads on boot
 
 ```sudo systemctl disable hello.service```
 
+See all systemd logs
+
+```sudo journalctl```
+
+Tail logs
+
+```sudo journalctl -f```
