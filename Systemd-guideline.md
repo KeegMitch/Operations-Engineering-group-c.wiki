@@ -35,9 +35,18 @@ In this demo it should output this:
 The "static" state means that it's missing an [Install] section in the file, so that means you cannot automatically enable or disable it.
 
 
-Starts the service
+4. Start the service 
 
 ```systemctl start hello.service```
+
+5. Verify that the service works
+
+```systemctl status hello.service```
+
+Your output should look like this:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/6af8808e-2cdf-497d-9150-00052a3b1539)
+
 
 Stops the service
 
