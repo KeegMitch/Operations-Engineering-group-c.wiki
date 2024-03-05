@@ -1,6 +1,6 @@
 # How to create a systemd service
 
-1. Create a shell script if needed for your service first:
+1. Create a bash script if needed for your service first:
 
 ```bash
 #!/bin/bash
