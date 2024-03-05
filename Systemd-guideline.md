@@ -47,7 +47,7 @@ Your output should look like this:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/6af8808e-2cdf-497d-9150-00052a3b1539)
 
-## Other useful systemd commands
+### Other useful systemd commands
 Stops the service
 
 ```systemctl stop hello.service```
