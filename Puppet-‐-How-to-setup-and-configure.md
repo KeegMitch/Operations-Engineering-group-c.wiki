@@ -58,7 +58,16 @@ In /etc/puppetlabs/puppet is config file puppet.conf and ssl
 
 # Install and connect an agent
 
-1. Install puppet using the command `sudo apt install puppet`
+1. Download and install the puppet agent using the following commands:
+```bash
+$ wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
+$ sudo dpkg -i puppet6-release-bionic.deb
+$ sudo apt update
+
+$ sudo apt-get install puppet-agent
+
+```
+
 2. To add a puppet agent and create the SSL key, use this command: `sudo puppet agent --server=mgmt-c --no-daemonize --verbose --onetime`
 
 Your output should look like this
