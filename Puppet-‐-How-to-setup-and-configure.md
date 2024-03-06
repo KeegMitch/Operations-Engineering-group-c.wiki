@@ -21,20 +21,25 @@ certname=mgmt-c.foo.org.nz
 5. Go inside that directory above and create the file `site.pp`
 6. Restart puppetmaster with the command, `sudo systemctl restart puppetmaster`
 
+
 Had to remove puppet/puppetserver/puppetmaster with
 
-```sudo apt remove puppet````
-
+```sudo apt remove puppet```
 
 1.
 
-```$ wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
-$ sudo dpkg -i puppet6-release-bionic.deb
-$ sudo apt update```
+```$ wget https://apt.puppetlabs.com/puppet6-release-bionic.deb```
+```$ sudo dpkg -i puppet6-release-bionic.deb```
+```$ sudo apt update```
+
+Install puppetserver
+
 
 ```sudo apt-get install puppetserver```
 
+
 Start Server
+
 
 ```sudo systemctl start puppetserver```
 
