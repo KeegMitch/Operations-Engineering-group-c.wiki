@@ -21,6 +21,8 @@ The puppetserver version used here is 6.20.0
 [main]
 certname=mgmt-c.foo.org.nz
 ```
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/ad191339-4205-444b-92fd-d6756df0a4a7)
+
 4. Create this directory: `mkdir /etc/puppet/code/environments/production/manifests/`
 
 
