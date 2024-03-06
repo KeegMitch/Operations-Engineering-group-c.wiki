@@ -17,8 +17,15 @@ certname=mgmt-c.foo.org.nz
 ```
 4. Create this directory: `mkdir /etc/puppet/code/environments/production/manifests/`
 5. Go inside that directory above and create the file `site.pp`
-6. Restart puppetmaster with the command, `sudo systemctl restart puppetserver`
+6. Restart puppetmaster with the command, `sudo systemctl restart puppetmaster`
 
 
 
 # Install and connect an agent
+
+1. Install puppet using the command `sudo apt install puppet`
+2. To add a puppet agent and create the SSL key, use this command: `sudo puppet agent --server=mgmt-c --no-daemonize --verbose --onetime`
+
+Your output should look like this
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/7c92c1a7-1d57-4743-95c6-a29923ed90ea)
+
