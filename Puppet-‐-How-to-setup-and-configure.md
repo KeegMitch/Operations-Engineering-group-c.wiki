@@ -69,6 +69,7 @@ $ sudo apt-get install puppet-agent
 ```
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/01ab8b84-b41c-44a3-a1a7-482421d1a196)
 
+- Start the puppet agent: `sudo /opt/puppetlabs/bin/puppet resource service puppet ensure=running enable=true`
 
 2. To add a puppet agent and create the SSL key, use this command: `sudo puppet agent --server=mgmt-c --no-daemonize --verbose --onetime`
 
