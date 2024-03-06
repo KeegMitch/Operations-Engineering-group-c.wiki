@@ -72,10 +72,6 @@ $ sudo apt-get install puppet-agent
 
 - Start the puppet agent: `sudo /opt/puppetlabs/bin/puppet resource service puppet ensure=running enable=true`
 
-2. To add a puppet agent and create the SSL key, use this command: `sudo puppet agent --server=mgmt-c --no-daemonize --verbose --onetime`
-
-Your output should look like this
-
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/7c92c1a7-1d57-4743-95c6-a29923ed90ea)
+2. Connect the puppet agent
 
 Reference: https://www.bogotobogo.com/DevOps/Puppet/Puppet6-Install-on-Ubuntu18.0.4.php 
