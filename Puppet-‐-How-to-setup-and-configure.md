@@ -4,6 +4,11 @@
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c210d68e-8539-4510-9f39-b4f8c7e5a0bd)
 
+The puppetserver version used here is 6.20.0
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c92b5d2a-0888-4cdc-8882-e0fa53f20551)
+
+
 
 1. Install puppetmaster: `sudo apt-get install puppetmaster`
 
