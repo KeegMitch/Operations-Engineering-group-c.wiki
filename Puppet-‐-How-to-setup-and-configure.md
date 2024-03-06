@@ -76,4 +76,6 @@ $ sudo apt-get install puppet-agent
 
 2. Connect the puppet agent
 
-Reference: https://www.bogotobogo.com/DevOps/Puppet/Puppet6-Install-on-Ubuntu18.0.4.php 
+References: https://www.bogotobogo.com/DevOps/Puppet/Puppet6-Install-on-Ubuntu18.0.4.php 
+
+https://www.puppet.com/docs/puppet/6/install_agents#adding_executables_to_your_path 
