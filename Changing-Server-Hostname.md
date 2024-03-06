@@ -1,4 +1,4 @@
-# How to change your server hostname on Ubuntu 20.04
+# How to change your server hostname on Ubuntu 18.04 LTS
 
 1. Go to the hostname file here, `sudo nano /etc/hostname` if using nano editor, if using vim `sudo vim /etc/hostname`
 2. If there is any occurence to your old hostname for example if your hostname is "labvm-3" , edit the hosts file, `sudo nano /etc/hosts` or `sudo vim /etc/hosts`
