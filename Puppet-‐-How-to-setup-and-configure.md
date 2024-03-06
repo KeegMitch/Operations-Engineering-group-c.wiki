@@ -74,7 +74,12 @@ $ sudo apt-get install puppet-agent
 
 - Start the puppet agent: `sudo /opt/puppetlabs/bin/puppet resource service puppet ensure=running enable=true`
 
-2. Connect the puppet agent
+2. To connect the puppet agent, first configure your environment PATH to access the puppet commands, otherwise you'll get a puppet command not found error.
+
+`source /etc/profile.d/puppet-agent.sh`
+`export PATH=/opt/puppetlabs/bin:$PATH`
+
+3. 
 
 References: https://www.bogotobogo.com/DevOps/Puppet/Puppet6-Install-on-Ubuntu18.0.4.php 
 
