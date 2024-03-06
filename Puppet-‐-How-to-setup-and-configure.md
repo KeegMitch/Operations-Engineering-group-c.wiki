@@ -48,6 +48,7 @@ To check if the puppetserver is running
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/e88e36c5-c51a-403e-8b8c-b5552c8e8123)
 
 
+In /etc/puppetlabs/puppet is config file puppet.conf and ssl
 
 
 # Install and connect an agent
