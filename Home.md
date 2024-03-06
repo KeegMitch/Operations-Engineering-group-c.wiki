@@ -4,6 +4,6 @@
 
 - [Policies](Policies)
 - [Systemd guideline](Systemd-guideline)
-- [Puppet](Puppet-How-to-setup-and-configure)
+- [Puppet](Puppet-‐-How-to-setup-and-configure)
 
 
