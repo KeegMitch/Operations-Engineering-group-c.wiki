@@ -1,6 +1,7 @@
 # Set up puppetmaster on the management server
 
 Note: The Puppet version we used in this example is 5.4.0
+
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c210d68e-8539-4510-9f39-b4f8c7e5a0bd)
 
 
