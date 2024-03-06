@@ -2,7 +2,8 @@
 
 ## Quick Links for our pages:
 
-- [Policies](Policies.md)
-- [Systemd guideline](Systemd-guideline.md)
-- [Puppet](Puppet-‐-How-to-setup-and-configure.md)
+- [Policies](Policies)
+- [Systemd guideline](Systemd-guideline)
+- [Puppet](Puppet-How-to-setup-and-configure)
+
 
