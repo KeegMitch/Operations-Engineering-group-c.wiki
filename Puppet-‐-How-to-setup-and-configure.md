@@ -89,16 +89,14 @@ $ sudo systemctl start puppet
 ```
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/01ab8b84-b41c-44a3-a1a7-482421d1a196)
 
-2. Start the puppet agent: `sudo /opt/puppetlabs/bin/puppet resource service puppet ensure=running enable=true`
+2. Configure the puppet agent server using this command: `sudo nano /etc/puppetlabs/puppet/puppet.conf` (you can't use vim on the db server as it's uninstalled)
 
-3. Configure the puppet agent server using this command: `sudo nano /etc/puppetlabs/puppet/puppet.conf` (you can't use vim on the db server as it's uninstalled)
-
-4. In the nano editor, add this to the end of the file:
+3. In the nano editor, add this to the end of the file:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c8045014-e3d7-4755-8944-9e013691232a)
 
-5. Restart the puppet server: `sudo systemctl restart puppet`
-6. Before checking the connection, go into the hosts file on the db server and enter the private ip address and the new dns hostname using the nano editor: `sudo nano /etc/hosts`
+4. Restart the puppet server: `sudo systemctl restart puppet`
+5. Before checking the connection, go into the hosts file on the db server and enter the private ip address and the new dns hostname using the nano editor: `sudo nano /etc/hosts`
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/e4aa1be2-8446-4d80-8b57-1412bc05f9ea)
 
@@ -109,15 +107,15 @@ Test this connection by using the telnet command: `telnet mgmt-c.foo.org.nz 8140
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/404f6a9b-892a-4aa6-b29d-c6c24138fa63)
 
 
-7. Check that the connection is successful: `puppet agent --server=mgmt-c.foo.org.nz --no-daemonize --verbose --onetime`
+6. Check that the connection is successful: `puppet agent --server=mgmt-c.foo.org.nz --no-daemonize --verbose --onetime`
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/55e64436-9fa8-42b4-8730-9b5c5e4ffafe)
 
-8. Now sign the agent certificate from the management server: `sudo /opt/puppetlabs/bin/puppetserver ca sign --certname db-c.njusv4n2ftievljhy1xwugac1h.px.internal.cloudapp.net`, then restart puppetserver
+7. Now sign the agent certificate from the management server: `sudo /opt/puppetlabs/bin/puppetserver ca sign --certname db-c.njusv4n2ftievljhy1xwugac1h.px.internal.cloudapp.net`, then restart puppetserver
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/265db49e-5ddb-4100-9cc9-e35f356cf6df)
 
-9. `puppet agent --test`
+8. `puppet agent --test`
 
 References: https://www.bogotobogo.com/DevOps/Puppet/Puppet6-Install-on-Ubuntu18.0.4.php 
 
