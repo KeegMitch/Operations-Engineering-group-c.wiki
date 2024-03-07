@@ -89,12 +89,7 @@ $ sudo systemctl start puppet
 ```
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/01ab8b84-b41c-44a3-a1a7-482421d1a196)
 
-- Start the puppet agent: `sudo /opt/puppetlabs/bin/puppet resource service puppet ensure=running enable=true`
-
-2. To connect the puppet agent, first configure your environment PATH to access the puppet commands
-
-`source /etc/profile.d/puppet-agent.sh`
-
+2. Start the puppet agent: `sudo /opt/puppetlabs/bin/puppet resource service puppet ensure=running enable=true`
 
 3. Configure the puppet agent server using this command: `sudo nano /etc/puppetlabs/puppet/puppet.conf` (you can't use vim on the db server as it's uninstalled)
 
