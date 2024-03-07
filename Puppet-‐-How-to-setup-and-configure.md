@@ -23,7 +23,12 @@ certname=mgmt-c.foo.org.nz
 ```
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/ad191339-4205-444b-92fd-d6756df0a4a7)
 
-4. Create this directory: `sudo mkdir /etc/puppet/code/environments/production/manifests`
+4. Generate an ssl certificate for it: 
+`sudo /opt/puppetlabs/bin/puppetserver ca generate --certname mgmt-c.foo.org.nz`
+
+
+
+Create this directory: `sudo mkdir /etc/puppet/code/environments/production/manifests`
 
 
 5. Go inside that directory above and create the file `site.pp`
