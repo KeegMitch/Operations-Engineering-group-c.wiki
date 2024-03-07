@@ -30,11 +30,12 @@ To check if the puppetserver is running
 
 5. Before you do the next step, go to `sudo vim /etc/hosts`, and add the private ip address of the mgmt server (on the mgmt server itself) and the new dns name:  
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/36722207-fee5-4c0d-b36e-c25bce504af5)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/fa9d6a01-5a99-4243-971a-fbf26d2ca46e)
+
 
 Restart the puppetserver: `sudo systemctl restart puppetserver`
 
-Test this connection by using the telnet command: `telnet db-c.foo.org.nz 8140`
+Test this connection by using the telnet command: `telnet puppet 8140`
 
 
 
