@@ -78,13 +78,13 @@ sudo touch site.pp
 
 1. Download, install, and start the puppet agent service using the following commands:
 ```bash
-$ wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
-$ sudo dpkg -i puppet6-release-bionic.deb
-$ sudo apt update
+wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
+sudo dpkg -i puppet6-release-bionic.deb
+sudo apt update
 
-$ sudo apt-get install puppet-agent
-$ export PATH=/opt/puppetlabs/bin:$PATH
-$ sudo systemctl start puppet
+sudo apt-get install puppet-agent
+export PATH=/opt/puppetlabs/bin:$PATH
+sudo systemctl start puppet
 
 ```
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/01ab8b84-b41c-44a3-a1a7-482421d1a196)
