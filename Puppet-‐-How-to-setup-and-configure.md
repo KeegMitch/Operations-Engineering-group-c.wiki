@@ -111,9 +111,13 @@ Test this connection by using the telnet command: `telnet mgmt-c.foo.org.nz 8140
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/404f6a9b-892a-4aa6-b29d-c6c24138fa63)
 
 
-7. Check that the connection is successful: `puppet agent --server=mgmt-c --no-daemonize --verbose --onetime`
+7. Check that the connection is successful: `puppet agent --server=mgmt-c.foo.org.nz --no-daemonize --verbose --onetime`
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/55e64436-9fa8-42b4-8730-9b5c5e4ffafe)
 
+8. Now sign the agent certificate from the management server: `sudo /opt/puppetlabs/bin/puppetserver ca sign --certname db-c.njusv4n2ftievljhy1xwugac1h.px.internal.cloudapp.net`, then restart puppetserver
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/265db49e-5ddb-4100-9cc9-e35f356cf6df)
 
 References: https://www.bogotobogo.com/DevOps/Puppet/Puppet6-Install-on-Ubuntu18.0.4.php 
 
