@@ -76,12 +76,19 @@ $ sudo systemctl start puppet
 
 - Start the puppet agent: `sudo /opt/puppetlabs/bin/puppet resource service puppet ensure=running enable=true`
 
-2. To connect the puppet agent, first configure your environment PATH to access the puppet commands, otherwise you'll get a puppet command not found error.
+2. To connect the puppet agent, first configure your environment PATH to access the puppet commands
 
 `source /etc/profile.d/puppet-agent.sh`
 
 
-3. 
+3. Configure the puppet agent server using this command: `sudo nano /etc/puppetlabs/puppet/puppet.conf` (you can't use vim on the db server as it's uninstalled)
+
+4. In the nano editor, add this to the end of the file:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c8045014-e3d7-4755-8944-9e013691232a)
+
+
+
 
 References: https://www.bogotobogo.com/DevOps/Puppet/Puppet6-Install-on-Ubuntu18.0.4.php 
 
