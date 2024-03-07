@@ -115,7 +115,7 @@ Test this connection by using the telnet command: `telnet mgmt-c.foo.org.nz 8140
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/265db49e-5ddb-4100-9cc9-e35f356cf6df)
 
-8. `puppet agent --test`
+8. `puppet ssl bootstrap`
 
 References: https://www.bogotobogo.com/DevOps/Puppet/Puppet6-Install-on-Ubuntu18.0.4.php 
 
