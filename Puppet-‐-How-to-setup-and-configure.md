@@ -76,7 +76,7 @@ sudo touch site.pp
 **Make sure any version of puppet that exists is uninstalled and removed in the db server as well as it will conflict any version you're using.**
  If you need to do this , use this command: ```sudo apt remove puppet```, you may need to do `sudo apt autoremove` as well
 
-1. Download and install the puppet agent using the following commands:
+1. Download, install, and start the puppet agent service using the following commands:
 ```bash
 $ wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
 $ sudo dpkg -i puppet6-release-bionic.deb
