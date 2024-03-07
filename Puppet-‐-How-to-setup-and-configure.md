@@ -87,7 +87,9 @@ $ sudo systemctl start puppet
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c8045014-e3d7-4755-8944-9e013691232a)
 
+5. Restart the puppet server: `sudo systemctl restart puppet`
 
+6. Check that the connection is successful
 
 
 References: https://www.bogotobogo.com/DevOps/Puppet/Puppet6-Install-on-Ubuntu18.0.4.php 
