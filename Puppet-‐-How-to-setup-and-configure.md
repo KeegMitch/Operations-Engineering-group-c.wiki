@@ -10,7 +10,7 @@ The puppetserver version used here is 6.20.0
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c92b5d2a-0888-4cdc-8882-e0fa53f20551)
 
 **Make sure any version of puppet that exists is uninstalled and removed as it will conflict any version you're using.**
- If you need to do this , use this command: ```sudo apt remove puppet```, you may need to do `sudo apt autoremove` as well
+ If you need to do this , use this command: `sudo apt remove puppet`/`sudo apt remove puppetserver`, you may need to do `sudo apt autoremove` as well
 
 1. Download the puppet version 6.2: 
 ```
