@@ -68,6 +68,8 @@ $ sudo dpkg -i puppet6-release-bionic.deb
 $ sudo apt update
 
 $ sudo apt-get install puppet-agent
+$ export PATH=/opt/puppetlabs/bin:$PATH
+$ sudo systemctl start puppet
 
 ```
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/01ab8b84-b41c-44a3-a1a7-482421d1a196)
@@ -77,7 +79,7 @@ $ sudo apt-get install puppet-agent
 2. To connect the puppet agent, first configure your environment PATH to access the puppet commands, otherwise you'll get a puppet command not found error.
 
 `source /etc/profile.d/puppet-agent.sh`
-`export PATH=/opt/puppetlabs/bin:$PATH`
+
 
 3. 
 
