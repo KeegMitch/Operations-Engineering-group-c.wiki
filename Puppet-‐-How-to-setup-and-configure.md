@@ -113,7 +113,7 @@ Test this connection by using the telnet command: `telnet mgmt-c.foo.org.nz 8140
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/55e64436-9fa8-42b4-8730-9b5c5e4ffafe)
 
-7. Now sign the agent certificate from the management server: `sudo /opt/puppetlabs/bin/puppetserver ca sign --certname db-c.njusv4n2ftievljhy1xwugac1h.px.internal.cloudapp.net`, then restart puppetserver
+7. Now sign the agent certificate from the management server: `sudo /opt/puppetlabs/bin/puppetserver ca sign --certname db-c.foo.org.nz`, then restart puppetserver
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/265db49e-5ddb-4100-9cc9-e35f356cf6df)
 
