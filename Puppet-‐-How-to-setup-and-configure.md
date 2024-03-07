@@ -9,13 +9,26 @@ The puppetserver version used here is 6.20.0
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c92b5d2a-0888-4cdc-8882-e0fa53f20551)
 
+**Make sure any version of puppet that exists is uninstalled and removed as it will conflict any version you're using.**
+ If you need to do this , use this command: ```sudo apt remove puppet```, you may need to do `sudo apt autoremove` as well
 
+1. Download the puppet version 6.2: 
+```
+sudo wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
+sudo dpkg -i puppet6-release-bionic.deb
+sudo apt update
+```
+2. Install puppetserver: `sudo apt-get install puppetserver`
 
-1. Install puppetmaster: `sudo apt-get install puppetmaster`
+3. Start the puppertserver service: `sudo systemctl start puppetserver`
 
-2. To configure your hostname, you need to edit the puppet config file, use the command: `sudo vim /etc/puppetlabs/puppet/puppet.conf`
+To check if the puppetserver is running 
 
-3. Change the _`certname`_ part in the main section to this:
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/e88e36c5-c51a-403e-8b8c-b5552c8e8123)
+
+4. Export the path of puppetserver to access the puppet.conf: `export PATH=/opt/puppetlabs/bin:$PATH`, puppet.conf is found at `/etc/puppetlabs/puppet`
+
+5. Edit the puppet.conf file in the directory above, Change the _`certname`_ part in the the end of the puppet.conf to this:
 
 ```
 [main]
@@ -23,45 +36,27 @@ certname=mgmt-c.foo.org.nz
 ```
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/ad191339-4205-444b-92fd-d6756df0a4a7)
 
-4. Generate an ssl certificate for it: 
-`sudo /opt/puppetlabs/bin/puppetserver ca generate --certname mgmt-c.foo.org.nz`
+
+6. Create this directory: `sudo mkdir /etc/puppet/code/environments/production/manifests`
+```
+cd /etc/puppet
+sudo mkdir code
+cd code
+sudo mkdir environments
+cd environments
+sudo mkdir production
+cd production
+sudo mkdir manifests
+cd manifests
+sudo touch site.pp
+```
+
+
+7. Go inside that directory above and create the file `site.pp`
+8. Restart puppetmaster with the command, `sudo systemctl restart puppetmaster`
 
 
 
-Create this directory: `sudo mkdir /etc/puppet/code/environments/production/manifests`
-
-
-5. Go inside that directory above and create the file `site.pp`
-6. Restart puppetmaster with the command, `sudo systemctl restart puppetmaster`
-
-
-Had to remove puppet/puppetserver/puppetmaster with
-
-```sudo apt remove puppet```
-
-1.
-
-```$ wget https://apt.puppetlabs.com/puppet6-release-bionic.deb```
-```$ sudo dpkg -i puppet6-release-bionic.deb```
-```$ sudo apt update```
-
-Install puppetserver
-
-
-```sudo apt-get install puppetserver```
-
-
-Start Server
-
-
-```sudo systemctl start puppetserver```
-
-To check if the puppetserver is running 
-
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/e88e36c5-c51a-403e-8b8c-b5552c8e8123)
-
-
-In /etc/puppetlabs/puppet is config file puppet.conf and ssl
 
 
 # Install and connect an agent
