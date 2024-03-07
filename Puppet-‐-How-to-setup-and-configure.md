@@ -28,9 +28,9 @@ To check if the puppetserver is running
 
 4. Export the path of puppetserver to access the puppet.conf: `export PATH=/opt/puppetlabs/bin:$PATH`, puppet.conf is found at `/etc/puppetlabs/puppet`
 
-5. Before you do the next step, go to `sudo vim /etc/hosts`, and add the private ip address of the db server and the new dns name (this example is tested on the db server):  
+5. Before you do the next step, go to `sudo vim /etc/hosts`, and add the private ip address of the mgmt server (on the mgmt server itself) and the new dns name:  
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/43f13455-33d1-4537-b00c-b10fa7cc1f7e)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/36722207-fee5-4c0d-b36e-c25bce504af5)
 
 Restart the puppetserver: `sudo systemctl restart puppetserver`
 
