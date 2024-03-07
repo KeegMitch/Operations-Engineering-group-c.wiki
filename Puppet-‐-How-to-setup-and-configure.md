@@ -28,7 +28,9 @@ To check if the puppetserver is running
 
 4. Export the path of puppetserver to access the puppet.conf: `export PATH=/opt/puppetlabs/bin:$PATH`, puppet.conf is found at `/etc/puppetlabs/puppet`
 
-5. Edit the puppet.conf file in the directory above, Change the _`certname`_ part in the the end of the puppet.conf to this:
+5. Before you do the next step, go to `sudo vim /etc/hosts`, and add the private ip address and the new dns name:  
+
+6. Edit the puppet.conf file in the directory above, Change the _`certname`_ part in the the end of the puppet.conf to this:
 
 ```
 [main]
@@ -37,7 +39,7 @@ certname=mgmt-c.foo.org.nz
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/bbaaa890-45fa-483b-bace-46c134db058d)
 
 
-6. Create this directory: `sudo mkdir /etc/puppet/code/environments/production/manifests`
+7. Create this directory: `sudo mkdir /etc/puppet/code/environments/production/manifests`
 ```
 cd /etc/puppet
 sudo mkdir code
@@ -52,8 +54,8 @@ sudo touch site.pp
 ```
 
 
-7. Go inside that directory above and create the file `site.pp`
-8. Restart puppetmaster with the command, `sudo systemctl restart puppetmaster`
+8. Go inside that directory above and create the file `site.pp`
+9. Restart puppetmaster with the command, `sudo systemctl restart puppetmaster`
 
 
 
@@ -88,8 +90,12 @@ $ sudo systemctl start puppet
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c8045014-e3d7-4755-8944-9e013691232a)
 
 5. Restart the puppet server: `sudo systemctl restart puppet`
+6. Before checking the connection, go into the hosts file on the db server and enter the private ip address and the new dns hostname using the nano editor: `sudo nano /etc/hosts`
 
-6. Check that the connection is successful
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/e4aa1be2-8446-4d80-8b57-1412bc05f9ea)
+
+7. Check that the connection is successful: `puppet agent --test`
+
 
 
 References: https://www.bogotobogo.com/DevOps/Puppet/Puppet6-Install-on-Ubuntu18.0.4.php 
