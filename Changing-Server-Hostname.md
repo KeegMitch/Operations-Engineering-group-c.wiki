@@ -6,4 +6,11 @@
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/f95bafe0-a6f1-4527-bd8e-d5846fabac64)
 
+4. Make sure you ping the hostname and the private IP address to make sure you can connect to the other servers:
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/36382ef0-97e6-46ff-a9f6-ef8d5d884dfe)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/675fe3e9-c981-4e13-aea4-ae3f05a58ba6)
+
 
