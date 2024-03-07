@@ -35,9 +35,9 @@ To check if the puppetserver is running
 
 Restart the puppetserver: `sudo systemctl restart puppetserver`
 
-Test this connection by using the telnet command: `telnet puppet 8140`
+Test this connection by using the telnet command: `telnet puppet 8140`, if successful it should have this output:
 
-
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/ec59afe7-1db6-4f3a-9593-d76497cc0c4f)
 
 
 6. Edit the puppet.conf file in the directory above, Change the _`certname`_ part in the the end of the puppet.conf to this:
