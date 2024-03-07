@@ -28,9 +28,13 @@ To check if the puppetserver is running
 
 4. Export the path of puppetserver to access the puppet.conf: `export PATH=/opt/puppetlabs/bin:$PATH`, puppet.conf is found at `/etc/puppetlabs/puppet`
 
-5. Before you do the next step, go to `sudo vim /etc/hosts`, and add the private ip address of the db server and the new dns name:  
+5. Before you do the next step, go to `sudo vim /etc/hosts`, and add the private ip address of the db server and the new dns name (this example is tested on the db server):  
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/f95ff40b-47ac-4f1d-96c6-dbd5ac356d99)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/43f13455-33d1-4537-b00c-b10fa7cc1f7e)
+
+Restart the puppetserver: `sudo systemctl restart puppetserver`
+
+Test this connection by using the telnet command: `telnet db-c.foo.org.nz 8140`
 
 
 
@@ -98,6 +102,8 @@ $ sudo systemctl start puppet
 6. Before checking the connection, go into the hosts file on the db server and enter the private ip address and the new dns hostname using the nano editor: `sudo nano /etc/hosts`
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/e4aa1be2-8446-4d80-8b57-1412bc05f9ea)
+
+Restart the puppet agent: `sudo systemctl restart puppet`
 
 Test this connection by using the telnet command: `telnet mgmt-c.foo.org.nz 8140`
 
