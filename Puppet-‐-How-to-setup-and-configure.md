@@ -28,7 +28,10 @@ To check if the puppetserver is running
 
 4. Export the path of puppetserver to access the puppet.conf: `export PATH=/opt/puppetlabs/bin:$PATH`, puppet.conf is found at `/etc/puppetlabs/puppet`
 
-5. Before you do the next step, go to `sudo vim /etc/hosts`, and add the private ip address and the new dns name:  
+5. Before you do the next step, go to `sudo vim /etc/hosts`, and add the private ip address of the db server and the new dns name:  
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/f95ff40b-47ac-4f1d-96c6-dbd5ac356d99)
+
 
 6. Edit the puppet.conf file in the directory above, Change the _`certname`_ part in the the end of the puppet.conf to this:
 
