@@ -33,6 +33,8 @@ To check if the puppetserver is running
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/f95ff40b-47ac-4f1d-96c6-dbd5ac356d99)
 
 
+
+
 6. Edit the puppet.conf file in the directory above, Change the _`certname`_ part in the the end of the puppet.conf to this:
 
 ```
@@ -96,6 +98,11 @@ $ sudo systemctl start puppet
 6. Before checking the connection, go into the hosts file on the db server and enter the private ip address and the new dns hostname using the nano editor: `sudo nano /etc/hosts`
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/e4aa1be2-8446-4d80-8b57-1412bc05f9ea)
+
+Test this connection by using the telnet command: `telnet mgmt-c.foo.org.nz 8140`
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/404f6a9b-892a-4aa6-b29d-c6c24138fa63)
+
 
 7. Check that the connection is successful: `puppet agent --test`
 
