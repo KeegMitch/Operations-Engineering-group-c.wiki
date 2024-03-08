@@ -9,3 +9,4 @@
 Strictly following inmstructions labelled in the Puppet Server Documentation
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/ba14bb96-99de-4777-b821-b582f61457f5)
 
+also can't get this working currently: `puppetserver ca setup`
