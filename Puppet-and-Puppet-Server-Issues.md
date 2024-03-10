@@ -36,3 +36,43 @@ Solution to above screenshot: `sudo apt remove --purge puppet-master`
 User this command to get rid of puppet and puppetserver
 
 ```sudo apt-get purge puppet-agent puppetserver```
+
+puppetserver ca list gave this
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/50ecf0e0-69fe-4c7e-b587-8984bbe77a9e)
+
+
+So I used this command
+
+```sudo cp /etc/puppetlabs/puppet/ssl/certs/mgmt-c.njusv4n2ftievljhy1xwugac1h.px.internal.cloudapp.net.pem /home/group-c/.puppetlabs/etc/puppet/ssl/certs/```
+
+
+Then is gave this
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/e8db40f9-1ba0-4c60-a7dd-0e6b26e78a9e)
+
+
+Used this command
+
+```sudo cp /etc/puppetlabs/puppet/ssl/private_keys/mgmt-c.njusv4n2ftievljhy1xwugac1h.px.internal.cloudapp.net.pem /home/group-c/.puppetlabs/etc/puppet/ssl/private_keys/```
+
+
+Then it gave this
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/a563b8c5-7fa0-4588-87b3-9a5fffd5fe53)
+
+
+SO used these commands
+
+```sudo chown group-c: /home/group-c/.puppetlabs/etc/puppet/ssl/private_keys/mgmt-c.njusv4n2ftievljhy1xwugac1h.px.internal.cloudapp.net.pem```
+
+
+```sudo chmod 400 /home/group-c/.puppetlabs/etc/puppet/ssl/private_keys/mgmt-c.njusv4n2ftievljhy1xwugac1h.px.internal.cloudapp.net.pem```
+
+Which led to this
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/b29cb25d-3eef-403f-9954-a1cb565858ae)
+
+
+
+
