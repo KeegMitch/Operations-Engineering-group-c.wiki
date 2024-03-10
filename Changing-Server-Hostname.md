@@ -44,11 +44,28 @@ In DB server:
 
 
 
-4. `nslookup` to exactly that url 
+4. Testing that the servers can communicate with each other
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/20414a37-e24c-44e6-a291-91d4bb2a9ab0)
+`ping`: Note that only the private addresses work and not public, but the hostnames work
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/36cf1f7a-bc38-4cee-9cb6-a9b8da0b1164)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/4afac7dc-1b69-4e5a-8c8f-76867cb16222)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/47ead7d2-ed58-47d6-8759-208ccf41391f)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/7631b34f-c6d9-4239-8ac7-e16add7016e3)
+
+
+
+
+`nslookup`
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/74e4c433-c9c7-4ed3-9627-075587fa817d)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/17e4af74-846b-4f8b-9a5e-fb7e4d559c24)
+
+
+
+
 
 
 
