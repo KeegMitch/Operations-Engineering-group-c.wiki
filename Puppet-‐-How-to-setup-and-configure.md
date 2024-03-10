@@ -120,10 +120,25 @@ Sign the certificate for the database server in the `mgmt` server
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/265db49e-5ddb-4100-9cc9-e35f356cf6df)
 
 
+## Add a node to site.pp
 
-References: https://www.bogotobogo.com/DevOps/Puppet/Puppet6-Install-on-Ubuntu18.0.4.php 
+Path is: `/etc/puppet/code/environments/production/manifests/site.pp`
 
-https://www.puppet.com/docs/puppet/6/install_agents#adding_executables_to_your_path 
+
+```
+node 'db-x.foo.org.nz' {
+package { 'vim': ensure => present }
+}
+```
+
+
+
+
+### References: 
+
+- https://www.bogotobogo.com/DevOps/Puppet/Puppet6-Install-on-Ubuntu18.0.4.php 
+
+- https://www.puppet.com/docs/puppet/6/install_agents#adding_executables_to_your_path 
 
 
 
