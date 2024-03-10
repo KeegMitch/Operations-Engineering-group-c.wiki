@@ -108,7 +108,7 @@ Restart the puppet agent: `sudo systemctl restart puppet`
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/55e64436-9fa8-42b4-8730-9b5c5e4ffafe)
 
 
-Sign the certificate for the database server
+Sign the certificate for the database server in the `mgmt` server
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/265db49e-5ddb-4100-9cc9-e35f356cf6df)
 
