@@ -14,3 +14,16 @@
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/675fe3e9-c981-4e13-aea4-ae3f05a58ba6)
 
 
+## Changing the DNS domain to foo.op.ac.nz
+
+
+1. Double check the `nslookup` command to see what the current domain name is:
+
+From DB server to MGMT server:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/b0464d15-ff17-45bf-bf54-ac7056da54bb)
+
+
+
+
+
