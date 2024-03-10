@@ -27,23 +27,20 @@ To check if the puppetserver is running
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/e88e36c5-c51a-403e-8b8c-b5552c8e8123)
 
-4. Export the path of puppetserver to access the puppet.conf: `export PATH=/opt/puppetlabs/bin:$PATH`, puppet.conf is found at `/etc/puppetlabs/puppet`
+Export the path of puppetserver to access the puppet.conf: `export PATH=/opt/puppetlabs/bin:$PATH`, puppet.conf is found at `/etc/puppetlabs/puppet`
 
-5. Before you do the next step, go to `sudo vim /etc/hosts`, and add the private ip addresses  of both the mgmt and db server (on the mgmt server itself) and the new dns name:  
+4. Before you go to the config, go to `sudo vim /etc/hosts`, and add the private ip addresses  of both the mgmt and db server (on the mgmt server itself) and the new dns name:  
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/9a2d5659-ec21-4f41-9492-a4065c4e812c)
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8fc67a81-56d6-4415-a346-caad416d1ef3)
 
-Restart the puppetserver: `sudo systemctl restart puppetserver`
+5. Restart the puppetserver: `sudo systemctl restart puppetserver`
 
-Test this connection by using the telnet command: `telnet puppet 8140`, if successful it should have this output:
-
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/ec59afe7-1db6-4f3a-9593-d76497cc0c4f)
 
 ## Config
 
-6. Edit the puppet.conf file in the directory above, Change the _`certname`_ part in the the end of the puppet.conf to this:
+1. Edit the puppet.conf file in the directory above, Change the _`certname`_ part in the the end of the puppet.conf to this:
 
 ```
 [main]
