@@ -18,6 +18,9 @@ There appears to be two puppet.conf files, one in `/etc/puppet/puppet.conf` , wh
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/00e15b9c-1644-410d-83c7-2a88f8d319c5)
 
+on the mgmt server:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/80e49778-7048-4a4b-954e-373ad6374e78)
 
 
 
