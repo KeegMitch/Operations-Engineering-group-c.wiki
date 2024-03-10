@@ -22,6 +22,13 @@
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/a193974f-e7df-4435-bc20-9e5c33b762a2)
 
+3. `nslookup` to exactly that url 
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/20414a37-e24c-44e6-a291-91d4bb2a9ab0)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/36cf1f7a-bc38-4cee-9cb6-a9b8da0b1164)
+
+
 
 
 
