@@ -102,10 +102,6 @@ sudo systemctl start puppet
 
 Restart the puppet agent: `sudo systemctl restart puppet`
 
-Test this connection by using the telnet command: `telnet mgmt-c.foo.org.nz 8140`
-
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/404f6a9b-892a-4aa6-b29d-c6c24138fa63)
-
 
 6. Check that the connection is successful: `puppet agent --server=mgmt-c.foo.org.nz --no-daemonize --verbose --onetime`
 
