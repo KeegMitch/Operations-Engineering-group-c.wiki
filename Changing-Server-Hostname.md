@@ -16,19 +16,13 @@
 
 ## Changing the DNS domain to foo.op.ac.nz
 
-When an SSL certificate is generated with puppet, it uses the FQDN (Fully Qualified Domain Name) as the default hostname. Based on the instructions of configuring Puppet, we want the domain name to be changed to `mgmt-c.foo.op.ac.nz` and `db-c.foo.op.ac.nz`
+1. Go on to the hosts file: `sudo vim /etc/hosts`
 
-1. Double check the `nslookup` command to see what the current domain name is:
+2. Add the DNS domain into the IP address so that it's recognised by other servers, make sure you do this on all servers:
 
-From DB server to MGMT server:
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/a193974f-e7df-4435-bc20-9e5c33b762a2)
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/b0464d15-ff17-45bf-bf54-ac7056da54bb)
 
-From MGMT server to DB server:
-
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/02dbd216-53d3-4078-abac-c3d96f6d8b48)
-
-2. 
 
 
 
