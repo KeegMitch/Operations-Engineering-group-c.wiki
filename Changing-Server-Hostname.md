@@ -14,15 +14,37 @@
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/675fe3e9-c981-4e13-aea4-ae3f05a58ba6)
 
 
-## Changing the DNS domain to foo.op.ac.nz
+## Changing the hosts file 
 
 1. Go on to the hosts file: `sudo vim /etc/hosts`
 
-2. Add the DNS domain into the IP address so that it's recognised by other servers, make sure you do this on all servers:
+2. Add the hostname into the **public** IP address so that it's recognised by other servers, make sure you do this on all servers:
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/a193974f-e7df-4435-bc20-9e5c33b762a2)
+In Management server: 
 
-3. `nslookup` to exactly that url 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/0bb64590-318c-4c13-b7e4-88a4f1e0f8b5)
+
+In DB server:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/b1b9c088-641b-4179-b71d-94a8eda32e47)
+
+
+
+
+3. Make sure it's consistent with the hostname in /etc/hostname, this will be important when mapping them to configure puppet
+
+In Management server:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/e8744865-47f6-4230-b4c1-9cbed309dc68)
+
+
+In DB server:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/f500aa71-d00a-422b-a781-2e4feebed11a)
+
+
+
+4. `nslookup` to exactly that url 
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/20414a37-e24c-44e6-a291-91d4bb2a9ab0)
 
