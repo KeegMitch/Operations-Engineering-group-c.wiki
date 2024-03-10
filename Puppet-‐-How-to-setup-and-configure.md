@@ -109,7 +109,7 @@ Restart the puppet agent: `sudo systemctl restart puppet`
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/540cdb48-f7cd-459d-bbfc-d4c469a7199d)
 
 
-7. Check that the connection is successful: `sudo /opt/puppetlabs/puppet/bin/puppet agent --server=mgmt-c.foo.org.nz --no-daemonize --verbose --onetime`
+7. Check that the connection is successful: `sudo /opt/puppetlabs/puppet/bin/puppet agent --server=mgmt-c --no-daemonize --verbose --onetime`
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/55e64436-9fa8-42b4-8730-9b5c5e4ffafe)
 
