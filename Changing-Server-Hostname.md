@@ -54,6 +54,9 @@ In DB server:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/7631b34f-c6d9-4239-8ac7-e16add7016e3)
 
+**Issue:** we can't ping the db-c hostname but it works on nslookup and the private ip address
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/061c7587-a911-4745-a50d-dceee9bc9eb3)
 
 
 
