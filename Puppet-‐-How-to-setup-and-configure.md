@@ -121,3 +121,6 @@ https://www.puppet.com/docs/puppet/6/install_agents#adding_executables_to_your_p
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/15e44825-eecb-45bb-a272-50e61b6c1ad1)
 
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/540cdb48-f7cd-459d-bbfc-d4c469a7199d)
+
