@@ -140,5 +140,6 @@ package { 'vim': ensure => present }
 
 - https://www.puppet.com/docs/puppet/6/install_agents#adding_executables_to_your_path 
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/c6cc1dc8-a929-41ef-8695-9ffc9cf990ee)
 
 
