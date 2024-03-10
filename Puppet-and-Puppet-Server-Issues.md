@@ -25,4 +25,8 @@ on the mgmt server:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/ee443996-b9f1-494b-999b-ba35685bf734)
 
+Solution to above screenshot: `sudo apt remove --purge puppet-master`
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/28bbdd90-2080-4c28-8c7e-c757ead339fe)
+
 
