@@ -109,9 +109,14 @@ Restart the puppet agent: `sudo systemctl restart puppet`
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/540cdb48-f7cd-459d-bbfc-d4c469a7199d)
 
 
-7. Check that the connection is successful: `puppet agent --server=mgmt-c.foo.org.nz --no-daemonize --verbose --onetime`
+7. Check that the connection is successful: `sudo /opt/puppetlabs/puppet/bin/puppet agent --server=mgmt-c.foo.org.nz --no-daemonize --verbose --onetime`
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/55e64436-9fa8-42b4-8730-9b5c5e4ffafe)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/c6cc1dc8-a929-41ef-8695-9ffc9cf990ee)
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/eef2cc9e-6d8b-4a4e-9a9c-c50e021e726a)
 
 
 Sign the certificate for the database server in the `mgmt` server
@@ -138,10 +143,4 @@ package { 'vim': ensure => present }
 - https://www.bogotobogo.com/DevOps/Puppet/Puppet6-Install-on-Ubuntu18.0.4.php 
 
 - https://www.puppet.com/docs/puppet/6/install_agents#adding_executables_to_your_path 
-
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/c6cc1dc8-a929-41ef-8695-9ffc9cf990ee)
-
-
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/eef2cc9e-6d8b-4a4e-9a9c-c50e021e726a)
-
 
