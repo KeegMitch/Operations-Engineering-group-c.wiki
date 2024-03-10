@@ -30,3 +30,9 @@ Solution to above screenshot: `sudo apt remove --purge puppet-master`
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/28bbdd90-2080-4c28-8c7e-c757ead339fe)
 
 
+
+
+
+User this command to get rid of puppet and puppetserver
+
+```sudo apt-get purge puppet-agent puppetserver```
