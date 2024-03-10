@@ -27,7 +27,6 @@ To check if the puppetserver is running
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/e88e36c5-c51a-403e-8b8c-b5552c8e8123)
 
-Export the path of puppetserver to access the puppet.conf: `export PATH=/opt/puppetlabs/bin:$PATH`, puppet.conf is found at `/etc/puppetlabs/puppet`
 
 4. Before you go to the config, go to `sudo vim /etc/hosts`, and add the private ip addresses  of both the mgmt and db server (on the mgmt server itself) and the new dns name:  
 
