@@ -11,7 +11,8 @@ Strictly following inmstructions labelled in the Puppet Server Documentation
 
 also can't get this working currently: `puppetserver ca setup`
 
-## There appears to be two puppet.conf files, one in `/etc/puppet/puppet.conf` , where the master is, and the other in the `/etc/puppetlabs/puppet/puppet.conf`. The issue is that they're both on the DB server rather than the mgmt.
+## puppet.conf
+There appears to be two puppet.conf files, one in `/etc/puppet/puppet.conf` , where the master is, and the other in the `/etc/puppetlabs/puppet/puppet.conf`. The issue is that they're both on the DB server rather than the mgmt.
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c5305eba-0d2e-44b6-99ff-954b98253b3d)
 
