@@ -6,7 +6,7 @@
                       
 ![fix and uninstall mgmt server](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1077fd93-a955-46b9-8796-91c4eaa60ae5)
 
-Strictly following inmstructions labelled in the Puppet Server Documentation
+Strictly following instructions labelled in the Puppet Server Documentation
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/ba14bb96-99de-4777-b821-b582f61457f5)
 
 also can't get this working currently: `puppetserver ca setup`
