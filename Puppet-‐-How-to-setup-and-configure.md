@@ -102,8 +102,15 @@ sudo systemctl start puppet
 
 Restart the puppet agent: `sudo systemctl restart puppet`
 
+6. Setup certificate 
 
-6. Check that the connection is successful: `puppet agent --server=mgmt-c.foo.org.nz --no-daemonize --verbose --onetime`
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/15e44825-eecb-45bb-a272-50e61b6c1ad1)
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/540cdb48-f7cd-459d-bbfc-d4c469a7199d)
+
+
+7. Check that the connection is successful: `puppet agent --server=mgmt-c.foo.org.nz --no-daemonize --verbose --onetime`
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/55e64436-9fa8-42b4-8730-9b5c5e4ffafe)
 
@@ -119,9 +126,4 @@ References: https://www.bogotobogo.com/DevOps/Puppet/Puppet6-Install-on-Ubuntu18
 https://www.puppet.com/docs/puppet/6/install_agents#adding_executables_to_your_path 
 
 
-
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/15e44825-eecb-45bb-a272-50e61b6c1ad1)
-
-
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/540cdb48-f7cd-459d-bbfc-d4c469a7199d)
 
