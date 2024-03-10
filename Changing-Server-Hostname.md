@@ -16,6 +16,7 @@
 
 ## Changing the DNS domain to foo.op.ac.nz
 
+When an SSL certificate is generated with puppet, it uses the FQDN (Fully Qualified Domain Name) as the default hostname. Based on the instructions of configuring Puppet, we want the domain name to be changed to `mgmt-c.foo.op.ac.nz` and `db-c.foo.op.ac.nz`
 
 1. Double check the `nslookup` command to see what the current domain name is:
 
