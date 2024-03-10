@@ -11,4 +11,4 @@ Strictly following inmstructions labelled in the Puppet Server Documentation
 
 also can't get this working currently: `puppetserver ca setup`
 
-- **Thing to note:** any kind of error to do with connecting the agent to the puppet server could potentially be something to do with the `/etc/hosts` file, or what's in the `puppet.conf` file
+- **Thing to note:** any kind of error to do with connecting the agent to the puppet server could potentially be something to do with the `/etc/hosts` file, or what's in the `puppet.conf` file in the mgmt server
