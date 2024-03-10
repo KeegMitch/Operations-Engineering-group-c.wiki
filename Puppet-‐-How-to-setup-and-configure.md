@@ -142,3 +142,6 @@ package { 'vim': ensure => present }
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/c6cc1dc8-a929-41ef-8695-9ffc9cf990ee)
 
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/eef2cc9e-6d8b-4a4e-9a9c-c50e021e726a)
+
+
