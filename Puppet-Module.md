@@ -35,3 +35,4 @@ require => Package[’sudo’],
 # Apply the module to a node
 
 1. Add one line to the end of the `site.pp` file, `include sudo`
+2. Watch the agent apply configuration: `sudo /opt/puppetlabs/puppet/bin/puppet agent --server=mgmt-c --no-daemonize --verbose --onetime`
