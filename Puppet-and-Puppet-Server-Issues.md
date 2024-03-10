@@ -23,5 +23,6 @@ on the mgmt server:
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/80e49778-7048-4a4b-954e-373ad6374e78)
 
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/ee443996-b9f1-494b-999b-ba35685bf734)
 
 
