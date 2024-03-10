@@ -1,4 +1,4 @@
-# SSL Certificate
+## SSL Certificate
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/461ca2ed-aabb-4f12-999b-76973c449a60)
  
@@ -11,4 +11,13 @@ Strictly following inmstructions labelled in the Puppet Server Documentation
 
 also can't get this working currently: `puppetserver ca setup`
 
-- **Thing to note:** any kind of error to do with connecting the agent to the puppet server could potentially be something to do with the `/etc/hosts` file, or what's in the `puppet.conf` file in the mgmt server
+## There appears to be two puppet.conf files, one in `/etc/puppet/puppet.conf` , where the master is, and the other in the `/etc/puppetlabs/puppet/puppet.conf`. The issue is that they're both on the DB server rather than the mgmt.
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c5305eba-0d2e-44b6-99ff-954b98253b3d)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/00e15b9c-1644-410d-83c7-2a88f8d319c5)
+
+
+
+
+
