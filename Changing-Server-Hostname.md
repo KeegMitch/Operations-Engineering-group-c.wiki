@@ -23,6 +23,12 @@ From DB server to MGMT server:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/b0464d15-ff17-45bf-bf54-ac7056da54bb)
 
+From MGMT server to DB server:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/02dbd216-53d3-4078-abac-c3d96f6d8b48)
+
+2. 
+
 
 
 
