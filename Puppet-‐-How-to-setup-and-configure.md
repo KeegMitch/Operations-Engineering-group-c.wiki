@@ -1,5 +1,6 @@
 # Set up puppetmaster on the management server
 
+## Installation
 **Note:** The Puppet version we used in this example is 6.28.0
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/88f6a9c0-c87c-4aba-8338-eddb3ff352ee)
@@ -40,7 +41,7 @@ Test this connection by using the telnet command: `telnet puppet 8140`, if succe
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/ec59afe7-1db6-4f3a-9593-d76497cc0c4f)
 
-
+## Config
 
 6. Edit the puppet.conf file in the directory above, Change the _`certname`_ part in the the end of the puppet.conf to this:
 
