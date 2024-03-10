@@ -46,6 +46,7 @@ To check if the puppetserver is running
 certname=mgmt-c.foo.org.nz
 ```
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/bbaaa890-45fa-483b-bace-46c134db058d)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/feddc405-66aa-454b-b08b-db58813a14a4)
 
 
 7. Create this directory: `sudo mkdir /etc/puppet/code/environments/production/manifests`
