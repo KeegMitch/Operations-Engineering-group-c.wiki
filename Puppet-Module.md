@@ -1,0 +1,35 @@
+# Creating the Module
+
+**BEFORE** you get to this stage, make sure the puppet servers and puppet agents are configured properly and can communicate with each other
+
+1. Create the following directories, all under
+`/etc/puppet/code/modules` on your `mgmt` server.
+
+```
+sudo
+sudo/files
+sudo/templates
+sudo/manifests
+```
+2. Inside the `sudo/manifests` directory, create this file: `init.pp` Every module must have this basic structure.
+
+3. Add the following contents `init.pp` file using `sudo vim init.pp`:
+
+```
+class sudo {
+package { ’sudo’:
+ensure => present,
+}
+file { ’/etc/sudoers’:
+owner => ’root’,
+group => ’root’,
+mode => ’0440’,
+source => ’puppet:///modules/sudo/etc/sudoers’,
+require => Package[’sudo’],
+}
+}
+```
+4. Place a copy of a sudoers file in the module. Copy the sudoers file using `sudo cp /etc/sudoers/<sudofilename> /etc/puppet/code/modules/sudo/files/etc/sudoers `
+
+
+
