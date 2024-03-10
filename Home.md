@@ -8,8 +8,9 @@
 - [Change Hostname](Changing-Server-Hostname)
 
 
-## Links to problems we faced and how we solve them
+## Pages of problems we faced
 
-- [Puppet and Puppet Server: Issues]()
+Some links of problems we've faced based on various aspects of System admin
+- [Puppet and Puppet Server: Issues](Puppet-and-Puppet-Server:-Issues)
 
 
