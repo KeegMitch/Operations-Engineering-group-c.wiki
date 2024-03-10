@@ -30,7 +30,8 @@ To check if the puppetserver is running
 
 4. Before you go to the config, go to `sudo vim /etc/hosts`, and add the private ip addresses  of both the mgmt and db server (on the mgmt server itself) and the new dns name:  
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/9a2d5659-ec21-4f41-9492-a4065c4e812c)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/c5210347-0f62-4ed5-a9f0-784947fd3f85)
+
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8fc67a81-56d6-4415-a346-caad416d1ef3)
 
