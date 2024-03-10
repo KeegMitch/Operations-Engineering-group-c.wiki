@@ -116,3 +116,8 @@ Restart the puppet agent: `sudo systemctl restart puppet`
 References: https://www.bogotobogo.com/DevOps/Puppet/Puppet6-Install-on-Ubuntu18.0.4.php 
 
 https://www.puppet.com/docs/puppet/6/install_agents#adding_executables_to_your_path 
+
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/15e44825-eecb-45bb-a272-50e61b6c1ad1)
+
