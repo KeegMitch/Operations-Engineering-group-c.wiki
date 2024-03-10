@@ -94,12 +94,14 @@ sudo systemctl start puppet
 
 3. In the nano editor, add this to the end of the file:
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c8045014-e3d7-4755-8944-9e013691232a)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/99cb04b3-e4e3-4a45-be7f-d1d9a7c120cb)
+
 
 4. Restart the puppet server: `sudo systemctl restart puppet`
 5. Before checking the connection, go into the hosts file on the db server and enter the private ip address and the new dns hostname using the nano editor: `sudo nano /etc/hosts`
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/e4aa1be2-8446-4d80-8b57-1412bc05f9ea)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/ef71aa8b-ce3c-4368-bade-52ccb76c85e7)
+
 
 Restart the puppet agent: `sudo systemctl restart puppet`
 
