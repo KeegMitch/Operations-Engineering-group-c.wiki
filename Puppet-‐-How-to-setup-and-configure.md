@@ -127,7 +127,7 @@ Sign the certificate for the database server in the `mgmt` server
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/265db49e-5ddb-4100-9cc9-e35f356cf6df)
 
 
-## Add a node to site.pp
+## Add a node to site.pp on mgmt server
 
 Path is: `/etc/puppetlabs/code/environments/production/manifests/site.pp`
 
@@ -138,6 +138,7 @@ package { 'vim': ensure => present }
 }
 ```
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8a4b4c53-0fb1-431e-9501-c889c2e4b6cc)
 
 
 
