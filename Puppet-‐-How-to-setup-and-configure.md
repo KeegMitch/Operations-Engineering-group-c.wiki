@@ -38,7 +38,7 @@ To check if the puppetserver is running
 5. Restart the puppetserver: `sudo systemctl restart puppetserver`
 
 
-## Config
+## Configuration
 
 1. Edit the puppet.conf file in the directory above, Change the _`certname`_ part in the the end of the puppet.conf to this:
 
