@@ -1,11 +1,28 @@
 # How to change your server hostname on Ubuntu 18.04 LTS
 
-1. Go to the hostname file here, `sudo nano /etc/hostname` if using nano editor, if using vim `sudo vim /etc/hostname`
-2. If there is any occurence to your old hostname for example if your hostname is "labvm-3"
-3. Use the command `sudo reboot` which will close putty, reopen the server and login, The screenshot below is the new hostname for the database server, "db-c"
+1. Go to the hostname file here, `sudo nano /etc/hostname` if using nano editor, if using vim `sudo vim /etc/hostname`, screenshot below is for the management server
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2ad09918-4340-454d-8f75-319d58c81611)
+
+
+2. Use the command `sudo reboot` which will close putty, reopen the server and login, The screenshot below is the new hostname for the database server, "db-c" shown in the prompt, which serves the purpose of using this server for databases
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/f95bafe0-a6f1-4527-bd8e-d5846fabac64)
 
+**Update:** The hostnames for all the other servers all match the prompt/purpose they serve
+
+Management server: 
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/b47c6b93-ebb7-49bb-b8f5-a8371a409c66)
+
+App server:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/5c8b812c-74b5-4292-a709-a97d4cbf01bb)
+
+
+Backup server:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/ed191ec0-89d8-49a3-b8f1-00a98e8c1a2b)
 
 
 ## Changing the hosts file 
