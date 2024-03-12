@@ -129,11 +129,11 @@ Sign the certificate for the database server in the `mgmt` server
 
 ## Add a node to site.pp
 
-Path is: `/etc/puppet/code/environments/production/manifests/site.pp`
+Path is: `/etc/puppetlabs/code/environments/production/manifests/site.pp`
 
 
 ```
-node 'db-x.foo.org.nz' {
+node 'db-c.foo.org.nz' {
 package { 'vim': ensure => present }
 }
 ```
