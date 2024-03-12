@@ -76,3 +76,6 @@ Which led to this
 
 
 
+The site.pp was in the wrong folder it needed to be in etc/puppetlabs/code/environments/production/manifests/
+
+It was instead in etc/puppet/code/environments/production/manifests/
