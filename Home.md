@@ -4,8 +4,15 @@
 
 - [Policies](Policies)
 - [Systemd guideline](Systemd-guideline)
-- [Puppet](Puppet-‐-How-to-setup-and-configure)
 - [Change Hostname](Changing-Server-Hostname)
+- [Troubleshooting using logs](Troubleshoot-issues-using-logs)
+
+### Puppet
+- [Puppet](Puppet-‐-How-to-setup-and-configure)
+- [Puppet Modules](Puppet-Module)
+- [Puppet Module for NTP](Puppet-Module-for-NTP)
+
+
 
 
 ## Pages of problems we faced
