@@ -21,7 +21,7 @@
 Some links of problems we've faced based on various aspects of System admin
 
 - [Puppet and Puppet Server: Issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Puppet-and-Puppet-Server:-Issues)
-- [Puppet Module Issues](Issues:-Puppet-Module)
+- [Puppet Module Issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues:-Puppet-Module)
 
 
 
