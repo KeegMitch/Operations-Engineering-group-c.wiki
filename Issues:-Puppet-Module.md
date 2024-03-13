@@ -33,6 +33,9 @@ tried puppet parser validate (which checks any syntax errors) for init.pp:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/9ea522f5-0e8a-448d-84be-496bb22d8400)
 
+Trying the puppet-lint package to figure out if there are indentation errors on init.pp:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/20239033-dd95-4341-b070-411af830e28b)
 
 
 Reference: https://www.puppet.com/docs/puppet/5.5/man/parser
