@@ -12,8 +12,7 @@ ntp_service/templates
 
 # Module manifest
 
-1. Inside the `init.pp` file, put in the following code: `sudo /opt/puppetlabs/puppet/bin/puppet agent --server=mgmt-c --no-daemonize --verbose --onetime`
-
+1. Inside the `init.pp` file, put in the following code: 
 ```
 class ntp_service {
 include install, config, service
@@ -59,6 +58,7 @@ enable => true,
 
 1. Add one line to the end of the `site.pp` file,which is located in this path: `/etc/puppetlabs/code/environments/production/manifests/site.pp` , `include ntp_service`
 
-2. Run the puppet agent (lab says we should alias it): 
+2. Run the puppet agent (lab says we should alias it): `sudo /opt/puppetlabs/puppet/bin/puppet agent --server=mgmt-c --no-daemonize --verbose --onetime`
+
 
 # Notify the User
