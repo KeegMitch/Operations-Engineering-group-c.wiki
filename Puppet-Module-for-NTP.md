@@ -32,7 +32,7 @@ $server = "server 127.127.1.0"
 $fudge = "127.127.1.0 stratum 10"
 } else {
 $restrict = ""
-$server = "server mgmt-x.foo.org.nz prefer"
+$server = "server mgmt-c.foo.org.nz prefer"
 $fudge = ""
 }
 file { "/etc/ntp.conf":
