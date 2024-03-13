@@ -16,3 +16,9 @@ Giving me this error: Error: Could not retrieve catalog from remote server: Erro
 
 - Changed permissions for the sudo module
 
+
+Correcting the directory?? 
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2d3c0fc6-ed7b-4200-add0-ecd06311cce3)
+
+
