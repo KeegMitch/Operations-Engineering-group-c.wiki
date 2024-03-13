@@ -29,5 +29,10 @@ tried puppet parser validate (which checks any syntax errors) for init.pp:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d1521a42-5bda-4a9f-9025-6ceda23958a7)
 
+`puppet parser validate ntp.conf.erb`
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/9ea522f5-0e8a-448d-84be-496bb22d8400)
+
+
 
 Reference: https://www.puppet.com/docs/puppet/5.5/man/parser
