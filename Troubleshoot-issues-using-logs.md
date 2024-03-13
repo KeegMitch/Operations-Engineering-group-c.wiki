@@ -4,10 +4,10 @@ This is a page that's very important in figuring out any issues we have with con
 
 ## systemd logs
 
-`journalctl -xe`
-`journalctl -f` ( the -f means the logs update in real time)
-`journalctl -k` (any kernel related errors)
-`journalctl -p err` (looking for any current errors)
+- `journalctl -xe`
+- `journalctl -f` ( the -f means the logs update in real time)
+- `journalctl -k` (any kernel related errors)
+- `journalctl -p err` (looking for any current errors)
 
 
 
