@@ -15,9 +15,9 @@ This is a page that's very important in figuring out any issues we have with con
 
 The puppet server, in this case it's our Management server
 
-`sudo tail -f /var/log/puppetlabs/puppetserver/puppetserver.log`
-`sudo tail -f /var/log/puppetlabs/puppetserver/puppetserver-status.log`
-`sudo tail -f /var/log/puppetlabs/puppetserver/puppetserver-access.log`
+- `sudo tail -f /var/log/puppetlabs/puppetserver/puppetserver.log`
+- `sudo tail -f /var/log/puppetlabs/puppetserver/puppetserver-status.log`
+- `sudo tail -f /var/log/puppetlabs/puppetserver/puppetserver-access.log`
 
 
 
