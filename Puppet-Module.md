@@ -32,6 +32,8 @@ require => Package[’sudo’],
 4. Place a copy of a sudoers file in the module. Copy the sudoers file using `sudo cp /etc/sudoers /etc/puppetlabs/code/modules/sudo/files/etc/sudoers `
 
 
+5.Change permissions to chmod 755 
+
 # Apply the module to a node
 
 1. Add one line to the end of the `site.pp` file,which is located in this path: `/etc/puppetlabs/code/environments/production/manifests/site.pp` , `include sudo`
