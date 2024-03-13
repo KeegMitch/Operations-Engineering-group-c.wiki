@@ -60,5 +60,8 @@ enable => true,
 
 2. Run the puppet agent (lab says we should alias it): `sudo /opt/puppetlabs/puppet/bin/puppet agent --server=mgmt-c --no-daemonize --verbose --onetime`
 
+the alias to this is `connect_puppet_agent`
+
+the alias `test_puppet_agent` is for this command: `sudo /opt/puppetlabs/puppet/bin/puppet agent --test`
 
 # Notify the User
