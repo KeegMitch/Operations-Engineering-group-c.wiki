@@ -65,6 +65,9 @@ enable => true,
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/dbb4af7b-ac10-428b-9ab7-9dfc02d87775)
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1b682824-8a31-4880-88e3-e0ee7cf8f698)
+
+
 # Applying the module
 
 1. Add one line to the end of the `site.pp` file,which is located in this path: `/etc/puppetlabs/code/environments/production/manifests/site.pp` , `include ntp_service`
