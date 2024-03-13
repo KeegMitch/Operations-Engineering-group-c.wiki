@@ -5,9 +5,9 @@
 
 2. On the NTP module, when testing it comes up with this error: 
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/9603dfee-2133-4bcb-9038-99052510fcd3)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c8ed3473-1e91-4cb2-8026-7aa94d547b6b)
 
-Giving me this error: Error: Could not retrieve catalog from remote server: Error 500 on SERVER: Server Error: Language validation logged 3 errors. Giving up (file: /etc/puppetlabs/code/modules/ntp_service/manifests/init.pp) on node mgmt-c.foo.org.nz
+Giving me this error: `Error: Could not retrieve catalog from remote server: Error 500 on SERVER: Server Error: Language validation logged 3 errors. Giving up (file: /etc/puppetlabs/code/modules/ntp_service/manifests/init.pp) on node mgmt-c.foo.org.nz`
 
 
 
@@ -17,11 +17,11 @@ Giving me this error: Error: Could not retrieve catalog from remote server: Erro
 - Changed permissions for the sudo module
 
 
-changing the place of code in the ntp.conf.erb
+changing the place of code in the ntp.conf.erb (didn't work)
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8b7f6e63-826b-4e43-9eaa-90cef02073f9)
 
-Changed permissions for the NTP module template
+Changed permissions for the NTP module template (didn't work)
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2992959d-3194-45ec-a796-1e85851023a6)
 
