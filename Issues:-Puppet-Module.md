@@ -17,8 +17,9 @@ Giving me this error: Error: Could not retrieve catalog from remote server: Erro
 - Changed permissions for the sudo module
 
 
-Correcting the directory?? 
+changing the place of code in the ntp.conf.erb
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2d3c0fc6-ed7b-4200-add0-ecd06311cce3)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8b7f6e63-826b-4e43-9eaa-90cef02073f9)
+
 
 
