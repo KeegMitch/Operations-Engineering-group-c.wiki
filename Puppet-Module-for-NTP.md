@@ -78,6 +78,7 @@ sudo sed -i 's|<%= @restrict %>|<%= $restrict %>|
         s|<%= @fudge %>|<%= $fudge %>|' ntp.conf.erb
 		
 ```
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/874ad0f6-3db1-4853-8bc9-a7f7f4d6b223)
 
 
 # Applying the module
