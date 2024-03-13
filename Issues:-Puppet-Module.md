@@ -45,5 +45,6 @@ editing the erb file:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1f598c65-72db-4e97-831d-09409e145adf)
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/bf0c6d15-2ed9-482c-abe7-b545af3f4cf7)
 
 
