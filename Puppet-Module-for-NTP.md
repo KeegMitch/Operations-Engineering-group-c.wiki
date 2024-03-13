@@ -84,6 +84,7 @@ enable => true,
 <% end %>
 
 ```
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/0102e360-06b1-44e4-8142-b0f0bf3f084b)
 
 
 # Applying the module
