@@ -21,5 +21,8 @@ changing the place of code in the ntp.conf.erb
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8b7f6e63-826b-4e43-9eaa-90cef02073f9)
 
+Changed permissions for the NTP module template
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2992959d-3194-45ec-a796-1e85851023a6)
 
 
