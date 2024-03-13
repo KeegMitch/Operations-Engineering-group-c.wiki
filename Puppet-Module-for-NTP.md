@@ -59,6 +59,14 @@ enable => true,
 
 # Template files
 
+# Template files
+
+1. Retrieve the ntp.conf.erb file from the OE2 GitHub repository at https://github.com/OlayinkaOP/OE2.git 
+
+`git clone https://github.com/OlayinkaOP/OE2.git `
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/dbb4af7b-ac10-428b-9ab7-9dfc02d87775)
+
 # Applying the module
 
 1. Add one line to the end of the `site.pp` file,which is located in this path: `/etc/puppetlabs/code/environments/production/manifests/site.pp` , `include ntp_service`
