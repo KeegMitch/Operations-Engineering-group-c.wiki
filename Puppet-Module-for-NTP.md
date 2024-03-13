@@ -53,6 +53,8 @@ enable => true,
 
 ```
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/6bf8a6cb-646b-4f79-af11-b64922efc55b)
+
 
 
 # Template files
