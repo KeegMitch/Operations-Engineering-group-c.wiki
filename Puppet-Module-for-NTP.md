@@ -8,6 +8,9 @@ ntp_service/manifests
 ntp_service/files
 ntp_service/templates
 ```
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/384cf43d-38cb-46d1-b57b-0096902e1aa8)
+
+
 2. Create an init.pp file in the `ntp_service/manifests` directory using: `sudo vim init.pp`
 
 # Module manifest
