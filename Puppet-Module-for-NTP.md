@@ -57,4 +57,8 @@ enable => true,
 
 # Applying the module
 
+1. Add one line to the end of the `site.pp` file,which is located in this path: `/etc/puppetlabs/code/environments/production/manifests/site.pp` , `include ntp_service`
+
+2. Run the puppet agent (lab says we should alias it): 
+
 # Notify the User
