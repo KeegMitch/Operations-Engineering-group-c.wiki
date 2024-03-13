@@ -39,3 +39,11 @@ Trying the puppet-lint package to figure out if there are indentation errors on 
 
 
 Reference: https://www.puppet.com/docs/puppet/5.5/man/parser
+
+
+editing the erb file:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1f598c65-72db-4e97-831d-09409e145adf)
+
+
+
