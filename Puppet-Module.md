@@ -29,7 +29,7 @@ require => Package[’sudo’],
 }
 }
 ```
-4. Place a copy of a sudoers file in the module. Copy the sudoers file using `sudo cp /etc/sudoers/<sudofilename> /etc/puppet/code/modules/sudo/files/etc/sudoers `
+4. Place a copy of a sudoers file in the module. Copy the sudoers file using `sudo cp /etc/sudoers/<sudofilename> /etc/puppetlabs/code/modules/sudo/files/etc/sudoers `
 
 
 # Apply the module to a node
