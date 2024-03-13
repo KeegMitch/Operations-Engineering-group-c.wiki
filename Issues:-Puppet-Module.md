@@ -11,7 +11,7 @@ Giving me this error: `Error: Could not retrieve catalog from remote server: Err
 
 
 
-# Solutions
+# Solutions ( at least tried ones)
 
 
 - Changed permissions for the sudo module
@@ -25,4 +25,9 @@ Changed permissions for the NTP module template (didn't work)
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2992959d-3194-45ec-a796-1e85851023a6)
 
+tried puppet parser validate (which checks any syntax errors) for init.pp:
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d1521a42-5bda-4a9f-9025-6ceda23958a7)
+
+
+Reference: https://www.puppet.com/docs/puppet/5.5/man/parser
