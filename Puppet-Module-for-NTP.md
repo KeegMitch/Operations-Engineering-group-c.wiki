@@ -18,37 +18,40 @@ ntp_service/templates
 1. Inside the `init.pp` file, put in the following code: 
 ```
 class ntp_service {
-include install, config, service
+  include install, config, service
 }
+
 class install {
-package { "ntp":
-ensure => present,
+  package { "ntp":
+    ensure => present,
+  }
 }
-}
+
 class config {
-if $hostname == "mgmt-c" {
-$restrict = "restrict 10.25.0.0 mask 255.255.0.0 nomodify notrap"
-$server = "server 127.127.1.0"
-$fudge = "127.127.1.0 stratum 10"
-} else {
-$restrict = ""
-$server = "server mgmt-c.foo.org.nz prefer"
-$fudge = ""
+  if $hostname == "mgmt-c" {
+    $restrict = "restrict 10.25.0.0 mask 255.255.0.0 nomodify notrap"
+    $server = "server 127.127.1.0"
+    $fudge = "127.127.1.0 stratum 10"
+  } else {
+    $restrict = ""
+    $server = "server mgmt-c.foo.org.nz prefer"
+    $fudge = ""
+  }
+
+  file { "/etc/ntp.conf":
+    ensure => present,
+    owner => "root",
+    group => "root",
+    mode => "0444",
+    content => template("ntp_service/ntp.conf.erb"),
+  }
 }
-file { "/etc/ntp.conf":
-1
-ensure => present,
-owner => "root",
-group => "root",
-mode => "0444",
-content => template("ntp_service/ntp.conf.erb"),
-}
-}
+
 class service {
-service { "ntp":
-ensure => running,
-enable => true,
-}
+  service { "ntp":
+    ensure => running,
+    enable => true,
+  }
 }
 
 ```
