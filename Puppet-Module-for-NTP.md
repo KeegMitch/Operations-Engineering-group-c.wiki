@@ -83,6 +83,12 @@ class service {
 
 2. Run the puppet agent (lab says we should alias it): `sudo /opt/puppetlabs/puppet/bin/puppet agent --server=mgmt-c --no-daemonize --verbose --onetime`
 
-**Note:** The alias to this is `connect_puppet_agent`, the alias `test_puppet_agent` is for this command: `sudo /opt/puppetlabs/puppet/bin/puppet agent --test`
+**Note:** The alias to this is `connect_puppet_agent`, the alias `test_puppet_agent` is for this command: `sudo /opt/puppetlabs/puppet/bin/puppet agent --test`. The aliases have been configured and documented on this page: [Creating Aliases](Creating-aliases)
+
+As it currently stands we have an error with testing it: 
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/f5286016-9e2c-4c5c-abd7-29f33c18b442)
+
+
 
 # Notify the User
