@@ -48,3 +48,8 @@ editing the erb file:
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/bf0c6d15-2ed9-482c-abe7-b545af3f4cf7)
 
 
+changing indentation to the init.pp to be consistent with the lab:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/4b3586e4-eae6-4e85-9342-cc5ce2e6e0a1)
+
+
