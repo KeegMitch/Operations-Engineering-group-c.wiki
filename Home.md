@@ -5,6 +5,7 @@
 - [Policies](Policies)
 - [Systemd guideline](Systemd-guideline)
 - [Change Hostname](Changing-Server-Hostname)
+- [Creating Aliases](Creating-aliases)
 - [Troubleshooting using logs](Troubleshoot-issues-using-logs)
 
 ### Puppet
