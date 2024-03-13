@@ -91,6 +91,9 @@ enable => true,
 
 1. Add one line to the end of the `site.pp` file,which is located in this path: `/etc/puppetlabs/code/environments/production/manifests/site.pp` , `include ntp_service`
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/a1a9a7d1-d82f-4f24-a7f3-4d7b3f1e3265)
+
+
 2. Run the puppet agent (lab says we should alias it): `sudo /opt/puppetlabs/puppet/bin/puppet agent --server=mgmt-c --no-daemonize --verbose --onetime`
 
 the alias to this is `connect_puppet_agent`
