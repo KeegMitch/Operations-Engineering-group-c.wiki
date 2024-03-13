@@ -1,6 +1,6 @@
 # Module setup
 
-1. Create a module structure within the `/etc/puppet/code/modules` (not puppetlabs) directory on the `mgmt` server. Use `sudo mkdir` when creating the directories.
+1. Create a module structure within the `/etc/puppetlabs/code/modules` directory on the `mgmt` server. Use `sudo mkdir` when creating the directories.
 
 ```
 ntp_service
