@@ -70,21 +70,7 @@ enable => true,
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1b682824-8a31-4880-88e3-e0ee7cf8f698)
 
-4. Replace the @ in restrict, server, and fudge with the $ variable by either using the vim/nano editor or you can use this command inside the directory that we copied the ntp config in: `/etc/puppetlabs/code/modules/ntp_service/templates` 
 
-```
-sudo sed -i 's|<%= @restrict %>|<%= $restrict %>|
-        s|<%= @server %>|<%= $server %>|
-        s|<%= @fudge %>|<%= $fudge %>|' ntp.conf.erb
-		
-```
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/874ad0f6-3db1-4853-8bc9-a7f7f4d6b223)
-
-The sed command used above achieves this:
-
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/cb365479-359d-4ed5-a317-5bb074e9e5f4)
-
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/343fc75c-1866-4103-9a7f-879be8d527c9)
 
 
 # Applying the module
