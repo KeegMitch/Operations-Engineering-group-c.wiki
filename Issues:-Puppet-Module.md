@@ -11,7 +11,7 @@ Giving me this error: `Error: Could not retrieve catalog from remote server: Err
 
 
 
-# Solutions ( at least tried ones)
+# Potential Solutions (at least tried ones, none have worked so far)
 
 
 - Changed permissions for the sudo module
