@@ -12,7 +12,7 @@ ntp_service/templates
 
 # Module manifest
 
-1. Inside the `init.pp` file, put in the following code:
+1. Inside the `init.pp` file, put in the following code: `sudo /opt/puppetlabs/puppet/bin/puppet agent --server=mgmt-c --no-daemonize --verbose --onetime`
 
 ```
 class ntp_service {
