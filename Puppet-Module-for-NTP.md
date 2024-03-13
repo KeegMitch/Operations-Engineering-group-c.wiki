@@ -65,6 +65,9 @@ enable => true,
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/dbb4af7b-ac10-428b-9ab7-9dfc02d87775)
 
+2. Copy it into the templates subdirectory of the ntp module. Do this command inside the repo directory: `sudo cp ntp.conf.erb /etc/puppetlabs/code/modules/ntp_service/templates/`
+3. Check that the `ntp.conf.erb` file is there
+
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1b682824-8a31-4880-88e3-e0ee7cf8f698)
 
 
