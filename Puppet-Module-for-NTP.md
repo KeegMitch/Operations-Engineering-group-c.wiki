@@ -59,7 +59,7 @@ enable => true,
 
 # Template files
 
-1. Retrieve the ntp.conf.erb file from the OE2 GitHub repository at https://github.com/OlayinkaOP/OE2.git 
+1. Retrieve the ntp.conf.erb file from the [OE2 GitHub repository](https://github.com/OlayinkaOP/OE2.git)
 
 `git clone https://github.com/OlayinkaOP/OE2.git `
 
