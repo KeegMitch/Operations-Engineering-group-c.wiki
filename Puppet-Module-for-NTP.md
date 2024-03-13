@@ -23,7 +23,7 @@ ensure => present,
 }
 }
 class config {
-if $hostname == "mgmt-x" {
+if $hostname == "mgmt-c" {
 $restrict = "restrict 10.25.0.0 mask 255.255.0.0 nomodify notrap"
 $server = "server 127.127.1.0"
 $fudge = "127.127.1.0 stratum 10"
