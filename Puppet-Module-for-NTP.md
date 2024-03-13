@@ -70,7 +70,7 @@ enable => true,
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1b682824-8a31-4880-88e3-e0ee7cf8f698)
 
-4. Add the conditional variables based on the manifest created earlier:
+4. Add the conditional variables based on the manifest created earlier, place it right before the `<%= @restrict %>` line:
 
 ```
 <% if @hostname == "mgmt-c" %>
