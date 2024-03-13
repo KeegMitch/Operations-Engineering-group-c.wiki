@@ -80,6 +80,12 @@ sudo sed -i 's|<%= @restrict %>|<%= $restrict %>|
 ```
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/874ad0f6-3db1-4853-8bc9-a7f7f4d6b223)
 
+The sed command used above achieves this:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/cb365479-359d-4ed5-a317-5bb074e9e5f4)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/343fc75c-1866-4103-9a7f-879be8d527c9)
+
 
 # Applying the module
 
