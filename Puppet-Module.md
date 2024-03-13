@@ -3,7 +3,7 @@
 **BEFORE** you get to this stage, make sure the puppet servers and puppet agents are configured properly and can communicate with each other
 
 1. Create the following directories, all under
-`/etc/puppetlabs/code/modules` on your `mgmt` server.
+`/etc/puppet/code/modules` on your `mgmt` server.
 
 ```
 sudo
