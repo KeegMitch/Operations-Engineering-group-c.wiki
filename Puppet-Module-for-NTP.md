@@ -144,5 +144,3 @@ Current output: The NTP service is running
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/175fea1a-e1d2-4b46-801c-205b99d4ebab)
 
-
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/3c827129-e7ac-431a-ac7a-ffbb61489c31)
