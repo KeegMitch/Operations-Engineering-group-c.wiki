@@ -9,6 +9,11 @@
 
 Giving me this error: `Error: Could not retrieve catalog from remote server: Error 500 on SERVER: Server Error: Language validation logged 3 errors. Giving up (file: /etc/puppetlabs/code/modules/ntp_service/manifests/init.pp) on node mgmt-c.foo.org.nz`
 
+3. When notifying the user it wrongly outputs that NTP is not running when it is running:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/6e3928c3-22e7-4b08-873e-f31a0eacf229)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/3d43ceea-1c80-41dc-8cfb-f390b0a9752e)
 
 
 # Potential Solutions (at least tried ones, none have worked so far)
