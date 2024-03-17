@@ -1,6 +1,6 @@
 # Issues we've faced
 
-1. Permission errors with the sudo module
+1. Permission errors with the sudo module (**solved**: see Puppet module page)
 
 
 2. On the NTP module, when testing it comes up with this error: 
