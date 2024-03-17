@@ -87,6 +87,7 @@ class mariadb::service {
 }
 ```
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/205947de-7c97-41f9-ad04-6fd3c8daca0c)
 
 
 
