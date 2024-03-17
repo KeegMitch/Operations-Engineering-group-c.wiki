@@ -120,4 +120,18 @@ Outputs this:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/e0d8e3dd-c2f0-445e-afe0-aaeb52eed103)
 
+## Solving the NTP is not running error
+
+So the NTP is running but the puppet code is not translating it:
+
+Used the following commands:
+
+- `/usr/sbin/service ntp status`
+- `systemctl is-active ntp`
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/6bcfc1a2-9bc9-41ab-9c28-c72b111b1444)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d53eb359-8fdb-4ab5-8588-59f0f2e7a444)
+
+
 
