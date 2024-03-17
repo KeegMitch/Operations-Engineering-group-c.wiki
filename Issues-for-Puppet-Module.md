@@ -133,5 +133,14 @@ Used the following commands:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d53eb359-8fdb-4ab5-8588-59f0f2e7a444)
 
+This worked:
+
+Changed the notify class code to this:
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/0484db53-02ae-464a-8f51-b745cc112b4d)
+
+Now it runs
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d6801912-e487-473f-bfe6-53062f32b6c8)
+
+
 
 
