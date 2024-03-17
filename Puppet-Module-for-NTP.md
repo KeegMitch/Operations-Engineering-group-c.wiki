@@ -101,3 +101,37 @@ And test puppet agent:
 
 
 # Notify the User
+
+1. Inside the init.pp file, add this to the `ntp_service` class:
+
+`class { 'ntp_service::notify': }`
+
+Should look like this:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/b2c476b2-6201-4978-be47-482b10929a84)
+
+2. Add this code to the end of the `init.pp` file:
+
+```
+class ntp_service::notify {
+  exec { 'check_ntp_status':
+    command     => '/usr/sbin/service ntp status',
+    refreshonly => true,
+    logoutput   => true,
+    notify      => Notify['ntp_status'],
+  }
+
+  notify { 'ntp_status':
+    message  => inline_template('<% if @status == "running" -%>NTP service is running<% else -%>NTP service is not running<% end -%>'),
+    withpath => false,
+    subscribe => Exec['check_ntp_status'],
+  }
+}
+
+```
+
+3. Run `test_puppet_agent` ( This should run without errors)
+
+Current output: The NTP service is not running
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/3c827129-e7ac-431a-ac7a-ffbb61489c31)
