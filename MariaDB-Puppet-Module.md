@@ -1,6 +1,6 @@
 # Module Setup
 
-1. Create module structure in `/etc/puppetlabs/code/modules` directory:
+1. Create module structure in `/etc/puppetlabs/code/modules` directory in your `mgmt` server:
 
 ```
 mariadb
@@ -26,9 +26,47 @@ Structure should look like this:
 
 # Create a MariaDB install class
 
+1. Inside your `install.pp` file, put in the following code:
+
+```
+class mariadb::install {
+  package { "mariadb-server" :
+            ensure => present,
+            require => User["mysql"],
+}
+user { "mysql":
+       ensure => present,
+       comment => "MariaDB user",
+       gid => "mysql",
+       shell => "/bin/false",
+       require => Group["mysql"],
+}
+group { "mysql" :
+        ensure => present,
+ }
+}
+```
+
+
+
 # Create a MariaDB config class
 
+1. Inside your `config.pp` file, put in the following code:
+
+```
+
+```
+
 # Create a MariaDB service class
+
+
+1. Inside your `service.pp` file, put in the following code:
+
+```
+
+```
+
+
 
 # Combine the classes in `init.pp` and Apply to DB server
 
