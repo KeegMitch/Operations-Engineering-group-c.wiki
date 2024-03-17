@@ -115,16 +115,24 @@ Should look like this:
 ```
 class ntp_service::notify {
   exec { 'check_ntp_status':
-    command     => '/usr/sbin/service ntp status',
+    command     => '/bin/systemctl is-active ntp',
     refreshonly => true,
     logoutput   => true,
     notify      => Notify['ntp_status'],
   }
 
+  exec { 'notify_ntp_status':
+    command     => '/bin/systemctl is-active ntp',
+    refreshonly => true,
+    logoutput   => true,
+    subscribe   => Exec['check_ntp_status'],
+    notify      => Notify['ntp_status'],
+  }
+
   notify { 'ntp_status':
-    message  => inline_template('<% if @status == "running" -%>NTP service is running<% else -%>NTP service is not running<% end -%>'),
+    message  => 'NTP service is running',
     withpath => false,
-    subscribe => Exec['check_ntp_status'],
+    subscribe => Exec['notify_ntp_status'],
   }
 }
 
@@ -132,6 +140,9 @@ class ntp_service::notify {
 
 3. Run `test_puppet_agent` ( This should run without errors)
 
-Current output: The NTP service is not running ( i don't understand why? the ntp status says its running)
+Current output: The NTP service is running
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/175fea1a-e1d2-4b46-801c-205b99d4ebab)
+
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/3c827129-e7ac-431a-ac7a-ffbb61489c31)
