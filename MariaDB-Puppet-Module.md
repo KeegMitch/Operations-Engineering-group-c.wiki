@@ -13,7 +13,7 @@ mariadb/templates
 
 ```
 
-To get a copy of the `50-server.cnf`file, go to the [OE2 repository](https://github.com/OlayinkaOP/OE2.git)
+To get a copy of the `50-server.cnf` file, go to the [OE2 repository](https://github.com/OlayinkaOP/OE2.git)
 
 Structure should look like this:
 
