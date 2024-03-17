@@ -99,17 +99,20 @@ class mariadb::service {
 
 # Combine the classes in `init.pp` and Apply to DB server
 
-1. Add this to the init.pp file:
+1. Add this to the init.pp file inside the module:
 
 ```
 class mariadb {
   include mariadb::install, mariadb::config, mariadb::service
 }
 ```
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1d4dd476-399b-434c-ae1c-76bf8e8c653a)
+
 2. Add the module to the `site.pp` file:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/6089e4de-4c85-4af0-b8c9-1955baa6dcde)
 
 3. Test the puppet agent using our alias, `test_puppet_agent` inside the `db` server
+
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/61a90798-3e5f-4868-8f58-3851baa956b4)
 
