@@ -18,41 +18,44 @@ ntp_service/templates
 1. Inside the `init.pp` file, put in the following code: 
 ```
 class ntp_service {
-  include install, config, service
+  class { 'ntp_service::install': }
+  class { 'ntp_service::config': }
+  class { 'ntp_service::service': }
 }
 
-class install {
-  package { "ntp":
+class ntp_service::install {
+  package { 'ntp':
     ensure => present,
   }
 }
 
-class config {
-  if $hostname == "mgmt-c" {
+class ntp_service::config {
+  if $hostname == 'mgmt-c' {
     $restrict = "restrict 10.25.0.0 mask 255.255.0.0 nomodify notrap"
     $server = "server 127.127.1.0"
     $fudge = "127.127.1.0 stratum 10"
   } else {
-    $restrict = ""
+    $restrict = ''
     $server = "server mgmt-c.foo.org.nz prefer"
-    $fudge = ""
+    $fudge = ''
   }
 
-  file { "/etc/ntp.conf":
+  file { '/etc/ntp.conf':
     ensure => present,
-    owner => "root",
-    group => "root",
-    mode => "0444",
+    owner => 'root',
+    group => 'root',
+    mode => '0444',
     content => template("ntp_service/ntp.conf.erb"),
   }
 }
 
-class service {
-  service { "ntp":
+class ntp_service::service {
+  service { 'ntp':
     ensure => running,
     enable => true,
   }
 }
+
 
 ```
 
@@ -85,9 +88,15 @@ class service {
 
 **Note:** The alias to this is `connect_puppet_agent`, the alias `test_puppet_agent` is for this command: `sudo /opt/puppetlabs/puppet/bin/puppet agent --test`. The aliases have been configured and documented on this page: [Creating Aliases](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Creating-aliases)
 
-As it currently stands we have an error with testing it: 
+This is what the output should be when you run connect puppet agent:
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/f5286016-9e2c-4c5c-abd7-29f33c18b442)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8185a09f-64a5-4134-8941-678861ef282f)
+
+
+And test puppet agent:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/4e8c60b5-edcb-4b87-8551-1bca0b472018)
+
 
 
 
