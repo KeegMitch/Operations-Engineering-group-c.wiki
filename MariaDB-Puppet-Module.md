@@ -50,6 +50,10 @@ class mariadb::install {
 
 ```
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/5bb858d2-2838-4841-b7b2-59589afb7a63)
+
+
+
 # Create a MariaDB config class
 
 1. Inside your `config.pp` file, put in the following code:
