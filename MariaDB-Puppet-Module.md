@@ -69,6 +69,10 @@ class mariadb::config {
 
 ```
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/c632f99a-7a94-41a8-8814-bd9abd032be9)
+
+
+
 # Create a MariaDB service class
 
 ```
