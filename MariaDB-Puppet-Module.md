@@ -73,3 +73,4 @@ class mariadb::install {
 
 # Combine the classes in `init.pp` and Apply to DB server
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/6089e4de-4c85-4af0-b8c9-1955baa6dcde)
