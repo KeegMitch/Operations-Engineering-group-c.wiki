@@ -132,6 +132,6 @@ class ntp_service::notify {
 
 3. Run `test_puppet_agent` ( This should run without errors)
 
-Current output: The NTP service is not running
+Current output: The NTP service is not running ( i don't understand why? the ntp status says its running)
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/3c827129-e7ac-431a-ac7a-ffbb61489c31)
