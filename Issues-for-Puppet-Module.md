@@ -54,6 +54,17 @@ changing indentation to the init.pp to be consistent with the lab:
 
 ## Solution that works!
 
+
+Use This command to get error messages
+
+
+```sudo less /var/log/puppetlabs/puppetserver/puppetserver.log```
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/cd66b45d-d824-498a-8fe9-d2cebc746cb6)
+
+
+
 - Add namespaces to the classes in `init.pp`
 
 ```
