@@ -16,6 +16,10 @@ mariadb/templates
 
 To get a copy of the `50-server.cnf` file, go to the [OE2 repository](https://github.com/OlayinkaOP/OE2.git)
 
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/fd4d8962-078b-45e9-9131-ce4908b969ae)
+
+
 Structure should look like this:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/417c481a-f2dc-4d9c-83ab-eb8114d52183)
