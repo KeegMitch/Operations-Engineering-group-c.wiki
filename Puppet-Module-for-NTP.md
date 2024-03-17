@@ -102,7 +102,7 @@ And test puppet agent:
 
 # Notify the User
 
-1. Inside the init.pp file, add this to the `ntp_service` class:
+1. Inside the `init.pp` file, add this to the `ntp_service` class:
 
 `class { 'ntp_service::notify': }`
 
