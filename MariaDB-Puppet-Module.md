@@ -112,7 +112,8 @@ class mariadb {
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/6089e4de-4c85-4af0-b8c9-1955baa6dcde)
 
-3. Test the puppet agent using our alias, `test_puppet_agent` inside the `db` server
+3. Test and connect the puppet agent using our alias, `connect_puppet_agent` inside the `db` server
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/61a90798-3e5f-4868-8f58-3851baa956b4)
 
+**Note:** in this screenshot the command used here has the alias `connect_puppet_agent`
