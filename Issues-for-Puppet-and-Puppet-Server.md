@@ -79,3 +79,57 @@ Which led to this
 The site.pp was in the wrong folder it needed to be in etc/puppetlabs/code/environments/production/manifests/
 
 It was instead in etc/puppet/code/environments/production/manifests/
+
+
+## Solution that works!
+
+- Add namespaces to the classes in `init.pp`
+
+```
+class ntp_service {
+  # Include the classes with separate names to avoid conflicts
+  class { 'ntp_service::install': }
+  class { 'ntp_service::config': }
+  class { 'ntp_service::service': }
+}
+
+# Define the classes with separate names within the ntp_service module
+class ntp_service::install {
+  package { 'ntp':
+    ensure => present,
+  }
+}
+
+class ntp_service::config {
+  if $hostname == 'mgmt-c' {
+    $restrict = "restrict 10.25.0.0 mask 255.255.0.0 nomodify notrap"
+    $server = "server 127.127.1.0"
+    $fudge = "127.127.1.0 stratum 10"
+  } else {
+    $restrict = ''
+    $server = "server mgmt-c.foo.org.nz prefer"
+    $fudge = ''
+  }
+
+  file { '/etc/ntp.conf':
+    ensure => present,
+    owner => 'root',
+    group => 'root',
+    mode => '0444',
+    content => template("ntp_service/ntp.conf.erb"),
+  }
+}
+
+class ntp_service::service {
+  service { 'ntp':
+    ensure => running,
+    enable => true,
+  }
+}
+
+```
+
+Outputs this:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/e0d8e3dd-c2f0-445e-afe0-aaeb52eed103)
+
