@@ -7,6 +7,8 @@ When Nagios detects a problem, it sends out alerts for system administrators to 
 
 # Install Nagios
 
+_Reference: https://support.nagios.com/kb/article/nagios-core-installing-nagios-core-from-source-96.html#Ubuntu_ 
+
 1. 
 
 
