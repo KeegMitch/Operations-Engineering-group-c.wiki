@@ -9,6 +9,9 @@ When Nagios detects a problem, it sends out alerts for system administrators to 
 
 _Reference: https://support.nagios.com/kb/article/nagios-core-installing-nagios-core-from-source-96.html#Ubuntu_ 
 
+_**Note:** Our servers are using Ubuntu version 18.04 LTS_
+
+
 1. 
 
 
