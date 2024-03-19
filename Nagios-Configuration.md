@@ -6,3 +6,7 @@ When Nagios detects a problem, it sends out alerts for system administrators to 
 
 
 # Install Nagios
+
+1. 
+
+
