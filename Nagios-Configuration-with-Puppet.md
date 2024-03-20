@@ -20,9 +20,28 @@ modules/nagios/manifests/service.pp
 modules/nagios/manifests/config.pp
 ```
 
-2. Create the Install class
+2. Create the Classes
+
+A. Install
 
 Should create a nagios group and user. It should also install the nagios3 package
+
+```
+Placeholder
+```
+
+B. Service
+
+
+The Service class should enable the nagios3 service and make sure that it is running. When running the service should be reachable by its web interface at "http://<your server ip>/nagios3" in a web browser
+
+```
+Placeholder
+```
+
+C. Config
+
+
 
 ```
 Placeholder
