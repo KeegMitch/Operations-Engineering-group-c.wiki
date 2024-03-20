@@ -21,6 +21,11 @@ modules/nagios/manifests/config.pp
 modules/nagios/manifests/init.pp
 ```
 
+Example of structure
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/f3ff5be7-e638-4dc2-8f94-326cc7d91c76)
+
+
 2. Create the Classes
 
 A. Install
