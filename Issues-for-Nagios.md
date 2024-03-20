@@ -69,5 +69,23 @@ Error:
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/448d5813-5970-4c91-8d43-c9ab013e3fd2)
 
 
+Modified the code to just using the -c flag :
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/3cbe67b7-9248-460f-8d01-a154b729b263)
+
+
+Now I get this when testing it:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/bfcb80ce-e959-4119-b905-f26ddacdd521)
+
+I got rid of the files part of the path here:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/cee93c0f-247e-4185-986e-f6dd7d28e41a)
+
+
+Now I get no errors:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d5c73079-e6b3-43d0-82fc-ab052c853de3)
+
 
 
