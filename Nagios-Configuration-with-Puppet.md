@@ -222,3 +222,10 @@ Using the IP address of the management server with/nagios3, in our case it's thi
 If you ever forget the actual password to login as nagiosadmin, use this command with caution: `sudo htpasswd /etc/nagios3/htpasswd.users nagiosadmin`
 
 Keep an eye on this error log:  `sudo tail -n 50 /var/log/apache2/error.log`
+
+
+I found this in the error log, which seems to point to some misconfiguration to the htpasswd:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/626c6c0c-9dfd-49e0-bb3b-7264c534cb32)
+
+
