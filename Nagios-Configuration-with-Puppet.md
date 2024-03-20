@@ -18,6 +18,7 @@ modules/nagios/manifests
 modules/nagios/manifests/install.pp
 modules/nagios/manifests/service.pp
 modules/nagios/manifests/config.pp
+modules/nagios/manifests/init.pp
 ```
 
 2. Create the Classes
