@@ -32,12 +32,15 @@ This is the current config.pp
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/50239842-78ca-432a-84be-15d98891362e)
 
-Looks like the system nagios3 is running? 
+Looks like the system nagios3 is running? `sudo systemctl status nagios3`
 
 Fixed the service name in `service.pp`:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d7502206-9d27-4398-a403-072c4d57121e)
 
+Now we're not getting that error
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1fb29503-4ef4-4e25-ad1d-7b128e4eb940)
 
 
 
