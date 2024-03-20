@@ -68,6 +68,8 @@ B. Service
 
 The Service class should enable the nagios3 service and make sure that it is running. When running the service should be reachable by its web interface at "http://<your server ip>/nagios3" in a web browser
 
+
+
 ```
 class nagios::service {
 
@@ -81,7 +83,7 @@ class nagios::service {
   # Define Apache virtual host for Nagios web interface
   file { '/etc/apache2/sites-available/nagios.conf':
     ensure  => present,
-    content => template('nagios/apache_vhost.erb'),  # Use a template for flexibility
+    content => template('apache_vhost.erb'),  # Use a template for flexibility
     require => Package['apache2'],
     notify  => Service['apache2'],
   }
