@@ -15,7 +15,9 @@ When Nagios detects a problem, it sends out alerts for system administrators to 
 modules/nagios/files
 modules/nagios/templates
 modules/nagios/manifests
-
+modules/nagios/manifests/install.pp
+modules/nagios/manifests/service.pp
+modules/nagios/manifests/config.pp
 
 ```
 
