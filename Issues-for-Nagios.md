@@ -97,3 +97,12 @@ I get this error:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/e9eb29ea-27d8-4197-95f1-34e611c55bc3)
 
+### Resolving the nagios_hosts error
+
+Create a template in the templates folder:
+
+`sudo touch ppt_hosts.cfg.erb`
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/09112e4e-8b58-4b2f-b22c-730b9b023c96)
+
+
