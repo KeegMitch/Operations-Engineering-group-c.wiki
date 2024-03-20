@@ -97,6 +97,8 @@ Only on `mgmt` server
 1. First test with the nagios install class:
 
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/6ccd4341-078b-4dc2-a843-eefc2de9e1f5)
+
 
 
 
