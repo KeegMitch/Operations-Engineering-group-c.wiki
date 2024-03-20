@@ -145,19 +145,66 @@ template { "/etc/nagios3/conf.d/ppt_hosts.cfg":
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/270f73b3-63b5-46d3-836d-5e7e935a559b)
 
 
-Creating a new file called nagios_host.pp
-
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8ef65a6a-4fc6-4b72-b92f-d571c789b9af)
 
 
-including in the config.pp
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/80fb71fe-4b31-4ed8-b295-7e40c3c8eb9c)
+including this code in the config.pp for nagios host:
+
+```
+# Define the nagios_host resource to monitor the status of the database server
+  define nagios_host (
+    $target,
+    $host_alias,
+    $check_period,
+    $max_check_attempts,
+    $check_command,
+    $notification_interval,
+    $notification_period,
+    $notification_options,
+    $mode,
+  ) {
+    file { "/etc/nagios3/conf.d/ppt_hosts.cfg":
+      ensure  => present,
+      content => "
+define host {
+  use                     linux-server
+  host_name               ${title}
+  alias                   ${host_alias}
+  address                 ${target}
+  check_period            ${check_period}
+  max_check_attempts      ${max_check_attempts}
+  check_command           ${check_command}
+  notification_interval   ${notification_interval}
+  notification_period     ${notification_period}
+  notification_options    ${notification_options}
+}
+",
+      mode    => $mode,
+      require => File['/etc/nagios3/conf.d'],
+    }
+  }
+
+  # Use the custom nagios_host resource type to define the Nagios host
+  nagios::config::nagios_host { "db-c.foo.org.nz":
+    target                => "db-c.foo.org.nz",
+    host_alias            => "db",
+    check_period          => "24x7",
+    max_check_attempts    => 3,
+    check_command         => "check-host-alive",
+    notification_interval => 30,
+    notification_period   => "24x7",
+    notification_options  => "d,u,r",
+    mode                  => "0444",
+  }
+```
 
 
 
 
 Testing:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/88bf2684-3140-4953-82b0-64b107341c9f)
+
 
 
 
