@@ -28,6 +28,13 @@ This is the current config.pp
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/e72fada7-fab4-4da2-8bbd-bf790794ee74)
 
+
+
+### Current config is messing up the puppet agent, now the service isn't running:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/7a11962b-6003-44b4-8085-dba3ae9d4486)
+
+
 # Solutions attempted
 
 
