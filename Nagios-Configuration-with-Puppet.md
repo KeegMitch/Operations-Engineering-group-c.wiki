@@ -86,6 +86,8 @@ class nagios {
   include nagios::install, nagios::service, nagios::config
 }
 ```
+3. Add the module to the `site.pp` file
+
 
 # Apply the Nagios Module
 
