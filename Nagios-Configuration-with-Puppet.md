@@ -148,7 +148,7 @@ file { "/etc/nagios3/conf.d":
 define host {
   use                     linux-server
   host_name               ${title}
-  alias                   ${host_alias}
+  host_alias              ${host_alias}
   address                 ${target}
   check_period            ${check_period}
   max_check_attempts      ${max_check_attempts}
