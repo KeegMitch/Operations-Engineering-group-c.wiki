@@ -151,7 +151,9 @@ Creating a new file called nagios_host.pp
 
 
 including in the config.pp
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/aa6c8939-067f-4986-9433-9e1add24eded)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/80fb71fe-4b31-4ed8-b295-7e40c3c8eb9c)
+
 
 
 
