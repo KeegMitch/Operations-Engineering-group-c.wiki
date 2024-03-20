@@ -90,6 +90,9 @@ Now I get no errors:
 
 Setting up nagios host:
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/f04468ff-2988-47d1-9e22-c2eaa58c2964)
+
+
 I get this error:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/e9eb29ea-27d8-4197-95f1-34e611c55bc3)
