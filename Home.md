@@ -24,6 +24,7 @@ Some links of problems we've faced based on various aspects of System admin
 
 - [Puppet and Puppet Server Issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-Puppet-and-Puppet-Server)
 - [Puppet Module Issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-Puppet-Module)
+- [Nagios puppet config issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-Nagios)
 
 
 
