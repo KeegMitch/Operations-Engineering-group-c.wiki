@@ -8,7 +8,7 @@ When Nagios detects a problem, it sends out alerts for system administrators to 
 # Setting up a Nagios Module
 
 
-1. Create a Module structure in the ''' etc/puppetlabs/code/modules '''  directory
+1. Create a Module structure in the ```etc/puppetlabs/code/modules```  directory
 
 
 ```
