@@ -102,4 +102,22 @@ Create a template in the templates folder:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/09112e4e-8b58-4b2f-b22c-730b9b023c96)
 
+add this code:
+
+```
+define host {
+  host_name  <%= @hostname %>
+  alias       <%= @alias %>
+  check_period  <%= @check_period %>
+  max_check_attempts <%= @max_check_attempts %>
+  check_command  <%= @check_command %>
+  notification_interval <%= @notification_interval %>
+  notification_period <%= @notification_period %>
+  notification_options <%= @notification_options %>
+  mode      <%= @mode %>
+}
+
+```
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d91e0bd1-0142-44cd-8242-b3a7b993db16)
 
