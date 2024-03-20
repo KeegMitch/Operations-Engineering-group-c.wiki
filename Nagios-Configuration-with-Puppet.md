@@ -133,6 +133,53 @@ file { "/etc/nagios3/conf.d":
     require => Class["nagios::install"],
   }
 
+# Define the nagios_host resource to monitor the status of the database server
+  define nagios_host (
+    $target,
+    $host_alias,
+    $check_period,
+    $max_check_attempts,
+    $check_command,
+    $notification_interval,
+    $notification_period,
+    $notification_options,
+    $mode,
+  ) {
+    file { "/etc/nagios3/conf.d/ppt_hosts.cfg":
+      ensure  => present,
+      content => "
+define host {
+  use                     linux-server
+  host_name               ${title}
+  alias                   ${host_alias}
+  address                 ${target}
+  check_period            ${check_period}
+  max_check_attempts      ${max_check_attempts}
+  check_command           ${check_command}
+  notification_interval   ${notification_interval}
+  notification_period     ${notification_period}
+  notification_options    ${notification_options}
+}
+",
+      mode    => $mode,
+      require => File['/etc/nagios3/conf.d'],
+    }
+  }
+
+  # Use the custom nagios_host resource type to define the Nagios host
+  nagios::config::nagios_host { "db-c.foo.org.nz":
+    target                => "db-c.foo.org.nz",
+    host_alias            => "db",
+    check_period          => "24x7",
+    max_check_attempts    => 3,
+    check_command         => "check-host-alive",
+    notification_interval => 30,
+    notification_period   => "24x7",
+    notification_options  => "d,u,r",
+    mode                  => "0444",
+  }
+  
+}
 
 ```
 
