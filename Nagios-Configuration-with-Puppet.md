@@ -93,6 +93,9 @@ class nagios {
 
 Only on `mgmt` server
 
+1. First test with the nagios install class:
+
+
 
 
 
