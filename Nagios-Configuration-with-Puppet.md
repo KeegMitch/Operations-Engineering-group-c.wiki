@@ -213,5 +213,9 @@ Screenshot is when adding the htpasswd and conf.d files
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/b4c16cae-6203-4856-b648-ac4d86a55a61)
 
 
+Screenshot for when adding the nagios host part:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1e2ca878-4142-42f4-9785-df764d5b0256)
+
 
 
