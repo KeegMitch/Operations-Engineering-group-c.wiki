@@ -20,7 +20,13 @@ modules/nagios/manifests/service.pp
 modules/nagios/manifests/config.pp
 ```
 
+2. Create the Install class
 
+Should create a nagios group and user. It should also install the nagios3 package
+
+```
+Placeholder
+```
 
 
 # Apply the Nagios Module
