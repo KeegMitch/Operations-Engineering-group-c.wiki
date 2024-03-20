@@ -30,8 +30,9 @@ Example of structure
 
 A. Install
 
-Should create a nagios group and user. It should also install the nagios3 package
-Note that there are a lot of prerequisite packages that need to be installed: https://support.nagios.com/kb/article/nagios-core-installing-nagios-core-from-source-96.html#Ubuntu 
+Should create a nagios group and user. It should also install the nagios3 package.
+
+_Note that there are a lot of prerequisite packages that need to be installed: https://support.nagios.com/kb/article/nagios-core-installing-nagios-core-from-source-96.html#Ubuntu_
 
 ```
 class nagios::install {
