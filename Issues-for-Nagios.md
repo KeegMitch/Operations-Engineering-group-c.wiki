@@ -59,4 +59,10 @@ Got this error, which relates to the exec code:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c61c5705-9236-4e0b-becd-eff0e4468152)
 
+Changed it to this code:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/5f045b8f-52ad-4395-a194-192de4b06d48)
+
+
+
 
