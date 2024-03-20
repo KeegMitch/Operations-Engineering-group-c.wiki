@@ -5,13 +5,17 @@ Nagios is a tool that monitors multiple servers, and network services like HTTP,
 When Nagios detects a problem, it sends out alerts for system administrators to promptly fix any critical errors in our servers that arise before they escalate into bigger problems. 
 
 
-# Install Nagios
-
-_Reference: https://support.nagios.com/kb/article/nagios-core-installing-nagios-core-from-source-96.html#Ubuntu_ 
-
-_**Note:** Our servers are using Ubuntu version 18.04 LTS_
+# Setting up a Nagios Module
 
 
 1. 
+
+
+# Apply the Nagios Module
+
+Only on `mgmt` server
+
+
+
 
 
