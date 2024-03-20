@@ -89,6 +89,7 @@ C. Config
 
 ```
 class nagios::config {
+# File resource that manages the nagios config file
   file { "/etc/nagios3/nagios.cfg":
     ensure  => present,
     source  => "puppet:///modules/nagios/nagios.cfg",
@@ -97,23 +98,30 @@ class nagios::config {
     notify  => Class["nagios::service"],
   }
 
+# File resource to manage usernames and passwords
+
+exec { "create-htpasswd":
+    command => "/usr/bin/htpasswd  -c /etc/puppetlabs/code/modules/nagios/files/htpasswd.users nagiosadmin",
+    creates => "/etc/puppetlabs/code/modules/nagios/files/htpasswd.users",
+    require => Class["nagios::install"],
+    notify  => Class["nagios::service"],
+    path    => '/bin:/sbin:/usr/bin:/usr/sbin',
+
+  }
+
   file { "/etc/nagios3/htpasswd.users":
     ensure  => present,
-    source  => "puppet:///modules/nagios/htpasswd.users", // Update this line with the correct path
+    source  => "puppet:///modules/nagios/htpasswd.users",
     mode    => "0600",
     owner   => "nagios",
     group   => "nagios",
-    require => Class["nagios::install"],
+    require => Exec["create-htpasswd"],
     notify  => Class["nagios::service"],
   }
 
-  exec { "create-htpasswd":
-    command => "/usr/bin/htpasswd -c /etc/nagios3/htpasswd.users nagiosadmin",
-    creates => "/etc/nagios3/htpasswd.users",
-    require => File["/etc/nagios3/htpasswd.users"],
-    notify  => Class["nagios::service"],
-  }
-}
+
+# File resource that ensures the /etc/nagios3/conf.d directory is present,
+# sets its group ownership to puppet, and its mode to 0775
 
 
 ```
