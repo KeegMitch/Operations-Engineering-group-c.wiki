@@ -1,3 +1,31 @@
 Attempting different service.pp codes
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/046275e4-0f95-4668-adf7-6e54bbb55446)
+
+
+
+
+
+
+From what i can tell it might be a problem with the difference between nagios and nagios3 because of this
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/8ea63910-764a-4454-905a-98b9a5b9e2c0)
+
+
+
+
+Latest error.
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/45cfb365-4910-4572-9e16-a6da1b853b1f)
+
+
+This is the current service.pp
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/82ebbce8-9031-4ea1-b074-04653a35068a)
+
+This is the current config.pp
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/e72fada7-fab4-4da2-8bbd-bf790794ee74)
+
+
+
