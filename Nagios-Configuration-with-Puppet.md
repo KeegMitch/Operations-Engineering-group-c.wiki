@@ -218,4 +218,10 @@ Screenshot for when adding the nagios host part:
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1e2ca878-4142-42f4-9785-df764d5b0256)
 
 
+# Connecting to the Nagios server
+
+Using the IP address of the management server with/nagios3, in our case it's this url: `http://13.75.139.159/nagios3`
+
+If you ever forget the actual password to login as nagiosadmin, use this command with caution: `sudo htpasswd /etc/nagios3/htpasswd.users nagiosadmin`
+
 
