@@ -13,6 +13,7 @@
 - [Puppet Modules](Puppet-Module)
 - [Puppet Module for NTP](Puppet-Module-for-NTP)
 - [Maria DB Puppet Module](MariaDB-Puppet-Module)
+- [Nagios Configuration with Puppet](Nagios-Configuration-with-Puppet)
 
 
 
