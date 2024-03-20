@@ -121,3 +121,26 @@ define host {
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d91e0bd1-0142-44cd-8242-b3a7b993db16)
 
+```
+template { "/etc/nagios3/conf.d/ppt_hosts.cfg":
+  source => "templates/ppt_hosts.cfg.erb",
+  owner  => "nagios",
+  group  => "nagios",
+  mode   => "0444",
+  variables => {
+    hostname       => "db-c.foo.org.nz",
+    alias           => "db",
+    check_period   => "24x7",
+    max_check_attempts => 3,
+    check_command  => "check-host-alive",
+    notification_interval => 30,
+    notification_period => "24x7",
+    notification_options => "d,u,r",
+  }
+}
+
+```
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/270f73b3-63b5-46d3-836d-5e7e935a559b)
+
