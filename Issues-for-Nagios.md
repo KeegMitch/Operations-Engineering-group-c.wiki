@@ -31,9 +31,6 @@ This is the current config.pp
 # Solutions attempted
 
 
-
-# Solution that works
-
 This is in regard to the `service.pp` file:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/50239842-78ca-432a-84be-15d98891362e)
