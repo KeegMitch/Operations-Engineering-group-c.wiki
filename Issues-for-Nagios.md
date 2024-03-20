@@ -61,9 +61,12 @@ Got this error, which relates to the exec code:
 
 Changed it to this code:
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/68db0cd8-6d48-4b15-8e02-63e5de5ac153)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/84ea56b3-9eba-4a3c-953d-78cd92468094)
 
 
+Error:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/448d5813-5970-4c91-8d43-c9ab013e3fd2)
 
 
 
