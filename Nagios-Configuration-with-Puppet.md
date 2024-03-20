@@ -80,25 +80,6 @@ class nagios::service {
     require => Class['nagios::install'],
   }
 
-  # Define Apache virtual host for Nagios web interface
-  file { '/etc/apache2/sites-available/nagios.conf':
-    ensure  => present,
-    content => template('apache_vhost.erb'),  # Use a template for flexibility
-    require => Package['apache2'],
-    notify  => Service['apache2'],
-  }
-
-  # Manage firewall for HTTP access
-  package { 'ufw':
-    ensure => installed,
-  }
-
-  exec { 'allow_port_80':
-    command => 'ufw allow 80',
-    unless  => 'ufw status | grep "80/tcp"',
-    require => Package['ufw'],
-  }
-
 }
 ```
 
