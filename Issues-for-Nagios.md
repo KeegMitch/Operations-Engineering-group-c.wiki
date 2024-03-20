@@ -96,7 +96,7 @@ I get this error:
 
 ### Resolving the nagios_hosts error
 
-Create a template in the templates folder:
+Create a template in the templates folder (this di not work):
 
 `sudo touch ppt_hosts.cfg.erb`
 
@@ -146,7 +146,7 @@ template { "/etc/nagios3/conf.d/ppt_hosts.cfg":
 
 
 
-
+This solution below worked:
 
 including this code in the config.pp for nagios host:
 
@@ -205,6 +205,18 @@ Testing:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/88bf2684-3140-4953-82b0-64b107341c9f)
 
+
+
+
+### Issues with login to Nagios web server
+
+With the current confg.pp file, There is most likely an issue with how the htpasswd is configured. 
+
+At this stage we can connect to the nagios web server, but it prompts a login, however the login for nagiosadmin doesnt work even when trying to change the password:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/9e2acfb2-24a6-43a1-90b2-1d45dc95974c)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c283268d-9fb4-4138-a0d1-cfda57f76164)
 
 
 
