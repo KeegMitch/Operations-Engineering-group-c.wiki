@@ -28,7 +28,24 @@ A. Install
 Should create a nagios group and user. It should also install the nagios3 package
 
 ```
-Placeholder
+class nagios::install {
+  # Ensure the Nagios group exists
+  group { 'nagios':
+    ensure => present,
+  }
+
+  # Ensure the Nagios user exists and belongs to the Nagios group
+  user { 'nagios':
+    ensure  => present,
+    gid     => 'nagios',
+    require => Group['nagios'],
+  }
+
+  # Install the Nagios package
+  package { 'nagios3':
+    ensure => installed,
+  }
+}
 ```
 
 B. Service
