@@ -31,9 +31,13 @@ Example of structure
 A. Install
 
 Should create a nagios group and user. It should also install the nagios3 package
+Note that there are a lot of prerequisite packages that need to be installed: https://support.nagios.com/kb/article/nagios-core-installing-nagios-core-from-source-96.html#Ubuntu 
 
 ```
 class nagios::install {
+  # Prerequisite packages
+  $prerequisite_packages = ['autoconf', 'gcc', 'libc6', 'make', 'wget', 'unzip', 'apache2', 'php', 'libapache2-mod-php7.2', 'libgd-dev']
+
   # Ensure the Nagios group exists
   group { 'nagios':
     ensure => present,
@@ -46,8 +50,8 @@ class nagios::install {
     require => Group['nagios'],
   }
 
-  # Install Apache
-  package { 'apache2':
+  # Install prerequisite packages
+  package { $prerequisite_packages:
     ensure => installed,
   }
 
@@ -58,7 +62,6 @@ class nagios::install {
   }
 }
 ```
-
 B. Service
 
 
