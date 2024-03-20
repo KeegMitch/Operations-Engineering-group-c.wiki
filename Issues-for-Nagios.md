@@ -34,6 +34,9 @@ This is the current config.pp
 
 Looks like the system nagios3 is running? 
 
+Fixed the service name in `service.pp`:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d7502206-9d27-4398-a403-072c4d57121e)
 
 
 
