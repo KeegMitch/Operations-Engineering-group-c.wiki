@@ -69,7 +69,44 @@ B. Service
 The Service class should enable the nagios3 service and make sure that it is running. When running the service should be reachable by its web interface at "http://<your server ip>/nagios3" in a web browser
 
 ```
-Placeholder
+class nagios::service {
+  # Ensure the Nagios service is enabled and running
+  service { 'nagios3':
+    ensure => running,
+    enable => true,
+    require => Class['nagios::install'],
+  }
+
+  # Define Apache virtual host for Nagios web interface and allow port 80, HTTP protocol, in firewall
+  $public_ip = '13.75.139.159'
+  
+  file { '/etc/apache2/sites-available/nagios.conf':
+    ensure  => present,
+    content => "Listen 80\n"
+               "<VirtualHost *:80>\n"
+               "  ServerName ${public_ip}\n"
+               "  Alias /nagios3 /usr/share/nagios3/htdocs\n\n"
+               "  <Directory /usr/share/nagios3/htdocs>\n"
+               "    Options +ExecCGI\n"
+               "    AllowOverride None\n"
+               "    Require all granted\n"
+               "  </Directory>\n"
+               "</VirtualHost>\n",
+    require => Package['apache2'],
+    notify  => Service['apache2'],
+  }
+
+  # Ensure that firewall allows incoming traffic on port 80, for HTTP
+  package { 'ufw':
+    ensure => installed,
+  }
+  
+  exec { 'allow_port_80':
+    command => 'ufw allow 80',
+    unless  => 'ufw status | grep "80/tcp"',
+    require => Package['ufw'],
+  }
+}
 ```
 
 C. Config
