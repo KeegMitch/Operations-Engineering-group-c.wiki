@@ -1,3 +1,4 @@
+# Problems 
 Attempting different service.pp codes
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/046275e4-0f95-4668-adf7-6e54bbb55446)
@@ -27,5 +28,15 @@ This is the current config.pp
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/e72fada7-fab4-4da2-8bbd-bf790794ee74)
 
+# Solutions attempted
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/50239842-78ca-432a-84be-15d98891362e)
+
+Looks like the system nagios3 is running? 
+
+
+
+
+
+# Solution that works
 
