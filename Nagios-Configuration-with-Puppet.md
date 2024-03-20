@@ -88,7 +88,27 @@ C. Config
 
 
 ```
-Placeholder
+class nagios::config {
+# File resource that manages the nagios config file
+  file { "/etc/nagios3/nagios.cfg":
+    ensure  => present,
+    source  => "puppet:///modules/nagios/nagios.cfg",
+    mode    => "0644",
+    require => Class["nagios::install"],
+    notify  => Class["nagios::service"],
+  }
+
+# File resource to manage usernames and passwords
+
+ file { "/etc/nagios3/htpasswd.users":
+    ensure  => present,
+    exec    => "/usr/bin/htpasswd -cb /etc/nagios3/htpasswd.users nagiosadmin",
+    require => File["/etc/puppetlabs/code/modules/nagios/manifests/init.pp"],
+    notify  => Class["nagios::service"],
+  }
+
+}
+
 ```
 
 2. Add the classes to `init.pp`
