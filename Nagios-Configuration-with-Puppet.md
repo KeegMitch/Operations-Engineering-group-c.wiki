@@ -122,6 +122,16 @@ exec { "create-htpasswd":
 
 # File resource that ensures the /etc/nagios3/conf.d directory is present,
 # sets its group ownership to puppet, and its mode to 0775
+# File resource that ensures the /etc/nagios3/conf.d directory is present,
+# sets its group ownership to puppet, and its mode to 0775
+
+file { "/etc/nagios3/conf.d":
+    ensure  => directory,
+    mode    => "0775",
+    owner   => "root",
+    group   => "puppet",
+    require => Class["nagios::install"],
+  }
 
 
 ```
@@ -147,6 +157,13 @@ Only on `mgmt` server
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/6ccd4341-078b-4dc2-a843-eefc2de9e1f5)
 
+
+2. Testing the config.pp
+
+Screenshot is when adding the htpasswd and conf.d files
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/b4c16cae-6203-4856-b648-ac4d86a55a61)
 
 
 
