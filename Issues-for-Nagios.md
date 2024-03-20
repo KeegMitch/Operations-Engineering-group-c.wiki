@@ -49,5 +49,9 @@ Now we're not getting that error
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1fb29503-4ef4-4e25-ad1d-7b128e4eb940)
 
 
+Testing the config.pp stage
+
+Added this:
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/f82bf7f5-861e-43ad-bfd5-ce203da0e106)
 
 
