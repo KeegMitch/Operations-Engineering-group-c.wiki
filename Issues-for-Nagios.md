@@ -52,6 +52,11 @@ Now we're not getting that error
 Testing the config.pp stage
 
 Added this:
+
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/f82bf7f5-861e-43ad-bfd5-ce203da0e106)
+
+Got this error, which relates to the exec code:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c61c5705-9236-4e0b-becd-eff0e4468152)
 
 
