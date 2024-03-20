@@ -219,4 +219,5 @@ At this stage we can connect to the nagios web server, but it prompts a login, h
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c283268d-9fb4-4138-a0d1-cfda57f76164)
 
 
+The issue looks like it's to do with when testing the puppet agent, it doesn't prompt for a password when i use the specific command from the lab, so it's to do with the htpasswd file
 
