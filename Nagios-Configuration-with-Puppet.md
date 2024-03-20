@@ -41,9 +41,15 @@ class nagios::install {
     require => Group['nagios'],
   }
 
-  # Install the Nagios package
+  # Install Apache
+  package { 'apache2':
+    ensure => installed,
+  }
+
+  # Install the Nagios package (nagios3)
   package { 'nagios3':
     ensure => installed,
+    require => Package['apache2'],
   }
 }
 ```
@@ -65,6 +71,13 @@ C. Config
 Placeholder
 ```
 
+2. Add the classes to `init.pp`
+
+```
+class nagios {
+  include nagios::install, nagios::service, nagios::config
+}
+```
 
 # Apply the Nagios Module
 
