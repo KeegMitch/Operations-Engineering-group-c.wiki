@@ -144,3 +144,18 @@ template { "/etc/nagios3/conf.d/ppt_hosts.cfg":
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/270f73b3-63b5-46d3-836d-5e7e935a559b)
 
+
+Creating a new file called nagios_host.pp
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8ef65a6a-4fc6-4b72-b92f-d571c789b9af)
+
+
+including in the config.pp
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/aa6c8939-067f-4986-9433-9e1add24eded)
+
+
+
+Testing:
+
+
+
