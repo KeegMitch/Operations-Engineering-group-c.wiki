@@ -23,6 +23,8 @@ The puppet server, in this case it's our Management server
 **Relating to the Nagios server created in Puppet**
 
 -  `sudo tail -n 50 /var/log/apache2/error.log`
+- `sudo less /var/log/nagios3/nagios.log`
+
 
 
 Link: https://www.puppet.com/docs/pe/2019.8/log-locations-reference.html
