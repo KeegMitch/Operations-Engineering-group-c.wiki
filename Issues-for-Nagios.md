@@ -228,3 +228,27 @@ At this stage we can connect to the nagios web server, but it prompts a login, h
 
 The issue looks like it's to do with when testing the puppet agent, it doesn't prompt for a password when i use the specific command from the lab, so it's to do with the htpasswd file
 
+##  Adding to the config to address config error
+
+adding this to config.pp
+
+```
+# Ensure the resource.cfg file exists
+  file { '/etc/nagios3/resource.cfg':
+    ensure  => present,
+    content => '',  # You can leave it empty or add specific configurations if needed
+    mode    => '0644',
+    require => Class['nagios::install'],
+    notify  => Class['nagios::service'],
+  }
+
+  # Ensure the commands.cfg file exists
+  file { '/etc/nagios3/commands.cfg':
+    ensure  => present,
+    content => '',  # You can leave it empty or add specific configurations if needed
+    mode    => '0644',
+    require => Class['nagios::install'],
+    notify  => Class['nagios::service'],
+  }
+
+```
