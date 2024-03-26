@@ -279,3 +279,10 @@ Removing some problematic files that were created with the config.pp file:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/521baa74-b471-4646-8d83-f217ac982129)
 
+
+Current error:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/0e23e215-195b-49be-b000-7ebe22baa6eb)
+
+At this point I know it's the config.pp code, but I cannot pinpoint without making more errors
+
