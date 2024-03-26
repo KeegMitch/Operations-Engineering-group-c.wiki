@@ -43,6 +43,9 @@ Error when testing the puppet agent:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/620e67b2-12e6-49e2-8f3e-888d535c9530)
 
+It does appear to create the file, but it appears to be complaining about the syntax?
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/370c5cb3-6723-4c2e-8816-19ee5d289c08)
 
 
 # Solutions attempted
