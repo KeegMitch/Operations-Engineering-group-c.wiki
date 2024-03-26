@@ -37,7 +37,7 @@ This is the current config.pp
 
 ## Problem with config.pp in how it's creating ppt_hosts.cfg
 
-Code being used is from the Nagios Puppet Module page.
+Code being used is from the [Nagios Puppet Module](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Nagios-Configuration-with-Puppet#setting-up-a-nagios-module) page.
 
 Error when testing the puppet agent:
 
