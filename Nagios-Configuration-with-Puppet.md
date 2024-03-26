@@ -146,7 +146,6 @@ file { "/etc/nagios3/conf.d":
       ensure  => present,
       content => "
 define host {
-  use                     linux-server
   host_name               ${title}
   host_alias              ${host_alias}
   address                 ${target}
