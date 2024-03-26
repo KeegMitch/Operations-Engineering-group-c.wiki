@@ -48,6 +48,11 @@ It does appear to create the file, but it appears to be complaining about the sy
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/370c5cb3-6723-4c2e-8816-19ee5d289c08)
 
 
+Update, I got rid of just the host_alias part of the config.pp code and now it comes up with this error:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2574bcfe-757f-4e0f-9811-5e93873a0d9e)
+
+
 # Solutions attempted
 
 
