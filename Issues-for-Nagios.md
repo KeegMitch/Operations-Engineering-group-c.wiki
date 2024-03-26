@@ -35,6 +35,16 @@ This is the current config.pp
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/7a11962b-6003-44b4-8085-dba3ae9d4486)
 
 
+## Problem with config.pp in how it's creating ppt_hosts.cfg
+
+Code being used is from the Nagios Puppet Module page.
+
+Error when testing the puppet agent:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/620e67b2-12e6-49e2-8f3e-888d535c9530)
+
+
+
 # Solutions attempted
 
 
