@@ -141,8 +141,9 @@ file { "/etc/nagios3/conf.d":
     $notification_period,
     $notification_options,
     $mode,
+    $prefix = "ppt_"
   ) {
-    file { "/etc/nagios3/conf.d/ppt_hosts.cfg":
+    file { "/etc/nagios3/conf.d/${prefix}hosts.cfg":
       ensure  => present,
       content => "
 define host {
