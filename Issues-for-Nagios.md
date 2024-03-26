@@ -275,3 +275,7 @@ Now getting this error:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2a53e0ec-d4c7-40e0-96e5-3ee943bc0974)
 
+Removing some problematic files that were created with the config.pp file:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/521baa74-b471-4646-8d83-f217ac982129)
+
