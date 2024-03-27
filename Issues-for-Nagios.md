@@ -500,3 +500,7 @@ define service {
 class nagios::services {
 }
 ```
+
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/4a7bba17-b9ce-4ae6-a90f-735b1a922a41)
