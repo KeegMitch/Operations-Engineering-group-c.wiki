@@ -100,14 +100,8 @@ class nagios::config {
 
 # File resource to manage usernames and passwords
 
-exec { "create-htpasswd":
-    command => "/usr/bin/htpasswd  -c /etc/puppetlabs/code/modules/nagios/files/htpasswd.users nagiosadmin",
-    creates => "/etc/puppetlabs/code/modules/nagios/files/htpasswd.users",
-    require => Class["nagios::install"],
-    notify  => Class["nagios::service"],
-    path    => '/bin:/sbin:/usr/bin:/usr/sbin',
-
-  }
+# manually do this step first! 
+# sudo htpasswd  -c  /etc/puppetlabs/code/modules/nagios/files/htpasswd.users nagiosadmin
 
   file { "/etc/nagios3/htpasswd.users":
     ensure  => present,
