@@ -416,3 +416,9 @@ define service {
 }
 }
 ```
+
+
+Have been getting theses errors from it.
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/f8fb0e31-fd42-4d5a-b1b5-db3b43cf2838)
+
