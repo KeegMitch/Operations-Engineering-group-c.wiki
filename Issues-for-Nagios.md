@@ -422,3 +422,81 @@ Have been getting theses errors from it.
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/f8fb0e31-fd42-4d5a-b1b5-db3b43cf2838)
 
+
+Updated service 
+
+
+```
+
+
+  # Define the nagios_service resource to monitor services
+  define nagios_service (
+    $host_name,
+    $service_description,
+    $check_command,
+    $max_check_attempts,
+    $check_interval,
+    $retry_interval,
+    $check_period,
+    $notification_interval,
+    $notification_period,
+    $notification_options,
+    $mode,
+    $prefix = "ppt_"
+  ) {
+    file { "/etc/nagios3/conf.d/${prefix}services.cfg":
+      ensure  => present,
+      content => "
+define service {
+  use                     generic-service
+  host_name               ${host_name}
+  service_description     ${service_description}
+  check_command           ${check_command}
+  max_check_attempts      ${max_check_attempts}
+  check_interval          ${check_interval}
+  retry_interval          ${retry_interval}
+  check_period            ${check_period}
+  notification_interval   ${notification_interval}
+  notification_period     ${notification_period}
+  notification_options    ${notification_options}
+}
+",
+      mode    => $mode,
+      require => File['/etc/nagios3/conf.d'],
+    }
+  }
+
+  # Use the custom nagios_host resource type to define the Nagios host
+  nagios::config::nagios_host { "db-c.foo.org.nz":
+    target                => "db-c.foo.org.nz",
+    host_alias            => "db",
+    check_period          => "24x7",
+    max_check_attempts    => 3,
+    check_command         => "check-host-alive",
+    notification_interval => 30,
+    notification_period   => "24x7",
+    notification_options  => "d,u,r",
+    mode                  => "0444",
+  }
+
+}
+
+  # Use the custom nagios_service resource type to define Nagios services
+  nagios_service { "ntp-check":
+    host_name               => "db-c.foo.org.nz",
+    service_description     => "NTP",
+    check_command           => "check_ntp_time!-H",
+    max_check_attempts      => 3,
+    check_interval          => 5,
+    retry_interval          => 1,
+    check_period            => "24x7",
+    notification_interval   => 30,
+    notification_period     => "24x7",
+    notification_options    => "w,u,c,r",
+    mode                    => "0444",
+  }
+
+
+class nagios::services {
+}
+```
