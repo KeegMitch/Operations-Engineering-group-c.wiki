@@ -52,7 +52,7 @@ Update, I got rid of just the host_alias part of the config.pp code and now it c
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2574bcfe-757f-4e0f-9811-5e93873a0d9e)
 
-Now trying a different approach to the nagios_host resource type by figuring out how to implement nagios_core stuff into Puppet version 6.2, as the resource types moved there 
+Now trying a different approach to the nagios_host resource type by figuring out how to implement nagios_core stuff into Puppet version 6.2, as the resource types moved there , source: https://forge.puppet.com/modules/puppetlabs/nagios_core/reference#nagios_host 
 # Solutions attempted
 
 
