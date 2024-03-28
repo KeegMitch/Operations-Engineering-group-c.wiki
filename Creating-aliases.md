@@ -22,7 +22,7 @@ alias test_puppet_agent='sudo /opt/puppetlabs/puppet/bin/puppet agent --test'
 ### More aliases
 
 ```bash
-alias puppet_modules= 'cd /etc/puppetlabs/code/modules'
+alias puppet_modules='cd /etc/puppetlabs/code/modules'
 
 ```
 
