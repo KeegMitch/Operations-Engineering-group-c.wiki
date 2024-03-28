@@ -4,6 +4,8 @@ Nagios is a tool that monitors multiple servers, and network services like HTTP,
 
 When Nagios detects a problem, it sends out alerts for system administrators to promptly fix any critical errors in our servers that arise before they escalate into bigger problems. 
 
+**Note:** To access the puppet modules directory, I have now added an alias called `puppet_modules` , which directs us to the directory where we configure our own modules
+
 
 # Setting up a Nagios Module
 
