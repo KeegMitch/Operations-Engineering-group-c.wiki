@@ -19,3 +19,10 @@ alias test_puppet_agent='sudo /opt/puppetlabs/puppet/bin/puppet agent --test'
 4. Apply those changes to use the aliases: `source ~/.bashrc`
 
 
+### More aliases
+
+```bash
+alias puppet_modules= 'cd /etc/puppetlabs/code/modules'
+
+```
+
