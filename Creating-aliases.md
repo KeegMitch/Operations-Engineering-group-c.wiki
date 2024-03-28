@@ -1,3 +1,4 @@
+### Creating a custom alias
 To create an alias,
 
 1. `sudo vim ~/.bashrc`
