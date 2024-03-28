@@ -6,6 +6,7 @@
 - [Systemd guideline](Systemd-guideline)
 - [Change Hostname](Changing-Server-Hostname)
 - [Creating Aliases](Creating-aliases)
+- [Changing the vim theme](Changing-the-colour-of-vim-editor-permanently)
 - [Troubleshooting using logs](Troubleshoot-issues-using-logs)
 
 ### Puppet
