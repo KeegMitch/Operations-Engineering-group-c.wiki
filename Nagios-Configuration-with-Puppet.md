@@ -36,32 +36,20 @@ _Note that there are a lot of prerequisite packages that need to be installed: h
 
 ```
 class nagios::install {
-  # Prerequisite packages
-  $prerequisite_packages = ['autoconf', 'gcc', 'libc6', 'make', 'wget', 'unzip', 'apache2', 'php', 'libapache2-mod-php7.2', 'libgd-dev']
-
-  # Ensure the Nagios group exists
-  group { 'nagios':
-    ensure => present,
-  }
-
-  # Ensure the Nagios user exists and belongs to the Nagios group
-  user { 'nagios':
-    ensure  => present,
-    gid     => 'nagios',
-    require => Group['nagios'],
-  }
-
-  # Install prerequisite packages
-  package { $prerequisite_packages:
-    ensure => installed,
-  }
-
-  # Install the Nagios package (nagios3)
-  package { 'nagios3':
-    ensure => installed,
-    require => Package['apache2'],
-  }
+        package{ "nagios3":
+        ensure=>present,
+        }
+        package { "apache2-utils":
+                ensure => present,
+        }
+        user { "nagios":
+        ensure => present,
+        }
+        group { "nagios":
+        ensure => present,
+        }
 }
+
 ```
 B. Service
 
