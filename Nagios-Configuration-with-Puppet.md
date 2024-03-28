@@ -199,7 +199,7 @@ Screenshot for when adding the nagios host part:
 
 # Connecting to the Nagios web server
 
-Using the IP address of the management server with/nagios3, in our case it's this url: `http://13.75.139.159/nagios3` (currently does connect, but having issues with login)
+Using the IP address of the management server with/nagios3, in our case it's this url: `http://20.191.245.182/nagios3`
 
 If you ever forget the actual password to login as nagiosadmin, use this command with caution: `sudo htpasswd /etc/nagios3/htpasswd.users nagiosadmin`
 
