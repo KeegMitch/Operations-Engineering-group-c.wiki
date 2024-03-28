@@ -117,3 +117,5 @@ class mariadb {
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/61a90798-3e5f-4868-8f58-3851baa956b4)
 
 **Note:** in this screenshot the command used here has the alias `connect_puppet_agent`
+
+**Note:** To access the puppet modules directory, I have now added an alias called `puppet_modules` , which directs us to the directory where we configure our own modules
