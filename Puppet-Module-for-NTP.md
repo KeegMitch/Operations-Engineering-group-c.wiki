@@ -2,6 +2,8 @@
 
 1. Create a module structure within the `/etc/puppetlabs/code/modules` directory on the `mgmt` server. Use `sudo mkdir` when creating the directories.
 
+**Note:** To access the puppet modules directory, I have now added an alias called `puppet_modules` , which directs us to the directory where we configure our own modules
+
 ```
 ntp_service
 ntp_service/manifests
