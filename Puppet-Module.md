@@ -41,3 +41,8 @@ require => Package[’sudo’],
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/574df7a8-203e-4d51-bcda-a9a50657d238)
 
 2. Watch the agent apply configuration: `sudo /opt/puppetlabs/puppet/bin/puppet agent --server=mgmt-c --no-daemonize --verbose --onetime`
+
+You can now use the alias `test_puppet_agent` and `connect_puppet_agent`
+
+**Note:** To access the puppet modules directory, I have now added an alias called `puppet_modules` , which directs us to the directory where we configure our own modules
+
