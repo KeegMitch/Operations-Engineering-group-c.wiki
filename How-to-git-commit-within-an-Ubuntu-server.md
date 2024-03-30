@@ -51,5 +51,8 @@
 	```
 	git add .
 	git commit -m "add files"
+        eval "$(ssh-agent -s)"
+	ssh-add ~/.ssh/yourname_id_rsa
 	git push
 	```
+The SSH part is important if you have more than one SSH key within the group, you have to specify which one before pushing changes
