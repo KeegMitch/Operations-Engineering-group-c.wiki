@@ -31,4 +31,48 @@ Work in progress page until this is figured out ...
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/a41f2aa4-b5ab-415c-b1fe-ecfa87cc6890)
 
+4. **Check SSH Configuration on Ubuntu**:
+   - Open the SSH server configuration file in a text editor. This file is located at `/etc/ssh/sshd_config`.
+     ```bash
+     sudo nano /etc/ssh/sshd_config
+     ```
+	 or
+	 
+     ```bash
+     sudo vim /etc/ssh/sshd_config
+     ```
+	 
+   - Ensure that the following settings are enabled and uncommented:
+     ```
+     PubkeyAuthentication yes
+     AuthorizedKeysFile      .ssh/authorized_keys
+     ```
+   - Save the changes and exit the text editor.
+
+5. **Set Permissions** (Optional but Recommended):
+   - Set the permissions of the `.ssh` directory to `700` (read, write, and execute by the owner only):
+     ```bash
+     chmod 700 ~/.ssh
+     ```
+   - Set the permissions of the public key files (`.pub`) to `644` (read/write by owner, read-only for group and others):
+     ```bash
+     chmod 644 ~/.ssh/*.pub
+     ```
+
+6. **Add Public Keys to Authorized Keys**:
+   - Append the contents of each user's public key file (`id_rsa.pub`) to the `authorized_keys` file in the `.ssh` directory:
+     ```bash
+     cat ~/.ssh/yourname1_id_rsa.pub >> ~/.ssh/authorized_keys
+     ```
+     ```bash
+     cat ~/.ssh/person2_id_rsa.pub >> ~/.ssh/authorized_keys
+     ```
+   - Repeat this step for each user, appending their respective public key to the `authorized_keys` file.
+
+7. **Restart SSH Service**:
+  - Restart the SSH service to apply the changes to the configuration:
+     ```bash
+     sudo systemctl restart ssh
+     ```
+
 	 
