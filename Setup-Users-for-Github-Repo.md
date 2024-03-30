@@ -74,5 +74,12 @@ Work in progress page until this is figured out ...
      ```bash
      sudo systemctl restart ssh
      ```
-
+8. **Authenticate with Your Own SSH Key**:
+   - Use the following command to authenticate with GitHub using your own SSH key:
+     ```bash
+     ssh -i /home/group-c/.ssh/yourname_id_rsa git@github.com
+     ```
+     Replace `/home/group-c/.ssh/yourname_id_rsa` with the path to your SSH private key file.
+	 This command explicitly specifies the private key to use (`yourname_id_rsa`) for authentication when connecting to the GitHub server (`git@github.com`) via SSH.
+	 - Clone the repo if it's not already cloned
 	 
