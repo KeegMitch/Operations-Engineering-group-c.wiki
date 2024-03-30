@@ -207,7 +207,35 @@ Using the public IP address of the management server with `/nagios3` at the end 
 
 ## Outside of the OP network
 
+1. Go to the remote OP web server: `remote.op.ac.nz`
+
+2. Login using your OP username and OP password
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/10038f4e-1db8-4bd4-8774-3f3a9f049a0e)
+
+3. Click Google Chrome on the page, it'll download an RDP file
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8bf771d8-6753-4db5-9a64-a9afc6463a11)
+
+4. Click on the RDP file that was downloaded
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1bafdc30-e350-475b-b9b6-8feb21ec3149)
 
 
+5. This window will pop up, click connect and you'll be prompted a login
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1c84078d-b38a-49f6-8103-8f837d9d52ea)
+
+6. Enter your OP credentials, the password is the same as your usual OP login.
+Note the instructions from [here](https://prod-service.microsoftcrmportals.com/knowledgebase/article/KA-01380/en-nz#PC)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/0e27b3b5-1d91-4b5c-aa64-9885f25d83fa)
+
+7. A Chrome window should pop up. From here login as nagiosadmin with the password you manually set up for nagios. Sign in with `http://<your-mgmt-ip>/nagios3` 
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/0a784ff8-f776-44c3-8147-ceca13459d13)
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/217ff814-16f3-48e2-aaec-be3265cb7ed1)
 
 
