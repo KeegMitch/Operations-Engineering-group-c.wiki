@@ -1,3 +1,4 @@
+Make sure you setup your SSH key for each team member [here](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Setup-Users-for-Github-Repo)
 1. **Set Your Git Username and Email**:
    - Run the following commands to set your Git username and email address:
      ```bash
