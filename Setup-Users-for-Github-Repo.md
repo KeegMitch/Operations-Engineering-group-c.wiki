@@ -82,4 +82,5 @@ Work in progress page until this is figured out ...
      Replace `/home/group-c/.ssh/yourname_id_rsa` with the path to your SSH private key file.
 	 This command explicitly specifies the private key to use (`yourname_id_rsa`) for authentication when connecting to the GitHub server (`git@github.com`) via SSH.
 	 - Clone the repo if it's not already cloned
-9. You can now make changes to your git repo [here](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/How-to-git-commit-within-an-Ubuntu-server)	 
+9. Clone the repo using the SSH url
+10. You can now make changes to your git repo [here](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/How-to-git-commit-within-an-Ubuntu-server)	 
