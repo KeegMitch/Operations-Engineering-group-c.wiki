@@ -62,15 +62,16 @@ The Service class should enable the nagios3 service and make sure that it is run
 
 ```
 class nagios::service {
-
-  # Ensure the Nagios service is enabled and running
-  service { 'nagios3':
-    ensure => running,
-    enable => true,
-    require => Class['nagios::config'],
+  service { "nagios3":
+    ensure     => running,
+    hasstatus  => true,
+    hasrestart => true,
+    enable     => true,
+    require    => Class["nagios::config"],
+    #subscribe  => File['/etc/nagios3/nagios.cfg'],
   }
-
 }
+
 ```
 
 C. Config
