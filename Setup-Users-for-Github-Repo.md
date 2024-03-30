@@ -16,15 +16,13 @@ Work in progress page until this is figured out ...
    - It's crucial to keep the private key secure and not share it with anyone.
 
 
-3. **Add Public Keys to the Git Server**:
-   - Each collaborator needs to copy the contents of their public key (`id_rsa.pub`) to the Git server.
- 
-	 
+3. **Add Public Keys to the Github Profile**:
+   - Each collaborator needs to copy the contents of their public key (`yourname_id_rsa.pub`) to the Git server.
+     - They can do this by viewing the file using:  `cat ~/.ssh/yourname_id_rsa.pub`
      - Copying the entire output.
-     - Logging in to the Git server (e.g., GitHub, GitLab, Bitbucket) using a web browser.
-	 
+     - Logging in to the Git server (e.g., GitHub, GitLab, Bitbucket) using a web browser. 
      - Navigating to the SSH keys section in their account settings.
-     - Adding a new SSH key and pasting the copied public key.
+     - Adding a new SSH key and pasting the copied public key output earlier.
 	 
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/803212d3-93af-442f-a326-3fcf447a76b3)
