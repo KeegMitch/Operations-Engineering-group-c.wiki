@@ -16,8 +16,6 @@ Work in progress page until this is figured out ...
    - It's crucial to keep the private key secure and not share it with anyone.
 
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/74075bf9-04a8-47b3-b440-f036d978ef75)
-
 3. **Add Public Keys to the Git Server**:
    - Each collaborator needs to copy the contents of their public key (`id_rsa.pub`) to the Git server.
  
