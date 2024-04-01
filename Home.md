@@ -8,6 +8,7 @@
 - [Creating Aliases](Creating-aliases)
 - [Changing the vim theme](Changing-the-colour-of-vim-editor-permanently)
 - [Troubleshooting using logs](Troubleshoot-issues-using-logs)
+- [Backup Puppet config](Backup-puppet-config)
 
 ### Puppet
 - [Puppet](Puppet-‐-How-to-setup-and-configure)
