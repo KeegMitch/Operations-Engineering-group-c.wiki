@@ -1,4 +1,6 @@
-# Basic bash script (This one is used on mgmt server)
+We'll add to this later when we get up to labs involving backups and recovery but since we've had issues with our mgmt server regarding puppet we'll make a simple script now  to back up our puppet config files using SCP
+
+## Basic bash script (This one is used on mgmt server)
 
 ```
 #!/bin/bash
@@ -41,7 +43,7 @@ To run the script:
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/0077a826-3d02-4b0c-b238-aa288a47730e)
 
 
-# Put it in our Github repo
+## Put it in our Github repo
 _Work in progress until this is figured out .._
 
 **Note`** I've tried to clone the repo directly in the server to test this out, but there seems to be an issue with the way SSH works within it in terms of pushing and pulling changes to the repo directly, so I think the best way to put it into the repo at the moment would be using WinSCP and clone the repo on our local computer and make changes there. Only thing is how to do this with the gateway server
