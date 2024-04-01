@@ -1,4 +1,4 @@
-# Basic bash script ( used on mgmt server)
+# Basic bash script (This one is used on mgmt server)
 
 ```
 #!/bin/bash
@@ -6,17 +6,20 @@
 # Define source directory
 puppetlabs_dir="/etc/puppetlabs"
 
+# Get the current date and time in YYYY-MM-DD_HH-MM-SS format
+current_datetime=$(date +"%Y-%m-%d_%T")
+
 # Define destination directory
-destination="$HOME/puppet_backup"
+destination="$HOME/mgmt_backups/puppet_backup_$current_datetime"
 
 # Create the destination directory if it doesn't exist
 sudo mkdir -p "$destination"
 
-# Function to copy files and directories recursively
+# Function to copy files and directories recursively and updating the files
 copy_recursive() {
     # Find files and directories under the specified directory and copy them recursively to the destination directory
-    sudo find "$1" -type f -exec sudo cp -t "$2" {} +
-    sudo find "$1" -type d -exec sudo cp -r -t "$2" {} +
+    sudo find "$1" -type f -exec sudo cp -uf -t "$2" {} +
+    sudo find "$1" -type d -exec sudo cp -ur -t "$2" {} +
 }
 
 # Copy all contents of /etc/puppetlabs to the destination directory recursively
@@ -26,6 +29,7 @@ copy_recursive "$puppetlabs_dir" "$destination"
 size=$(sudo du -sh "$destination" | cut -f1)
 
 echo "Total size of copied files: $size"
+
 
 ```
 To run the script:
