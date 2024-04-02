@@ -7,8 +7,6 @@ Currently having [issues](https://github.com/KeegMitch/Operations-Engineering-gr
 
 2. Include the Nagios Puppet module in site.pp inside the mgmt node : `include nagios_core`
 
-![Alt text](image-3.png)
-
 ```
 node 'mgmt-c.foo.org.nz' {
 include sudo
@@ -20,7 +18,6 @@ package { 'vim': ensure => present }
 
 ```
 
-![Alt text](image-4.png)
 
 3. Include it inside your init.pp within the nagios/manifests:
 
