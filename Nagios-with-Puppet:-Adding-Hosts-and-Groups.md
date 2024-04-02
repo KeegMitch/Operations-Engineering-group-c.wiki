@@ -20,7 +20,50 @@ nagios_host { "db-c.foo.org.nz":
     mode                  => "0444",
  }
 
+nagios_host { "app-c.foo.org.nz":
+    target                => "/etc/nagios3/conf.d/ppt_hosts.cfg",
+    alias                 => "app",
+    check_period          => "24x7",
+    max_check_attempts    => 3,
+    check_command         => "check-host-alive",
+    notification_interval => 30,
+    notification_period   => "24x7",
+    notification_options  => "d,u,r",
+    mode                  => "0444",
+ }
+
+
+
+nagios_host { "backup-c.foo.org.nz":
+    target                => "/etc/nagios3/conf.d/ppt_hosts.cfg",
+    alias                 => "backup",
+    check_period          => "24x7",
+    max_check_attempts    => 3,
+    check_command         => "check-host-alive",
+    notification_interval => 30,
+    notification_period   => "24x7",
+    notification_options  => "d,u,r",
+    mode                  => "0444",
+ }
+
+
+
+nagios_host { "mgmt-c.foo.org.nz":
+    target                => "/etc/nagios3/conf.d/ppt_hosts.cfg",
+    alias                 => "mgmt",
+    check_period          => "24x7",
+    max_check_attempts    => 3,
+    check_command         => "check-host-alive",
+    notification_interval => 30,
+    notification_period   => "24x7",
+    notification_options  => "d,u,r",
+    mode                  => "0444",
+ }
+
+}
+
 ```
+3. Run using `test_puppet_agent`, and go to `sudo cat /etc/nagios3/conf.d/ppt_hosts.cfg`
 
 # Host groups
 
