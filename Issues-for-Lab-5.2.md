@@ -1,4 +1,6 @@
-## Issues:
+## Issues
+
+From this lab: [Nagios Hosts, Groups, Services Lab](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Nagios-with-Puppet:-Adding-Hosts-and-Groups)
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/b4d273fa-6ff8-44be-8c98-f1c815d2d9e5)
 
