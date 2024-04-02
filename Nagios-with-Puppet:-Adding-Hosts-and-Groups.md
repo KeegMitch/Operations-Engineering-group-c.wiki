@@ -1,7 +1,77 @@
 # Create hosts
 
+1. Manually install this package: `sudo puppet module install puppetlabs-nagios_core`
+
+sudo puppet module install --environment production --target-modulepath /opt/puppetlabs/puppet/modules puppetlabs-nagios_core
+
+Currently having issues 
+
+Should look like this:
+
+![Alt text](image.png)
+
+![Alt text](image-1.png)
+
+![Alt text](image-2.png)
+
+Bottom screenshot is all the resource types of nagios_core 
+
+2. Include the Nagios Puppet module in site.pp inside the mgmt node : `include nagios_core`
+
+![Alt text](image-3.png)
+
+```
+node 'mgmt-c.foo.org.nz' {
+include sudo
+include ntp_service
+include nagios
+include nagios_core
+package { 'vim': ensure => present }
+}
+
+```
+
+![Alt text](image-4.png)
+
+3. Include it inside your init.pp within the nagios/manifests:
+
+```
+class nagios {
+  include nagios::install, nagios::config, nagios::service, puppetlabs::nagios_core
+
+}
+
+```
+
+4. Add this to the config.pp file:
+
+```
+nagios_host { "db-c.foo.org.nz":
+    target                => "db-c.foo.org.nz",
+    alias                 => "db",
+    check_period          => "24x7",
+    max_check_attempts    => 3,
+    check_command         => "check-host-alive",
+    notification_interval => 30,
+    notification_period   => "24x7",
+    notification_options  => "d,u,r",
+    mode                  => "0444",
+ }
+
+```
 
 # Host groups
+
+1. Similar to the first step once everything is installed and configured properly, add this to `config.pp`
+
+```
+nagios_hostgroup {"my-ssh-servers":
+target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
+mode => "0444",
+alias => ’My SSH servers’,
+members => ’group00db.foo.org.nz, group00app.foo.org.nz, <et al.>’,
+}
+```
 
 
 # Services
