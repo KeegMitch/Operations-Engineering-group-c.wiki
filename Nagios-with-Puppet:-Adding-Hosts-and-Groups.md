@@ -33,7 +33,7 @@ class nagios {
 
 ```
 nagios_host { "db-c.foo.org.nz":
-    target                => "db-c.foo.org.nz",
+    target                => "/etc/nagios3/conf.d/ppt_hosts.cfg",
     alias                 => "db",
     check_period          => "24x7",
     max_check_attempts    => 3,
