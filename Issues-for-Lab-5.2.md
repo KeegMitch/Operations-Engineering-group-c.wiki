@@ -12,3 +12,15 @@ Looks like it may be where the module was installed that is the issue:
 
 
 `export PUPPET_MODULEPATH=/opt/puppetlabs/puppet/modules` (didn't work)
+
+
+## Solution
+
+I fixed the module path thing:
+
+`sudo puppet module install --modulepath /opt/puppetlabs/puppet/modules puppetlabs-nagios_core`
+
+This is so that it's in the right module path
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c3761d29-8734-4cec-ba69-a0bbaaf82dcb)
+
