@@ -119,21 +119,6 @@ file { "/etc/nagios3/conf.d":
     notify => Class["nagios::service"],
   }
 }
-
-# Define the nagios_host resource to monitor the status of the database server
-
-nagios_host { "db-c.foo.org.nz":
-    target                => "db-c.foo.org.nz",
-    alias                 => "db",
-    check_period          => "24x7",
-    max_check_attempts    => 3,
-    check_command         => "check-host-alive",
-    notification_interval => 30,
-    notification_period   => "24x7",
-    notification_options  => "d,u,r",
-    mode                  => "0444",
- }
-
 }
 
 ```
