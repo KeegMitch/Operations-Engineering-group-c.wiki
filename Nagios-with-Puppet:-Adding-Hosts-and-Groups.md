@@ -2,19 +2,8 @@
 
 1. Manually install this package: `sudo puppet module install puppetlabs-nagios_core`
 
-sudo puppet module install --environment production --target-modulepath /opt/puppetlabs/puppet/modules puppetlabs-nagios_core
+Currently having [issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-Lab-5.2) 
 
-Currently having issues 
-
-Should look like this:
-
-![Alt text](image.png)
-
-![Alt text](image-1.png)
-
-![Alt text](image-2.png)
-
-Bottom screenshot is all the resource types of nagios_core 
 
 2. Include the Nagios Puppet module in site.pp inside the mgmt node : `include nagios_core`
 
