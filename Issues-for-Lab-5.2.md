@@ -24,3 +24,6 @@ This is so that it's in the right module path, but i still get the same error
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c3761d29-8734-4cec-ba69-a0bbaaf82dcb)
 
+Update: Just realised you don't actually need to include it in site.pp or init.pp, now I get this:
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1f057efb-b29e-47d9-8ad3-f973f54cb87f)
+
