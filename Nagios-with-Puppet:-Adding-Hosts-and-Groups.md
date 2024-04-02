@@ -29,7 +29,7 @@ class nagios {
 
 ```
 
-4. Add this to the config.pp file:
+4. Add this to the end of the config.pp file:
 
 ```
 nagios_host { "db-c.foo.org.nz":
