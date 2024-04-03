@@ -69,6 +69,10 @@ nagios_host { "mgmt-c":
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/e5f88b52-a005-4b93-91b5-2746c11f516b)
 
+5. Go onto the nagios web server, `http://20.191.245.182/nagios3/`, the host names should be up (ignore the .foo.org.nz ones, they didn't work):
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/ed00b446-000e-4766-95bc-4d2fdc7f14a6)
+
 
 # Host groups
 
