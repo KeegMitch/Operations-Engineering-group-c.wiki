@@ -63,7 +63,10 @@ nagios_host { "mgmt-c.foo.org.nz":
 }
 
 ```
-3. Run using `test_puppet_agent`, and go to `sudo cat /etc/nagios3/conf.d/ppt_hosts.cfg`
+3. Run using `test_puppet_agent`, and go to `sudo cat /etc/nagios3/conf.d/ppt_hosts.cfg`, should look like this:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/e5f88b52-a005-4b93-91b5-2746c11f516b)
+
 
 # Host groups
 
