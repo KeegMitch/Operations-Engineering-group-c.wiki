@@ -38,4 +38,7 @@ GRANT SELECT ON nagiosdb.* to 'nagios'@'mgmt-c' IDENTIFIED BY 'mypasswd';
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/0dc7219b-0ac0-46e5-bda8-968dbfb598a6)
 
+Now the MariaDB critical error is resolved:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/a3a37c33-9a7f-447a-9cfe-2ed41ccb889f)
 
