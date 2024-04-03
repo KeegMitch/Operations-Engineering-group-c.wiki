@@ -84,10 +84,13 @@ nagios_host { "mgmt-c":
 nagios_hostgroup {"my-ssh-servers":
 target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
 mode => "0444",
-alias => ’My SSH servers’,
-members => ’db-c, app-c, backup-c, mgmt-c’,
+alias => "My SSH servers",
+members => "db-c, app-c, backup-c, mgmt-c",
 }
+
 ```
+2. `test_puppet_agent`, the `sudo systemctl restart nagios3`
+
 
 
 # Services
