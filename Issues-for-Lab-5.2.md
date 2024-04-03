@@ -14,6 +14,12 @@ Looks like it may be where the module was installed that is the issue:
 `export PUPPET_MODULEPATH=/opt/puppetlabs/puppet/modules` (didn't work)
 
 
+2. Nagios system down when adding service, test puppet agent worked:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/32cdae75-63ed-4be7-9d9c-8d03dab8c38c)
+
+
+
 ## Solution
 
 I fixed the module path thing:
