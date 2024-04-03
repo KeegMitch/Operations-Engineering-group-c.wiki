@@ -19,6 +19,11 @@ To do this, log onto your database server and open a MariaDB shell, then run the
 
 Password is whatever your sudo password is
 
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/890b8005-05e4-4e1e-a815-ed889c640938)
+
+
+
 ```
 CREATE USER 'nagios'@'mgmt-c' IDENTIFIED BY 'mypasswd';
 
