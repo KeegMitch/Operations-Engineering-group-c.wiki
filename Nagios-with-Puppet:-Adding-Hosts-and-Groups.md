@@ -92,5 +92,7 @@ members => "db-c, app-c, backup-c, mgmt-c",
 2. `test_puppet_agent`, the `sudo systemctl restart nagios3`
 
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/f92e8cbd-5366-406a-8d3d-3df518e26268)
+
 
 # Services
