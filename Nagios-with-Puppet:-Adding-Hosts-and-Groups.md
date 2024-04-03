@@ -1,6 +1,6 @@
 # Create hosts
 
-1. Manually install this package: `sudo puppet module install --modulepath /opt/puppetlabs/puppet/modules puppetlabs-nagios_core`
+1. Manually install this package to get the nagios resource types working on puppet 6: `sudo puppet module install --modulepath /opt/puppetlabs/puppet/modules puppetlabs-nagios_core`
 
 Currently having [issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-Lab-5.2) 
 
