@@ -102,3 +102,30 @@ members => "db-c, app-c, backup-c, mgmt-c",
 
 
 # Services
+
+1. Add this code to `config.pp`
+
+```
+# nagios services
+
+nagios_service {"ssh":
+service_description => "ssh servers",
+hostgroup_name => "my-ssh-servers",
+target => "/etc/nagios3/conf.d/ppt_services.cfg",
+check_command => "check_ssh",
+max_check_attempts => 3,
+retry_check_interval => 1,
+normal_check_interval => 5,
+check_period => "24x7",
+notification_interval => 30,
+notification_period => "24x7",
+notification_options => "w,u,c",
+contact_groups => "admins",
+}
+```
+
+2. `test_puppet_agent` command: ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/eaa2fa96-fa44-4627-957d-115154a37f96)
+
+3. Restart nagios
+
+4. Check if they've been applied to nagios web server
