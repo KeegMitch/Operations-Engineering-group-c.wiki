@@ -36,5 +36,6 @@ Command to see if changes let db-c connect
 `/usr/lib/nagios/plugins/check_mysql -H db-c -u nagios -p mypasswd`
 
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/c78481e5-e3fd-4295-bd68-bb38c8fd94f5)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/0dc7219b-0ac0-46e5-bda8-968dbfb598a6)
+
 
