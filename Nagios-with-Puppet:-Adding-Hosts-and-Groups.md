@@ -129,6 +129,9 @@ mode => "0444",
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/eaa2fa96-fa44-4627-957d-115154a37f96)
 
-3. Restart nagios
+3. Restart nagios: `sudo systemctl restart nagios3`
 
 4. Check if they've been applied to nagios web server
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c0f3e4ae-98c8-492d-ab47-3db324603407)
+
