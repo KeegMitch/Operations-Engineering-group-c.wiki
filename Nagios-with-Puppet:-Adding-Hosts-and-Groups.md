@@ -79,11 +79,13 @@ nagios_host { "mgmt-c":
 1. Similar to the first step once everything is installed and configured properly, add this to `config.pp`
 
 ```
+# nagios hostgroups
+
 nagios_hostgroup {"my-ssh-servers":
 target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
 mode => "0444",
 alias => ’My SSH servers’,
-members => ’group00db.foo.org.nz, group00app.foo.org.nz, <et al.>’,
+members => ’db-c, app-c, backup-c, mgmt-c’,
 }
 ```
 
