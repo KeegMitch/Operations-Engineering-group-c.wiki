@@ -121,6 +121,7 @@ notification_interval => 30,
 notification_period => "24x7",
 notification_options => "w,u,c",
 contact_groups => "admins",
+mode => "0444",
 }
 ```
 
