@@ -8,6 +8,9 @@ _Reference: https://forge.puppet.com/modules/puppetlabs/nagios_core/reference_
 2. Add this to the end of the config.pp file:
 
 ```
+
+# In order for all this code to work though, manually download the puppetlabs/nagios_core module first
+
 nagios_host { "db-c":
     target                => "/etc/nagios3/conf.d/ppt_hosts.cfg",
     alias                 => "db",
