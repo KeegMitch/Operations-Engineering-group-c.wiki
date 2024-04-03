@@ -10,13 +10,13 @@ As the service appears to not be working, we need to check the config:
 But the same cong le that denes check mysql denes another check
 
 
-/usr/lib/nagios/plugins/check_mysql -H '$HOSTADDRESS$' -u '$ARG1$' -p '$ARG2$' '$ARG3$'
+```/usr/lib/nagios/plugins/check_mysql -H '$HOSTADDRESS$' -u '$ARG1$' -p '$ARG2$' '$ARG3$'```
 
 
 To do this, log onto your database server and open a MariaDB shell, then run the following SQL statement:
 
 
-CREATE USER 'nagios'@'mgmt-x.foo.org.nz' IDENTIFIED BY 'mypasswd';
+```CREATE USER 'nagios'@'mgmt-x.foo.org.nz' IDENTIFIED BY 'mypasswd';
 
 
-GRANT SELECT ON nagiosdb.* to 'nagios'@'mgmt-x.foo.org.nz' IDENTIFIED BY 'mypasswd';
+GRANT SELECT ON nagiosdb.* to 'nagios'@'mgmt-x.foo.org.nz' IDENTIFIED BY 'mypasswd';```
