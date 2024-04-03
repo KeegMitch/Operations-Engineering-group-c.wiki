@@ -8,7 +8,7 @@ Currently having [issues](https://github.com/KeegMitch/Operations-Engineering-gr
 2. Add this to the end of the config.pp file:
 
 ```
-nagios_host { "db-c.foo.org.nz":
+nagios_host { "db-c":
     target                => "/etc/nagios3/conf.d/ppt_hosts.cfg",
     alias                 => "db",
     check_period          => "24x7",
@@ -20,7 +20,7 @@ nagios_host { "db-c.foo.org.nz":
     mode                  => "0444",
  }
 
-nagios_host { "app-c.foo.org.nz":
+nagios_host { "app-c":
     target                => "/etc/nagios3/conf.d/ppt_hosts.cfg",
     alias                 => "app",
     check_period          => "24x7",
@@ -34,7 +34,7 @@ nagios_host { "app-c.foo.org.nz":
 
 
 
-nagios_host { "backup-c.foo.org.nz":
+nagios_host { "backup-c":
     target                => "/etc/nagios3/conf.d/ppt_hosts.cfg",
     alias                 => "backup",
     check_period          => "24x7",
@@ -48,7 +48,7 @@ nagios_host { "backup-c.foo.org.nz":
 
 
 
-nagios_host { "mgmt-c.foo.org.nz":
+nagios_host { "mgmt-c":
     target                => "/etc/nagios3/conf.d/ppt_hosts.cfg",
     alias                 => "mgmt",
     check_period          => "24x7",
@@ -63,7 +63,9 @@ nagios_host { "mgmt-c.foo.org.nz":
 }
 
 ```
-3. Run using `test_puppet_agent`, and go to `sudo cat /etc/nagios3/conf.d/ppt_hosts.cfg`, should look like this:
+3. Restart nagios3 for changes to make effect: `sudo systemctl restart nagios3`
+
+4. Run using `test_puppet_agent`, and go to `sudo cat /etc/nagios3/conf.d/ppt_hosts.cfg`, should look like this:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/e5f88b52-a005-4b93-91b5-2746c11f516b)
 
