@@ -98,7 +98,7 @@ members => "db-c, app-c, backup-c, mgmt-c",
 2. `test_puppet_agent`, the `sudo systemctl restart nagios3`
 
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/f92e8cbd-5366-406a-8d3d-3df518e26268)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c0f3e4ae-98c8-492d-ab47-3db324603407)
 
 
 # Services
@@ -133,5 +133,7 @@ mode => "0444",
 
 4. Check if they've been applied to nagios web server
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c0f3e4ae-98c8-492d-ab47-3db324603407)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/32d2cad5-97a3-4239-9212-5805141edd18)
+
 
