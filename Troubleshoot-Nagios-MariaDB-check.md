@@ -13,7 +13,7 @@ But the same cong le that denes check mysql denes another check
 ```/usr/lib/nagios/plugins/check_mysql -H '$HOSTADDRESS$' -u '$ARG1$' -p '$ARG2$' '$ARG3$'```
 
 
-To do this, log onto your database server and open a MariaDB shell, then run the following SQL statement:
+1. To do this, log onto your database server and open a MariaDB shell, then run the following SQL statement:
 
 `sudo mysql -u root -p`
 
@@ -31,7 +31,7 @@ CREATE USER 'nagios'@'mgmt-c' IDENTIFIED BY 'mypasswd';
 GRANT SELECT ON nagiosdb.* to 'nagios'@'mgmt-c' IDENTIFIED BY 'mypasswd';
 ```
 
-Command to see if changes let db-c connect
+2. Command to see if changes let db-c connect, try restarting mariadb on the db server
 
 `/usr/lib/nagios/plugins/check_mysql -H db-c -u nagios -p mypasswd`
 
