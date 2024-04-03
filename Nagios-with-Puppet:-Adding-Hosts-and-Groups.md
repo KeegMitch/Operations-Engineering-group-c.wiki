@@ -124,7 +124,9 @@ contact_groups => "admins",
 }
 ```
 
-2. `test_puppet_agent` command: ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/eaa2fa96-fa44-4627-957d-115154a37f96)
+2. `test_puppet_agent` command: 
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/eaa2fa96-fa44-4627-957d-115154a37f96)
 
 3. Restart nagios
 
