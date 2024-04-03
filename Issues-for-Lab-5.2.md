@@ -19,7 +19,6 @@ Looks like it may be where the module was installed that is the issue:
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/32cdae75-63ed-4be7-9d9c-8d03dab8c38c)
 
 
-
 ## Solution
 
 I fixed the module path thing:
@@ -32,4 +31,12 @@ This is so that it's in the right module path, but i still get the same error
 
 Update: Just realised you don't actually need to include it in site.pp or init.pp, now I get this:
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1f057efb-b29e-47d9-8ad3-f973f54cb87f)
+
+For issue 2 I solved the error by adding the permissions mode to the service code: `mode => "0444",`
+
+Now it runs again:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/926fe88a-d82d-4978-ba37-1d7a3569d3fe)
+
+
 
