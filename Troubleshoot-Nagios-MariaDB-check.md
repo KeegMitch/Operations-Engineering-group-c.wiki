@@ -33,4 +33,4 @@ GRANT SELECT ON nagiosdb.* to 'nagios'@'mgmt-c' IDENTIFIED BY 'mypasswd';
 
 Command to see if changes let mgmt-c connect
 
-/usr/lib/nagios/plugins/check_mysql -H `<db-c ip>` -u nagios -p mypasswd
+/usr/lib/nagios/plugins/check_mysql -H db-c -u nagios -p mypasswd
