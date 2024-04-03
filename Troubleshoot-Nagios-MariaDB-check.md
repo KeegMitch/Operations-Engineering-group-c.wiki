@@ -25,3 +25,7 @@ CREATE USER 'nagios'@'mgmt-c' IDENTIFIED BY 'mypasswd';
 
 GRANT SELECT ON nagiosdb.* to 'nagios'@'mgmt-c' IDENTIFIED BY 'mypasswd';
 ```
+
+Command to see if command is connecting
+
+/usr/lib/nagios/plugins/check_mysql -H <db-c ip> -u nagios -p mypasswd
