@@ -17,8 +17,8 @@ To do this, log onto your database server and open a MariaDB shell, then run the
 
 
 ```
-CREATE USER 'nagios'@'mgmt-x.foo.org.nz' IDENTIFIED BY 'mypasswd';
+CREATE USER 'nagios'@'mgmt-c' IDENTIFIED BY 'mypasswd';
 
 
-GRANT SELECT ON nagiosdb.* to 'nagios'@'mgmt-x.foo.org.nz' IDENTIFIED BY 'mypasswd';
+GRANT SELECT ON nagiosdb.* to 'nagios'@'mgmt-c' IDENTIFIED BY 'mypasswd';
 ```
