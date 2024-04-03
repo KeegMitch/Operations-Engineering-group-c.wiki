@@ -5,3 +5,18 @@ As the service appears to not be working, we need to check the config:
 
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/4fb4e5d6-b8c0-46f8-ae3b-52dae214cb8f)
+
+
+But the same cong le that denes check mysql denes another check
+
+
+/usr/lib/nagios/plugins/check_mysql -H '$HOSTADDRESS$' -u '$ARG1$' -p '$ARG2$' '$ARG3$'
+
+
+To do this, log onto your database server and open a MariaDB shell, then run the following SQL statement:
+
+
+CREATE USER 'nagios'@'mgmt-x.foo.org.nz' IDENTIFIED BY 'mypasswd';
+
+
+GRANT SELECT ON nagiosdb.* to 'nagios'@'mgmt-x.foo.org.nz' IDENTIFIED BY 'mypasswd';
