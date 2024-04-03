@@ -8,13 +8,14 @@ For the SCP, do this with the OP network using the mgmt IP.
 #!/bin/bash
 
 # Define source directory
-puppetlabs_dir="/etc/puppetlabs"
+modules_dir="/etc/puppetlabs/code/modules"
+site_pp="/etc/puppetlabs/code/environments/production/manifests/site.pp"
 
 # Get the current date and time in YYYY-MM-DD_HH-MM-SS format
 current_datetime=$(date +"%Y-%m-%d_%T")
 
 # Define destination directory
-destination="$HOME/mgmt_backups/puppet_backup_$current_datetime"
+destination="$HOME/mgmt_backups/puppet_filebackup_$current_datetime"
 
 # Create the destination directory if it doesn't exist
 sudo mkdir -p "$destination"
@@ -27,12 +28,16 @@ copy_recursive() {
 }
 
 # Copy all contents of /etc/puppetlabs to the destination directory recursively
-copy_recursive "$puppetlabs_dir" "$destination"
+copy_recursive "$modules_dir" "$destination"
+
+# copy site.pp code as well
+copy_recursive "$site_pp" "$destination"
 
 # Calculate the size of the destination directory
 size=$(sudo du -sh "$destination" | cut -f1)
 
 echo "Total size of copied files: $size"
+
 
 
 ```
