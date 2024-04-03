@@ -88,6 +88,13 @@ alias => "My SSH servers",
 members => "db-c, app-c, backup-c, mgmt-c",
 }
 
+nagios_hostgroup {"my-mariaDB-servers":
+  target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
+  mode => "0444",
+  alias => "My mariaDB servers",
+  members => "db-c",
+}
+
 ```
 
 
@@ -123,6 +130,24 @@ notification_options => "w,u,c",
 contact_groups => "admins",
 mode => "0444",
 }
+
+nagios_service {"mariaDB":
+service_description => "mariaDB servers",
+hostgroup_name => "my-mariaDB-servers",
+target => "/etc/nagios3/conf.d/ppt_services.cfg",
+check_command => "check_mysql",
+max_check_attempts => 3,
+retry_check_interval => 1,
+normal_check_interval => 5,
+check_period => "24x7",
+notification_interval => 30,
+notification_period => "24x7",
+notification_options => "w,u,c",
+contact_groups => "admins",
+mode => "0444",
+}
+
+
 ```
 
 2. `test_puppet_agent` command: 
