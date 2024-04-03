@@ -15,6 +15,9 @@ But the same cong le that denes check mysql denes another check
 
 To do this, log onto your database server and open a MariaDB shell, then run the following SQL statement:
 
+`sudo mysql -u root -p`
+
+Password is whatever your sudo password is
 
 ```
 CREATE USER 'nagios'@'mgmt-c' IDENTIFIED BY 'mypasswd';
