@@ -2,8 +2,6 @@
 
 1. Manually install this package to get the nagios resource types working on puppet 6: `sudo puppet module install --modulepath /opt/puppetlabs/puppet/modules puppetlabs-nagios_core`
 
-Solved some [issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-Lab-5.2) 
-
 
 2. Add this to the end of the config.pp file:
 
