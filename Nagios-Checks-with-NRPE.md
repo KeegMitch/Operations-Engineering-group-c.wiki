@@ -190,6 +190,12 @@ Testing using the `sda1`
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8649f012-d38c-404e-b0c9-fee123f8e184)
 
 
+Added the mgmt-c to allowed hosts in the nrpe.cfg file
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/66d83266-f5e4-402a-921f-6befacfe7244)
+
+
 Copied the nrpe.cfg file from the DB-c server then reran the puppet command
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/91337128-8176-4ae6-a468-c388504a6aa0)
