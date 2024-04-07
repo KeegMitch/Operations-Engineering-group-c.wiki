@@ -1,4 +1,4 @@
-Reference to issues page will be near the top as place holder
+Our [Issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-NRPE-setup) page 
 
 
 # Create new Puppet Module
