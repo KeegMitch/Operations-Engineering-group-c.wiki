@@ -9,6 +9,7 @@ For this [lab](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d4da2bfa-5ba1-4c01-9a03-b72a4e980a25)
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/a6aa8a9a-cfa8-45b0-8e9b-073b7a0054ed)
 
 
 # Attempted solutions
