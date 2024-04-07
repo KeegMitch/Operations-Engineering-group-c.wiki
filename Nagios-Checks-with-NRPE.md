@@ -56,7 +56,6 @@ class nrpe::service {
 ```
 
 # NRPE server config
-
 Code for `config.pp`:
 
 ```
