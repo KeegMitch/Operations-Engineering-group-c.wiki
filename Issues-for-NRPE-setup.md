@@ -14,4 +14,8 @@ For this [lab](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/
 
 # Attempted solutions
 
-## Actual solution
+### iptables firewall
+
+Double check that connections are allowed in port 5666
+
+
