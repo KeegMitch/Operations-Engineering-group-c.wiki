@@ -51,7 +51,7 @@ Code for `config.pp` from **Nagios module** (not nrpe):
 # Apply module to app and backup servers
 
 
-## Manually testing the disk space regarding the NRPE command to check disk
+# Manually testing the disk space regarding the NRPE command to check disk
 
 `command[check_hda1]=/usr/lib/nagios/plugins/check_disk -w 20% -c 10% -p /dev/hda1`
 
