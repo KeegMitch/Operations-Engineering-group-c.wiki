@@ -15,7 +15,8 @@
 - [Puppet Modules](Puppet-Module)
 - [Puppet Module for NTP](Puppet-Module-for-NTP)
 - [Maria DB Puppet Module](MariaDB-Puppet-Module)
-## Nagios
+
+### Nagios
 - [Nagios Configuration with Puppet](Nagios-Configuration-with-Puppet)
 - [Nagios Hosts/Groups/Services with Puppet](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Nagios-with-Puppet:-Adding-Hosts-and-Groups)
 - [Troubleshooting Nagios Checks](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Troubleshoot-Nagios-MariaDB-check)
