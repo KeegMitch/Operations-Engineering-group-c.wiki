@@ -18,4 +18,12 @@ For this [lab](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/
 
 Double check that connections are allowed in port 5666
 
+`sudo iptables -L -n`
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/63b09557-67f8-4c7d-b7af-105beda7eb70)
+
+
+
+
+
 
