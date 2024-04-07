@@ -114,6 +114,10 @@ Testing using the `sda1`
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8649f012-d38c-404e-b0c9-fee123f8e184)
 
 
+Copied the nrpe.cfg file from the DB-c server then reran the puppet command
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/91337128-8176-4ae6-a468-c388504a6aa0)
+
 
 
 
