@@ -87,9 +87,75 @@ Testing:
 
 # Nagios server config
 
-Code for `config.pp` from **Nagios module** (not nrpe):
+Hostgroup Code for `config.pp` from **Nagios module** (not nrpe):
 
 ```
+# nagios hostgroups
+
+nagios_hostgroup {"my-ssh-servers":
+   target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
+   mode => "0444",
+   alias => "My SSH servers",
+   members => "db-c, app-c, backup-c, mgmt-c",
+}
+
+nagios_hostgroup {"my-mariaDB-servers":
+  target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
+  mode => "0444",
+  alias => "My mariaDB servers",
+  members => "db-c",
+}
+
+# new hostgroup for remote disks (edit to add all servers)
+
+nagios_hostgroup {"Remote-Disks":
+  target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
+  mode => "0444",
+  alias => "Remote Disks",
+  members => "db-c",
+}
+
+```
+
+Service Code for `config.pp` from **Nagios module** (not nrpe):
+
+```
+# nagios services
+
+nagios_service {"ssh":
+service_description => "ssh servers",
+hostgroup_name => "my-ssh-servers",
+target => "/etc/nagios3/conf.d/ppt_services.cfg",
+check_command => "check_ssh",
+max_check_attempts => 3,
+retry_check_interval => 1,
+normal_check_interval => 5,
+check_period => "24x7",
+notification_interval => 30,
+notification_period => "24x7",
+notification_options => "w,u,c",
+contact_groups => "admins",
+mode => "0444",
+}
+
+nagios_service {"mariaDB":
+service_description => "mariaDB servers",
+hostgroup_name => "my-mariaDB-servers",
+target => "/etc/nagios3/conf.d/ppt_services.cfg",
+check_command => "check_mysql_cmdlinecred!nagios!mypasswd",
+max_check_attempts => 3,
+retry_check_interval => 1,
+normal_check_interval => 5,
+check_period => "24x7",
+notification_interval => 30,
+notification_period => "24x7",
+notification_options => "w,u,c",
+contact_groups => "admins",
+mode => "0444",
+}
+
+# add service to perform disk check
+
 
 ```
 
