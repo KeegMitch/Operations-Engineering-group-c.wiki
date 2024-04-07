@@ -73,6 +73,7 @@ class nrpe::config {
 }
 
 ```
+Useful link: https://support.nagios.com/forum/viewtopic.php?t=27197 
 
 # Nagios server config
 
