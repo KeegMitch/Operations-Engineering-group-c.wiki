@@ -75,6 +75,16 @@ class nrpe::config {
 ```
 Useful link: https://support.nagios.com/forum/viewtopic.php?t=27197 
 
+Adding allowed hosts from db server:
+
+`sudo nano /etc/nagios/nrpe.cfg`
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/66601a5a-b566-4089-ae1e-ca65eea7e24d)
+
+Testing:
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/58927e38-b6e0-4112-a80e-7e1d0059adfd)
+
+
 # Nagios server config
 
 Code for `config.pp` from **Nagios module** (not nrpe):
