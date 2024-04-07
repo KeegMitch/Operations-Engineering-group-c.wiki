@@ -51,5 +51,34 @@ Code for `config.pp` from **Nagios module** (not nrpe):
 # Apply module to app and backup servers
 
 
+## Manually testing the disk space regarding the NRPE command to check disk
+
+`command[check_hda1]=/usr/lib/nagios/plugins/check_disk -w 20% -c 10% -p /dev/hda1`
+
+Going into this directory:
+
+`cd /usr/lib/nagios/plugins/`
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/18bd4128-9d6b-4f4e-b1b9-cbbbd430e361)
+
+
+inside that directory, run this command:
+
+`./check_disk -w 20% -c 10% -p /dev/hda1`
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/9924014b-9a44-4ff4-a4b4-af34998fc3e9)
+
+
+Says the disk is not accessible so using `sudo df -h` command
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/931cd5cf-1a9d-40c6-af7d-d300e8f98e31)
+
+
+Testing using the `sda1`
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8649f012-d38c-404e-b0c9-fee123f8e184)
+
+
+
 
 
