@@ -15,9 +15,11 @@
 - [Puppet Modules](Puppet-Module)
 - [Puppet Module for NTP](Puppet-Module-for-NTP)
 - [Maria DB Puppet Module](MariaDB-Puppet-Module)
+## Nagios
 - [Nagios Configuration with Puppet](Nagios-Configuration-with-Puppet)
 - [Nagios Hosts/Groups/Services with Puppet](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Nagios-with-Puppet:-Adding-Hosts-and-Groups)
 - [Troubleshooting Nagios Checks](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Troubleshoot-Nagios-MariaDB-check)
+- [Nagios Checks with NRPE](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Nagios-Checks-with-NRPE)
 
 
 
@@ -30,6 +32,7 @@ Some links of problems we've faced based on various aspects of System admin
 - [Puppet Module Issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-Puppet-Module)
 - [Nagios puppet config issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-Nagios)
 - [Nagios Hosts, Groups, Service issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-Lab-5.2)
+- [NRPE setup](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-NRPE-setup)
 
 
 
