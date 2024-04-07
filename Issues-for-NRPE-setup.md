@@ -2,7 +2,12 @@
 
 For this [lab](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Nagios-Checks-with-NRPE)
 
+1. Getting puppet to generate nrpe.cfg in the DB server
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/af77ae60-1440-437f-b0de-7a6cb02bc7f2)
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d4da2bfa-5ba1-4c01-9a03-b72a4e980a25)
 
 
 
