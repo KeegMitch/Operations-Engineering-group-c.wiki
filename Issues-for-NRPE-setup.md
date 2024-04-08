@@ -28,5 +28,6 @@ Adding the rule from db server:
 `sudo iptables -I INPUT -p tcp --dport 5666 -s 10.2.0.6 -j ACCEPT`
 
 
+`sudo iptables-save`
 
 
