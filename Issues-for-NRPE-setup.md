@@ -23,6 +23,9 @@ Double check that connections are allowed in port 5666
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/63b09557-67f8-4c7d-b7af-105beda7eb70)
 
 
+Adding the rule from db server:
+
+`sudo iptables -I INPUT -p tcp --dport 5666 -s 10.2.0.6 -j ACCEPT`
 
 
 
