@@ -34,3 +34,7 @@ Adding the rule from db server:
 Check:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d181a465-3417-4c61-8dfe-fad2ca890ac3)
+
+
+Restart the nagios-nrpe-server
+
