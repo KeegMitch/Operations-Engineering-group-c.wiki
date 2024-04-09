@@ -24,6 +24,7 @@ alias test_puppet_agent='sudo /opt/puppetlabs/puppet/bin/puppet agent --test'
 
 ```bash
 alias puppet_modules='cd /etc/puppetlabs/code/modules'
+alias site_pp='sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp'
 
 ```
 
