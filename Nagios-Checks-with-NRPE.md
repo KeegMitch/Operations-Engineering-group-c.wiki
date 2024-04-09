@@ -1,4 +1,4 @@
-Our [Issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-NRPE-setup) page 
+**Issues:** Our [Issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-NRPE-setup) page for issues we've encountered during the lab
 
 
 # Create new Puppet Module
