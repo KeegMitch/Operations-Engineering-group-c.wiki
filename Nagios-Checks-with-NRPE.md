@@ -49,7 +49,7 @@ class nrpe::service {
     hasstatus  => true,
     hasrestart => true,
     enable     => true,
-#    require    => Class["service::config"],
+    require    => Class["service::config"],
   }
 }
 
