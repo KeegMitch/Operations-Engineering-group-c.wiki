@@ -27,5 +27,10 @@ The puppet server, in this case it's our Management server
 
 `sudo less /var/log/puppetlabs/puppetserver/puppetserver.log | grep "ERROR"`
 
+Not so much a log but more so checking for any syntax/config errors for the nagios-related config files:
+
+`nagios3 -v <nagios-config-file>`
+
+Example: `nagios3 -v /etc/nagios3/nagios.cfg`
 
 Link: https://www.puppet.com/docs/pe/2019.8/log-locations-reference.html
