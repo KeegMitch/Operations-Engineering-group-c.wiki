@@ -42,3 +42,4 @@ Check:
 
 Restart the nagios-nrpe-server
 
+Gonna try recreating the module, just manually add the installing the nagios-nrpe-plugin package to only the mgmt server, omit it from install.pp
