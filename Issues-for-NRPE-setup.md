@@ -11,9 +11,16 @@ For this [lab](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/a6aa8a9a-cfa8-45b0-8e9b-073b7a0054ed)
 
-Update: turns out we're meant to have the nagios-nrpe-plugin installed on the mgmt server!
+Update: turns out we're meant to have the nagios-nrpe-plugin installed on the mgmt server (not the db)!
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/af38054f-f52d-44f3-bee4-4db20b4e6adf)
+
+As it stand our nagios3 service isn't running properly because of nagios-plugins  config errors:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c8c0a816-b85e-4e95-9284-6f485bf0eb07)
+
+
+
 
 
 # Attempted solutions
