@@ -34,6 +34,7 @@ class nrpe::install {
 }
 
 ```
+_**Do not worry about the nagios-nrpe plugins till later in the lab**_
 
 # Create service.pp to check if NRPE is running
 
