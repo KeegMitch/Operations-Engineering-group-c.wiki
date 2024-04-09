@@ -5,7 +5,7 @@
 - [Policies](Policies)
 - [Systemd guideline](Systemd-guideline)
 - [Change Hostname](Changing-Server-Hostname)
-- [Creating Aliases](Creating-aliases)
+- [Creating Aliases](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Aliases:-Guide-to-creating)
 - [Changing the vim theme](Changing-the-colour-of-vim-editor-permanently)
 - [Troubleshooting using logs](Troubleshoot-issues-using-logs)
 - [Backup Puppet config](Backup-puppet-config)
