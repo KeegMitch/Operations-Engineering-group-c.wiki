@@ -25,6 +25,9 @@ alias test_puppet_agent='sudo /opt/puppetlabs/puppet/bin/puppet agent --test'
 ```bash
 alias puppet_modules='cd /etc/puppetlabs/code/modules'
 alias site_pp='sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp'
-
+alias restart_nagios='sudo systemctl restart nagios3'
+alias start_nagios='sudo systemctl start nagios3'
+alias stop_nagios='sudo systemctl stop nagios3'
+alias is_nagios_running='sudo systemctl status nagios3'
 ```
 
