@@ -25,9 +25,6 @@ class nrpe::install {
         package{"nagios-nrpe-server":
         ensure=>present,
         }
-        package { "nagios-nrpe-plugin":
-                ensure => present,
-        }
         user { "nagios":
         ensure => present,
         }
