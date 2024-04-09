@@ -25,6 +25,8 @@ As it stand our nagios3 service isn't running properly because of nagios-plugins
 
 # Attempted solutions
 
+This is regarding the connection error
+
 ### iptables firewall
 
 Double check that connections are allowed in port 5666
