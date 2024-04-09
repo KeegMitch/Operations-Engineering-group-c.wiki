@@ -85,6 +85,11 @@ Testing:
 
 # Nagios server config
 
+Add the install plugins inside install.pp for the Nagios module (not nrpe);
+
+```
+```
+
 Hostgroup Code for `config.pp` from **Nagios module** (not nrpe):
 
 ```
