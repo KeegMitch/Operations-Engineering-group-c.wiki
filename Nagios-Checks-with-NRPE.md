@@ -88,6 +88,24 @@ Testing:
 Add the install plugins inside install.pp for the Nagios module (not nrpe);
 
 ```
+class nagios::install {
+        package{ "nagios3":
+        ensure=>present,
+        }
+        package { "apache2-utils":
+                ensure => present,
+        }
+        package { "nagios-nrpe-plugin":
+                ensure => present,
+        }
+        user { "nagios":
+        ensure => present,
+        }
+        group { "nagios":
+        ensure => present,
+        }
+}
+
 ```
 
 Hostgroup Code for `config.pp` from **Nagios module** (not nrpe):
