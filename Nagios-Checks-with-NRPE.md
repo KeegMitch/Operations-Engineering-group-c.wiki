@@ -197,6 +197,12 @@ nagios_service {"root_disk_check":
 
 # Apply module to app and backup servers
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/5c17759b-8177-4c58-981e-2da0bf5d819b)
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/890f4e47-e2a2-4c81-9d4a-6d13a5106304)
+
+
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/38cb876b-b890-41ac-af9d-cff19a5644fd)
 
 
