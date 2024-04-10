@@ -58,7 +58,34 @@ my $opt token: ""; # enter token you've generated in previous step
 
 ` ./slack_nagios.pl -field slack_channel=#group-c -field HOSTALIAS="Test Host" -field HOSTSTATE="UP" -field HOSTOUTPUT="Host is UP" -field NOTIFICATIONTYPE="RECOVERY"`
 
+or alternatively:
 
+` /usr/lib/nagios/plugins/slack_nagios.pl -field slack_channel=#group-c -field HOSTALIAS="Test Host" -field HOSTSTATE="UP" -field HOSTOUTPUT="Host is UP" -field NOTIFICATIONTYPE="RECOVERY"`
+
+5. Manually Create a file /etc/nagios-plugins/config/slack.cfg with the following contents (change the channel name to
+your channel):
+
+`sudo vim /etc/nagios-plugins/config/slack.cfg` then:
+
+```
+define command {
+command_name notify-service-by-slack
+command_line /usr/lib/nagios/plugins/nagios.pl -field slack_channel=#group-c -field \
+HOSTALIAS="$HOSTNAME$" -field SERVICEDESC="$SERVICEDESC$" \
+-field SERVICESTATE="$SERVICESTATE$" -field SERVICEOUTPUT="$SERVICEOUTPUT$" \
+-field NOTIFICATIONTYPE="$NOTIFICATIONTYPE$"
+1
+}
+
+define command {
+command_name notify-host-by-slack
+command_line /usr/lib/nagios/plugins/nagios.pl -field slack_channel=#group-c -field \
+HOSTALIAS="$HOSTNAME$" -field HOSTSTATE="$HOSTSTATE$" \
+-field HOSTOUTPUT="$HOSTOUTPUT$" \
+-field NOTIFICATIONTYPE="$NOTIFICATIONTYPE$"
+}
+
+```
 
 
 # Configure a Nagios contact inside Nagios module
