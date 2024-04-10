@@ -35,7 +35,7 @@ Update: turns out we're meant to have the nagios-nrpe-plugin installed on the mg
 
 Issue here is that when we apply the remote disk service, not only it doesn't apply immediately but when restarting nagios the whole thing crashes with errors. The issue is likely something to do with our remotedisk service in config.pp but at this stage we don't know what's causing it to crash.
 
-We can manually run the check_nrpe command with the warning:
+We can manually run the check_nrpe command with the warning, however doesn't show up on our web server:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d7ea5ce5-841d-4d8c-a43e-56d41457d0b2)
 
