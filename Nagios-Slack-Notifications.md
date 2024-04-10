@@ -60,7 +60,12 @@ my $opt token: ""; # enter token you've generated in previous step
 
 or alternatively:
 
-` /usr/lib/nagios/plugins/slack_nagios.pl -field slack_channel=#group-c -field HOSTALIAS="Test Host" -field HOSTSTATE="UP" -field HOSTOUTPUT="Host is UP" -field NOTIFICATIONTYPE="RECOVERY"`
+` /usr/lib/nagios/plugins/slack_nagios.pl -field slack_channel=#group-c -field HOSTALIAS="Test Host #2" -field HOSTSTATE="UP" -field HOSTOUTPUT="Host is UP" -field NOTIFICATIONTYPE="RECOVERY"`
+
+
+You should be able to get a notification from Slack in the chosen channel: 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/ea8de80f-0bbe-491b-8527-3d248b9e10ba)
+
 
 5. Manually Create a file `/etc/nagios-plugins/config/slack.cfg` with the following contents (change the channel name to
 your channel):
