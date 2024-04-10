@@ -20,7 +20,7 @@ The puppet server, in this case it's our Management server
 - `sudo tail -f /var/log/puppetlabs/puppetserver/puppetserver-access.log`
 
 
-**Relating to the Nagios server created in Puppet**
+## Nagios logs
 
 -  `sudo tail -n 50 /var/log/apache2/error.log`
 - `sudo less /var/log/nagios3/nagios.log`
@@ -32,5 +32,7 @@ Not so much a log but more so checking for any syntax/config errors for the nagi
 `nagios3 -v <nagios-config-file>`
 
 Example: `nagios3 -v /etc/nagios3/nagios.cfg`
+
+`sudo journalctl -u nagios3 -n 50`
 
 Link: https://www.puppet.com/docs/pe/2019.8/log-locations-reference.html
