@@ -62,7 +62,7 @@ or alternatively:
 
 ` /usr/lib/nagios/plugins/slack_nagios.pl -field slack_channel=#group-c -field HOSTALIAS="Test Host" -field HOSTSTATE="UP" -field HOSTOUTPUT="Host is UP" -field NOTIFICATIONTYPE="RECOVERY"`
 
-5. Manually Create a file /etc/nagios-plugins/config/slack.cfg with the following contents (change the channel name to
+5. Manually Create a file `/etc/nagios-plugins/config/slack.cfg` with the following contents (change the channel name to
 your channel):
 
 `sudo vim /etc/nagios-plugins/config/slack.cfg` then:
