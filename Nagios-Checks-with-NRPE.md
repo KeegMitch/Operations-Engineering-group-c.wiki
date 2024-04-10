@@ -197,7 +197,8 @@ nagios_service {"root_disk_check":
 
 # Apply module to app and backup servers
 
-- Yet to be done due to issues with our nagios server
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/38cb876b-b890-41ac-af9d-cff19a5644fd)
+
 
 # Manually testing the disk space regarding the NRPE command to check disk
 
