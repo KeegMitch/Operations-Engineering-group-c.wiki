@@ -29,6 +29,17 @@ Update: turns out we're meant to have the nagios-nrpe-plugin installed on the mg
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/bf81d729-27cf-4e0b-921c-32063493c2e2)
 
 
+3. Currently we have our Remote-Disks hostgroup showing up on the web server with just db-c for now:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/661ee903-9875-497b-a301-38dca309bc7f)
+
+Issue here is that when we apply the remote disk service, not only it doesn't apply immediately but when restarting nagios the whole thing crashes with errors. The issue is likely something to do with our remotedisk service in config.pp but at this stage we don't know what's causing it to crash.
+
+We can manually run the check_nrpe command with the warning:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d7ea5ce5-841d-4d8c-a43e-56d41457d0b2)
+
+
 
 # Attempted solutions
 
