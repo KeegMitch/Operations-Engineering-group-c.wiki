@@ -75,7 +75,7 @@ your channel):
 ```
 define command {
 command_name notify-service-by-slack
-command_line /usr/lib/nagios/plugins/nagios.pl -field slack_channel=#group-c -field \
+command_line /usr/lib/nagios/plugins/slack_nagios.pl -field slack_channel=#group-c -field \
 HOSTALIAS="$HOSTNAME$" -field SERVICEDESC="$SERVICEDESC$" \
 -field SERVICESTATE="$SERVICESTATE$" -field SERVICEOUTPUT="$SERVICEOUTPUT$" \
 -field NOTIFICATIONTYPE="$NOTIFICATIONTYPE$"
@@ -84,7 +84,7 @@ HOSTALIAS="$HOSTNAME$" -field SERVICEDESC="$SERVICEDESC$" \
 
 define command {
 command_name notify-host-by-slack
-command_line /usr/lib/nagios/plugins/nagios.pl -field slack_channel=#group-c -field \
+command_line /usr/lib/nagios/plugins/slack_nagios.pl -field slack_channel=#group-c -field \
 HOSTALIAS="$HOSTNAME$" -field HOSTSTATE="$HOSTSTATE$" \
 -field HOSTOUTPUT="$HOSTOUTPUT$" \
 -field NOTIFICATIONTYPE="$NOTIFICATIONTYPE$"
