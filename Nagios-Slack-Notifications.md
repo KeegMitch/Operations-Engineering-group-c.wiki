@@ -90,7 +90,30 @@ HOSTALIAS="$HOSTNAME$" -field HOSTSTATE="$HOSTSTATE$" \
 
 # Configure a Nagios contact inside Nagios module
 
+7. Inside the Nagios module, Add the following code to `config.pp`:
 
+```
+# Slack notification for nagios
+nagios_contact { ’slack’:
+target => ’/etc/nagios3/conf.d/ppt_contacts.cfg’,
+alias => ’Slack’,
+service_notification_period => ’24x7’,
+host_notification_period => ’24x7’,
+service_notification_options => ’w,u,c,r’,
+host_notification_options => ’d,r’,
+service_notification_commands => ’notify-service-by-slack’,
+host_notification_commands => ’notify-host-by-slack’,
+email => ’root@localhost’,
+}
+
+nagios_contactgroup { ’slackgroup’:
+target => ’/etc/nagios3/conf.d/ppt_contactgroups.cfg’,
+alias => ’Slack channel’,
+members => ’slack’,
+}
+```
+
+8. Apply the puppet agent once you done it and restart nagios
 
 
 
