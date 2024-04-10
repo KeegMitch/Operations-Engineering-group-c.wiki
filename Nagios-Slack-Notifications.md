@@ -13,6 +13,10 @@ Issues page [here](https://github.com/KeegMitch/Operations-Engineering-group-c/w
         }
 ```
 
+I've double checked that they're installed using `dpkg -l`
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2a22a49b-7c60-40f9-bb38-4a4a26645ebf)
+
 
 
 
