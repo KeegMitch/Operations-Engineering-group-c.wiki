@@ -15,7 +15,7 @@ Update: turns out we're meant to have the nagios-nrpe-plugin installed on the mg
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/af38054f-f52d-44f3-bee4-4db20b4e6adf)
 
-As it stand our nagios3 service isn't running properly because of nagios-plugins  config errors:
+2. As it stand our nagios3 service isn't running properly because of nagios-plugins  config errors:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c8c0a816-b85e-4e95-9284-6f485bf0eb07)
 
@@ -51,4 +51,10 @@ Check:
 
 Restart the nagios-nrpe-server
 
-Gonna try recreating the module, just manually add the installing the nagios-nrpe-plugin package to only the mgmt server, omit it from install.pp
+
+Update: I fixed error #2 in the problems section, I got nagios3 running again, turns out when i comment out the hostgroups and services for the nrpe lab (did this to fix other errors) it was still in the `ppt_hostgroups.cfg` and `ppt_services.cfg` file so i edited those files and just removed the remote disk service and the associated hostgroup. 
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/965e2718-d4ed-40e3-897c-8125a67dfba7)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/bf81d729-27cf-4e0b-921c-32063493c2e2)
+
