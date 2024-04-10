@@ -133,7 +133,7 @@ nagios_hostgroup {"Remote-Disks":
   target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
   mode => "0444",
   alias => "Remote Disks",
-  members => "db-c",
+  members => "db-c, app-c, backup-c, mgmt-c",
 }
 
 ```
