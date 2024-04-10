@@ -32,16 +32,18 @@ From there this will give you Setup instructions and Intergration settings with 
 
 3. Execute the following commands:
 
+I used the command inside this directory for reference: `/etc/puppetlabs/code/modules/nagios/files`
+
 ```
 sudo wget https://raw.github.com/tinyspeck/services-examples/master/nagios.pl
-sudo cp nagios.pl /usr/local/bin/slack_nagios.pl
-sudo chmod 755 /usr/local/bin/slack_nagios.pl
+sudo cp nagios.pl /usr/lib/nagios/plugins/slack_nagios.pl
+sudo chmod 755 /usr/lib/nagios/plugins/slack_nagios.pl
 
 ```
 
 Edit the `slack_nagios.pl` file to set the values of $opt domain and $opt token 
 
-`sudo vim /usr/local/bin/slack_nagios.pl`
+`sudo vim /usr/lib/nagios/plugins/slack_nagios.pl`
 
 edit these lines: 
 
@@ -50,9 +52,9 @@ my $opt domain: "operationseng-rck5174.slack.com";
 my $opt token: ""; # enter token you've generated in previous step
 ```
 
-4. Test to make sure it works, make sure you test in the `/usr/local/bin/` directory:
+4. Test to make sure it works, make sure you test in the `/usr/lib/nagios/plugins/` directory:
 
-`cd /usr/local/bin/`
+`cd /usr/lib/nagios/plugins/`
 
 ` ./slack_nagios.pl -field slack_channel=#group-c -field HOSTALIAS="Test Host" -field HOSTSTATE="UP" -field HOSTOUTPUT="Host is UP" -field NOTIFICATIONTYPE="RECOVERY"`
 
