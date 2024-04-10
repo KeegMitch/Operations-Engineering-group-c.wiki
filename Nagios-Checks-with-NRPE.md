@@ -181,7 +181,7 @@ nagios_service {"root_disk_check":
   service_description => "Root Disk Space",
   hostgroup_name => "Remote-Disks",
   target => "/etc/nagios3/conf.d/ppt_services.cfg",
-  check_command => "check nrpe_1arg!check_sda1",
+  check_command => "check_nrpe_1arg!check_sda1",
   max_check_attempts => 3,
   retry_check_interval => 1,
   normal_check_interval => 5,
