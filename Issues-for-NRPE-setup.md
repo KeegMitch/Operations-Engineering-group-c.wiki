@@ -40,6 +40,15 @@ We can manually run the check_nrpe command with the warning, however doesn't sho
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d7ea5ce5-841d-4d8c-a43e-56d41457d0b2)
 
 
+Mgmt-c is showing the critical warning on the dashboard, I think this is because it can not run the check_sda1 on itself
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/c54d551e-8121-4d8b-b763-ed4620979ad1)
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/5b8280bb-ac91-497a-a24b-fb3d716a6dbf)
+
+
 
 # Attempted solutions
 
