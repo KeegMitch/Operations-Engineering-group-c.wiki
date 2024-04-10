@@ -30,8 +30,32 @@ Issues page [here](https://github.com/KeegMitch/Operations-Engineering-group-c/w
 - Click on the Nagios app which should direct you to the Slack app directory, click `Add to Slack`, then `Add Nagios Intergration`
 From there this will give you Setup instructions and Intergration settings with the token that's generated. Don't forget to save the settings!
 
+3. Execute the following commands:
 
+```
+sudo wget https://raw.github.com/tinyspeck/services-examples/master/nagios.pl
+sudo cp nagios.pl /usr/local/bin/slack_nagios.pl
+sudo chmod 755 /usr/local/bin/slack_nagios.pl
 
+```
+
+Edit the `slack_nagios.pl` file to set the values of $opt domain and $opt token 
+
+`sudo vim /usr/local/bin/slack_nagios.pl`
+
+edit these lines: 
+
+```
+my $opt domain: "operationseng-rck5174.slack.com";
+my $opt token: ""; # enter token you've generated in previous step
+```
+
+4. Test to make sure it works:
+```
+./slack_nagios.pl -field slack_channel=#group-c -field HOSTALIAS="Test Host"
+-field HOSTSTATE="UP" -field HOSTOUTPUT="Host is UP" -field
+NOTIFICATIONTYPE="RECOVERY"
+```
 
 # Configure a Nagios contact inside Nagios module
 
