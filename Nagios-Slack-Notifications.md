@@ -50,12 +50,14 @@ my $opt domain: "operationseng-rck5174.slack.com";
 my $opt token: ""; # enter token you've generated in previous step
 ```
 
-4. Test to make sure it works:
-```
-./slack_nagios.pl -field slack_channel=#group-c -field HOSTALIAS="Test Host"
--field HOSTSTATE="UP" -field HOSTOUTPUT="Host is UP" -field
-NOTIFICATIONTYPE="RECOVERY"
-```
+4. Test to make sure it works, make sure you test in the `/usr/local/bin/` directory:
+
+`cd /usr/local/bin/`
+
+` ./slack_nagios.pl -field slack_channel=#group-c -field HOSTALIAS="Test Host" -field HOSTSTATE="UP" -field HOSTOUTPUT="Host is UP" -field NOTIFICATIONTYPE="RECOVERY"`
+
+
+
 
 # Configure a Nagios contact inside Nagios module
 
