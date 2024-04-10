@@ -2,4 +2,4 @@ Referring to [Lab 7.1](https://github.com/KeegMitch/Operations-Engineering-group
 
 ## Problems we're facing
 
-- Haven't faced major issues here
+- Haven't faced major issues here yet
