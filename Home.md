@@ -36,6 +36,7 @@ Some links of problems we've faced based on various aspects of System admin
 - [Nagios puppet config issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-Nagios)
 - [Nagios Hosts, Groups, Service issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-Lab-5.2)
 - [NRPE setup](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-NRPE-setup)
+- [Nagios Slack notifications](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-Nagios-Notifications)
 
 
 
