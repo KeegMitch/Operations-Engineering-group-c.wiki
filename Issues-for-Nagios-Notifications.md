@@ -11,3 +11,40 @@ Solution: Added permissions to those files that are being created via the nagios
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/068d63cb-180b-43c8-8ddc-a3aff0f79dcc)
 
 
+Another issue we had is that the manual command notification works but not the nagios one, turns out in the nagios puppet config you have to add contact_groups as "slackgroup", and the root disk check service contact group to 'slackgroup'
+
+```
+nagios_host { "db-c":
+    target                => "/etc/nagios3/conf.d/ppt_hosts.cfg",
+    alias                 => "db",
+    check_period          => "24x7",
+    max_check_attempts    => 3,
+    check_command         => "check-host-alive",
+    notification_interval => 30,
+    notification_period   => "24x7",
+    notification_options  => "d,u,r",
+    mode                  => "0444",
+    contact_groups        => 'slackgroup',
+ }
+
+In the services on I changed the contact_group from "admins" to "slackgroup"
+```
+nagios_service {"root_disk_check":
+  service_description => "Root Disk Space",
+  hostgroup_name => "Remote-Disks",
+  target => "/etc/nagios3/conf.d/ppt_services.cfg",
+  check_command => "check_nrpe!check_sda1",
+  max_check_attempts => 3,
+  retry_check_interval => 1,
+  normal_check_interval => 5,
+  check_period => "24x7",
+  notification_interval => 30,
+  notification_period => "24x7",
+  notification_options => "w,u,c",
+  contact_groups => "slackgroup",
+  mode => "0444",
+}
+
+```
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/f76d0c36-ef6f-405f-a05d-61ad403c4c5d)
+
