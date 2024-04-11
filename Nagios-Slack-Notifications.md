@@ -120,6 +120,8 @@ members => "slack",
 
 8. Apply the puppet agent once you done it and restart nagios
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/fcafe42d-7ffe-4438-8a94-3cde0c845780)
+
 
 
 # Testing alerts
