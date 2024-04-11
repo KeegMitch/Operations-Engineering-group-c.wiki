@@ -54,7 +54,9 @@ nagios_service {"root_disk_check":
 
 3. The command for the sda check isn't changing back when applying the puppet agent after the testing the root disk check warning
 
-Tried editing it on db server but it doesn't work
+- Tried editing it on db server but it keeps changing back to 92% and 90% 
+
+- Tried deleting the file and reapplying the changes in puppet but that still didn't work
 
 
 
