@@ -119,8 +119,49 @@ members => "slack",
 mode => "0444",
 }
 ```
+8. Add this line to all the nagios hosts and the root disk check services (change it from admins to slackgroup):
 
-8. Apply the puppet agent once you done it and restart nagios
+`contact_groups        => 'slackgroup'`
+
+Should look like this:
+
+```
+nagios_host { "db-c":
+    target                => "/etc/nagios3/conf.d/ppt_hosts.cfg",
+    alias                 => "db",
+    check_period          => "24x7",
+    max_check_attempts    => 3,
+    check_command         => "check-host-alive",
+    notification_interval => 30,
+    notification_period   => "24x7",
+    notification_options  => "d,u,r",
+    mode                  => "0444",
+    contact_groups        => 'slackgroup',
+ }
+
+```
+and for services (do this for all the services if you want them notified)
+
+```
+nagios_service {"root_disk_check":
+  service_description => "Root Disk Space",
+  hostgroup_name => "Remote-Disks",
+  target => "/etc/nagios3/conf.d/ppt_services.cfg",
+  check_command => "check_nrpe!check_sda1",
+  max_check_attempts => 3,
+  retry_check_interval => 1,
+  normal_check_interval => 5,
+  check_period => "24x7",
+  notification_interval => 30,
+  notification_period => "24x7",
+  notification_options => "w,u,c",
+  contact_groups => "slackgroup",
+  mode => "0444",
+}
+```
+
+
+9. Apply the puppet agent once you done it and restart nagios
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/fcafe42d-7ffe-4438-8a94-3cde0c845780)
 
