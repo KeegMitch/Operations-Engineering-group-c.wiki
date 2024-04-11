@@ -2,7 +2,7 @@ Referring to [Lab 7.1](https://github.com/KeegMitch/Operations-Engineering-group
 
 ## Problems we're facing
 
-- Nagios ppt_contactgroups and ppt_contacts not consistent with permissions which breaks the server
+1. Nagios ppt_contactgroups and ppt_contacts not consistent with permissions which breaks the server
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/924d1a12-8a49-49cf-a557-05a5ed08e368)
 
@@ -11,7 +11,7 @@ Solution: Added permissions to those files that are being created via the nagios
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/068d63cb-180b-43c8-8ddc-a3aff0f79dcc)
 
 
-Another issue we had is that the manual command notification works but not the nagios one, turns out in the nagios puppet config you have to add contact_groups as "slackgroup", and the root disk check service contact group to 'slackgroup'
+2. Another issue we had is that the manual command notification works but not the nagios one, turns out in the nagios puppet config you have to add contact_groups as "slackgroup", and the root disk check service contact group to 'slackgroup'
 
 ```
 nagios_host { "db-c":
@@ -51,3 +51,13 @@ nagios_service {"root_disk_check":
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/f76d0c36-ef6f-405f-a05d-61ad403c4c5d)
 
+
+3. The command for the sda check isn't changing back when applying the puppet agent after the testing the root disk check warning
+
+Tried editing it on db server but it doesn't work
+
+
+
+
+
+4. Connection issues with mgmt server with port 5666, the nrpe port
