@@ -109,13 +109,14 @@ host_notification_options => "d,r",
 service_notification_commands => "notify-service-by-slack",
 host_notification_commands => "notify-host-by-slack",
 email => "root@localhost",
-mode => "0444"
+mode => "0444",
 }
 
 nagios_contactgroup { "slackgroup":
 target => "/etc/nagios3/conf.d/ppt_contactgroups.cfg",
 alias => "Slack channel",
 members => "slack",
+mode => "0444",
 }
 ```
 
