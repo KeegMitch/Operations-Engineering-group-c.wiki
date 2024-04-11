@@ -29,6 +29,7 @@ nagios_host { "db-c":
 
 In the services on I changed the contact_group from "admins" to "slackgroup"
 ```
+```
 nagios_service {"root_disk_check":
   service_description => "Root Disk Space",
   hostgroup_name => "Remote-Disks",
@@ -44,7 +45,7 @@ nagios_service {"root_disk_check":
   contact_groups => "slackgroup",
   mode => "0444",
 }
-
 ```
+
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/f76d0c36-ef6f-405f-a05d-61ad403c4c5d)
 
