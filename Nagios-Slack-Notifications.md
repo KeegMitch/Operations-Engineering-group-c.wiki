@@ -99,22 +99,22 @@ HOSTALIAS="$HOSTNAME$" -field HOSTSTATE="$HOSTSTATE$" \
 
 ```
 # Slack notification for nagios
-nagios_contact { ’slack’:
-target => ’/etc/nagios3/conf.d/ppt_contacts.cfg’,
-alias => ’Slack’,
-service_notification_period => ’24x7’,
-host_notification_period => ’24x7’,
-service_notification_options => ’w,u,c,r’,
-host_notification_options => ’d,r’,
-service_notification_commands => ’notify-service-by-slack’,
-host_notification_commands => ’notify-host-by-slack’,
-email => ’root@localhost’,
+nagios_contact { "slack":
+target => "/etc/nagios3/conf.d/ppt_contacts.cfg",
+alias => "Slack",
+service_notification_period => "24x7",
+host_notification_period => "24x7",
+service_notification_options => "w,u,c,r",
+host_notification_options => "d,r",
+service_notification_commands => "notify-service-by-slack",
+host_notification_commands => "notify-host-by-slack",
+email => "root@localhost",
 }
 
-nagios_contactgroup { ’slackgroup’:
-target => ’/etc/nagios3/conf.d/ppt_contactgroups.cfg’,
-alias => ’Slack channel’,
-members => ’slack’,
+nagios_contactgroup { "slackgroup":
+target => "/etc/nagios3/conf.d/ppt_contactgroups.cfg",
+alias => "Slack channel",
+members => "slack",
 }
 ```
 
