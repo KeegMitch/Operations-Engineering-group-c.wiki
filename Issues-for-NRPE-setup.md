@@ -79,4 +79,7 @@ Check:
 Restart the nagios-nrpe-server
 
 
+Tried the ufw firewall but that didn't work either
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/220b14d0-eb2d-4868-8cf8-99afb81bdf77)
 
