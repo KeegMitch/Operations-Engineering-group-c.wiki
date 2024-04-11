@@ -160,6 +160,10 @@ nagios_service {"root_disk_check":
 }
 ```
 
+If successfully configured you should see the nagios notification on slack
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c113c886-121b-464f-8202-5f067c1fc110)
+
 
 9. Apply the puppet agent once you done it and restart nagios
 
