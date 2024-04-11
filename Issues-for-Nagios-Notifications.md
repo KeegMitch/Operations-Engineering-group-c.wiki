@@ -27,8 +27,10 @@ nagios_host { "db-c":
     contact_groups        => 'slackgroup',
  }
 
-In the services on I changed the contact_group from "admins" to "slackgroup"
 ```
+
+In the services on I changed the contact_group from "admins" to "slackgroup"
+
 ```
 nagios_service {"root_disk_check":
   service_description => "Root Disk Space",
