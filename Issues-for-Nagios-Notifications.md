@@ -62,4 +62,7 @@ nagios_service {"root_disk_check":
 
 
 
-4. Connection issues with mgmt server with port 5666, the nrpe port
+4. Connection issues with mgmt server with port 5666, the nrpe port, and port 8140 (the puppet port)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2841b2d0-7dbc-44de-a6eb-673093cefa57)
+
