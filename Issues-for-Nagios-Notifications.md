@@ -64,5 +64,17 @@ nagios_service {"root_disk_check":
 
 4. Connection issues with mgmt server with port 5666, the nrpe port, and port 8140 (the puppet port)
 
+Referring to this concern, hence the null information on mgmt-c's disk using: `/usr/lib/nagios/plugins/check_nrpe -H mgmt-c -c check_sda1`
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/35f4218f-2f5c-4846-a61c-d6ae2bb9f5e3)
+
+but works on the other 3 servers:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8a00393d-501f-41a8-85c6-1f6f36e9996c)
+
+
+
+
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2841b2d0-7dbc-44de-a6eb-673093cefa57)
 
