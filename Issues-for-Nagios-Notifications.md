@@ -75,6 +75,6 @@ but works on the other 3 servers:
 
 
 
-
+Potentially traffic blocking 8140 with the way the security rules are set up on Azure?
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2841b2d0-7dbc-44de-a6eb-673093cefa57)
 
