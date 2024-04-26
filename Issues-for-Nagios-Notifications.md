@@ -75,6 +75,10 @@ but works on the other 3 servers:
 
 
 
+
 Potentially traffic blocking 8140 with the way the security rules are set up on Azure?
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2841b2d0-7dbc-44de-a6eb-673093cefa57)
 
+
+
+Done some more research and it seems to be pointing to either changing an existing rule that's blocking access or creating a new rule to allow access to the ports 5666 and 8140. So far haven't found a way to create or change the rules form the mgmt-c command line without being able to access the azure portal.  
