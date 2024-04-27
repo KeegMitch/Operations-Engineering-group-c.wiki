@@ -136,6 +136,13 @@ nagios_hostgroup {"Remote-Disks":
   members => "db-c, app-c, backup-c, mgmt-c",
 }
 
+nagios_hostgroup {"Remote-Procs":
+  target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
+  mode => "0444",
+  alias => "Remote procs",
+  members => "db-c, app-c, backup-c, mgmt-c",
+}
+
 ```
 
 Service Code for `config.pp` from **Nagios module** (not nrpe):
@@ -189,6 +196,22 @@ nagios_service {"root_disk_check":
   notification_interval => 30,
   notification_period => "24x7",
   notification_options => "w,u,c",
+  contact_groups => "admins",
+  mode => "0444",
+}
+
+nagios_service { "total_procs_check":
+  service_description => "Total Processes",
+  hostgroup_name => "Remote-Procs",
+  target => "/etc/nagios3/conf.d/ppt_services.cfg",
+  check_command => "check_nrpe!check_total_procs",
+  max_check_attempts => 3,
+  retry_check_interval => 1,
+  normal_check_interval => 5,
+  check_period => "24x7",
+  notification_interval => 30,
+  notification_period => "24x7",
+  notification_options => "w,u,c,r",
   contact_groups => "admins",
   mode => "0444",
 }
