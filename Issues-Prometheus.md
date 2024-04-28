@@ -2,3 +2,6 @@ When trying to access this URL <http://13.75.139.76:9090/targets> to see the dat
 
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/a2d7fa5e-914f-490d-a2e1-8711649d4726)
+
+
+This is because of an OP network policy. It can be bypassed by looking up the URL on a non OP network or with data
