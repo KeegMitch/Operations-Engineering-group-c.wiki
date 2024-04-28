@@ -83,3 +83,11 @@ Tried the ufw firewall but that didn't work either
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/220b14d0-eb2d-4868-8cf8-99afb81bdf77)
 
+
+The reason it wasn't working is because the nrpe service was not installed on the mgmt server, had to update the site.pp to include nrpe under mgmt-c and remove the ensure nagios user and group from the nrpe install.pp because it caused a conflict with nagios install.pp
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/2a1f0d4b-6907-48cf-b640-67f73389d20d)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/382c88b0-8ed5-46ed-93dc-ea67f6a81ab8)
+
+
