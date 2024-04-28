@@ -52,3 +52,20 @@ scrape_configs:
 
 ```
 
+note: under scrape_configs is where you list what services you what it to monitor, currently it is monitoring itself.
+
+
+3. Run Prometheus with this command 
+
+```./prometheus --config.file=prometheus.yml```
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/30d8ec00-5408-4f64-a8b7-8109c7c18d89)
+
+
+Then by visiting the URL <http://13.75.139.76:9090/targets> you should be able to see the Prometheus giving data about itself as that's what its currently configured for. 
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/ab18f849-f68c-4ffc-a6cc-c32b50d2811b)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/1e28a4ce-84df-4597-b8b4-5ff3d566e24e)
+
