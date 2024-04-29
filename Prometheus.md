@@ -128,7 +128,11 @@ Examples:
 
 Choosing this as an example:
 
+- `node_timex_maxerror_seconds`
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/3fa5031d-b9e3-48f0-8b22-cec9d2ba0c95)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/a177dc64-1e0a-40f1-9aa8-44dd056fe36a)
 
 
 
