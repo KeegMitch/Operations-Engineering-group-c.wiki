@@ -73,8 +73,7 @@ Then by visiting the URL <http://13.75.139.76:9090/targets> you should be able t
 
 # Setup Node exporter
 
-1. On the **`backup`** server, download this: `sudo wget https://github.com/prometheus/node_exporter/releases/download/v1.0.0-rc.0/
-node_exporter-1.0.0-rc.0.linux-amd64.tar.gz`
+1. On the **`backup`** server, download this: `sudo wget https://github.com/prometheus/node_exporter/releases/download/v1.0.0-rc.0/node_exporter-1.0.0-rc.0.linux-amd64.tar.gz`
 
 2. Extract with this command: `sudo tar xvfz node_exporter-1.0.0-rc.0.linux-amd64.tar.gz`
 
