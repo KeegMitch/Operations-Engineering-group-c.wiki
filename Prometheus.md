@@ -1,6 +1,8 @@
 Prometheus is a monitoring system that allows us to monitor the performance of services with more detail.
 
-1. Download Prometheus
+# Download and Run Prometheus
+
+1. Download Prometheus on the **`backup`** server
 
 ```wget https://github.com/prometheus/prometheus/releases/download/v2.18.0-rc.1/prometheus-2.18.0-rc.1.linux-amd64.tar.gz```
 
@@ -8,7 +10,7 @@ Prometheus is a monitoring system that allows us to monitor the performance of s
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/12cddc69-a83c-4839-ac19-6cf4f72c4a59)
 
 
-2. Exstract Prometheus with this command
+2. Extract Prometheus with this command
 
 
 ```tar xvfz prometheus-2.18.0-rc.1.linux-amd64.tar.gz```
@@ -62,10 +64,17 @@ note: under scrape_configs is where you list what services you what it to monito
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/30d8ec00-5408-4f64-a8b7-8109c7c18d89)
 
-
+# Using the expression browser and graphing interface
 Then by visiting the URL <http://13.75.139.76:9090/targets> you should be able to see the Prometheus giving data about itself as that's what its currently configured for. 
 
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/ab18f849-f68c-4ffc-a6cc-c32b50d2811b)
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/1e28a4ce-84df-4597-b8b4-5ff3d566e24e)
+
+# Setup Node exporter
+
+1. On the **`backup`** server, download this: `wget https://github.com/prometheus/node_exporter/releases/download/v1.0.0-rc.0/
+node_exporter-1.0.0-rc.0.linux-amd64.tar.gz`
+
+2. Extract with this command: `tar xvfz node_exporter-1.0.0-rc.0.linux-amd64.tar.gz`
 
