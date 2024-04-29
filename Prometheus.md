@@ -1,5 +1,7 @@
 Prometheus is a monitoring system that allows us to monitor the performance of services with more detail.
 
+Issues page for this lab [here](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-Prometheus)
+
 # Download and Run Prometheus
 
 1. Download Prometheus on the **`backup`** server
