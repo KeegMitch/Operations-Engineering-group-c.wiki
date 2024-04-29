@@ -9,6 +9,7 @@
 - [Changing the vim theme](Changing-the-colour-of-vim-editor-permanently)
 - [Troubleshooting using logs](Troubleshoot-issues-using-logs)
 - [Backup Puppet config](Backup-puppet-config)
+- [Prometheus](Prometheus)
 
 ### Puppet
 - [Puppet](Puppet-‐-How-to-setup-and-configure)
@@ -37,6 +38,7 @@ Some links of problems we've faced based on various aspects of System admin
 - [Nagios Hosts, Groups, Service issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-Lab-5.2)
 - [NRPE setup](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-NRPE-setup)
 - [Nagios Slack notifications](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-Nagios-Notifications)
+- [Issues for Prometheus setup](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-Prometheus)
 
 
 
