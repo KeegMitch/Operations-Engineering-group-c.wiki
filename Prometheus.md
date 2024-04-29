@@ -83,3 +83,6 @@ Then by visiting the URL <http://13.75.139.76:9090/targets> you should be able t
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/dd24387c-5233-4391-b850-2200740131c0)
 
 
+3. `cd node_exporter-1.0.0-rc.0.linux-amd64` , then run this command : `./node exporter`
+The exporter provides data at the url `http://13.75.139.76:9100`.
+
