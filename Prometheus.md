@@ -128,7 +128,7 @@ Examples:
 
 Choosing this as an example:
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/15fe0321-ee9f-4ce7-97ab-09e054910448)
+
 
 
 
