@@ -103,6 +103,33 @@ This file’s contents are in YAML, so be sure the indenting is consistent.
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2cb0b470-039f-4dc9-bb5e-04c929b120cf)
 
-5. Run both the node exporter and prometheus
+5. Run both the node exporter and prometheus on 2 different shells
+
+6. Go to the prometheus target url, you should see this:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/38bdf88a-4034-4392-95a5-2ac8a1becd4d)
+
+7. Query the Node Exporter’s metrics in the expression browser in the "Graph" tab. 
+
+Examples:
+
+- `node_filesystem_free_bytes` shows free disk space
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/cd67243c-0603-47c6-989c-d3bbef0df271)
+
+
+- `node_load1` shows the CPU load average.
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/e07803ef-b58f-48d1-b9ad-9fa7733ed038)
+
+**Note:** you can also use the "insert metric at cursor" option for more options
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/78c533f5-122b-4ec8-9219-6c592ab3afeb)
+
+Choosing this as an example:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/15fe0321-ee9f-4ce7-97ab-09e054910448)
+
+
 
 
