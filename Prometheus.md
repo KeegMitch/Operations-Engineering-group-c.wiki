@@ -105,7 +105,9 @@ This file’s contents are in YAML, so be sure the indenting is consistent.
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2cb0b470-039f-4dc9-bb5e-04c929b120cf)
 
-5. Run both the node exporter and prometheus on 2 different shells
+5. Run both the node exporter and prometheus on 2 different shells (in their respective directories)
+- `./node_exporter`
+- `./prometheus --config.file=prometheus.yml`
 
 6. Go to the prometheus target url, you should see this:
 
