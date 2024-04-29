@@ -75,5 +75,11 @@ Then by visiting the URL <http://13.75.139.76:9090/targets> you should be able t
 
 1. On the **`backup`** server, download this: `sudo wget https://github.com/prometheus/node_exporter/releases/download/v1.0.0-rc.0/node_exporter-1.0.0-rc.0.linux-amd64.tar.gz`
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/5937517d-4212-43a2-acbe-e2990141368e)
+
+
 2. Extract with this command: `sudo tar xvfz node_exporter-1.0.0-rc.0.linux-amd64.tar.gz`
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/dd24387c-5233-4391-b850-2200740131c0)
+
 
