@@ -7,3 +7,5 @@ When trying to access this URL <http://13.75.139.76:9090/targets> to see the dat
 
 
 This is because of an OP network policy. It can be bypassed by looking up the URL on a non OP network or with data
+
+**Note:** this issue has been resolved and now you can access it with the OP network
