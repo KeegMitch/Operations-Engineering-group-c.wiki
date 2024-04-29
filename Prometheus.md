@@ -83,6 +83,20 @@ Then by visiting the URL <http://13.75.139.76:9090/targets> you should be able t
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/dd24387c-5233-4391-b850-2200740131c0)
 
 
-3. `cd node_exporter-1.0.0-rc.0.linux-amd64` , then run this command : `./node exporter`
+3. `cd node_exporter-1.0.0-rc.0.linux-amd64` , then run this command : `./node_exporter`
 The exporter provides data at the url `http://13.75.139.76:9100`.
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d3286fdc-d285-4830-b656-33e50a41c656)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/a6bf1f9b-bd0d-46c7-803b-3994bf3ac872)
+
+
+4. Add the following to that file in the `scrape_config` section inside the `prometheus.yml` file:
+
+```yaml
+- job_name: ’node’
+static_configs:
+- targets: [’localhost:9100’]
+```
+
+This file’s contents are in YAML, so be sure the indenting is consistent.
