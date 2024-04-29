@@ -100,3 +100,9 @@ static_configs:
 ```
 
 This file’s contents are in YAML, so be sure the indenting is consistent.
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2cb0b470-039f-4dc9-bb5e-04c929b120cf)
+
+5. Run both the node exporter and prometheus
+
+
