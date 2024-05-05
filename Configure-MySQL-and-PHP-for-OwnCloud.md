@@ -12,7 +12,7 @@ Create an owncloud database:
 ```
 sudo mysql -u root -p
 CREATE DATABASE owncloud;
-GRANT ALL ON owncloud.* to 'owncloud'@'app-c' IDENTIFIED BY 'your_password'; # the "your password" part is not our actual password
+GRANT ALL ON owncloud.* to 'owncloud'@'app-c.internal.cloudapp.net' IDENTIFIED BY 'your_password'; # the "your password" part is not our actual password
 FLUSH PRIVILEGES;
 exit;
 
