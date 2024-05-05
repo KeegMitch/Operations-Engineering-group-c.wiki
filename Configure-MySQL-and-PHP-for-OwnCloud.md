@@ -53,5 +53,9 @@ Install the php extensions we need:
 
 # Configure Apache Firewall
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/4c438218-58eb-4c66-9c29-e4138141da07)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/b193a216-4753-4e9e-8e4b-0a3d03c1a4ce)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/2da71eee-fb5c-4ef1-8768-3da7d827a30e)
+
 
 
