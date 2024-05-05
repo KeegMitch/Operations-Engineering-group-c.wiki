@@ -12,10 +12,18 @@ Create an owncloud database:
 ```
 sudo mysql -u root -p
 CREATE DATABASE owncloud;
-GRANT ALL ON owncloud.* to 'owncloud'@'app-c.foo.org.nz' IDENTIFIED BY 'your_password'; # the "your password" part is not our actual password
+GRANT ALL ON owncloud.* to 'owncloud'@'app-c' IDENTIFIED BY 'your_password'; # the "your password" part is not our actual password
 FLUSH PRIVILEGES;
 exit;
 
+```
+
+Login using the app server:
+
+```
+sudo mysql -u owncloud -h db-c -p
+> your_password
+> status;
 ```
 
 # Install php7.4
