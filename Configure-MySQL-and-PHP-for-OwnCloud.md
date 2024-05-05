@@ -28,6 +28,14 @@ sudo mysql -u owncloud -h db-c -p
 
 # Install php7.4
 
+Note: You have to upgrade to Ubuntu 20.04 before you do this step, Guide [here](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Upgrading-from-Ubuntu-18.04-to-Ubuntu-20.04)
+
+```
+```
+
+```
+code placeholder
+```
 
 # Configure Apache Firewall
 
