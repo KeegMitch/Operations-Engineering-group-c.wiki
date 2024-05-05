@@ -26,7 +26,9 @@
 - [Nagios Checks with NRPE](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Nagios-Checks-with-NRPE)
 - [Nagios Slack Notifications](Nagios-Slack-Notifications)
 
+### OwnCloud
 
+- [Configure MySQL/PHP/Apache Firewall](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Configure-MySQL-and-PHP-for-OwnCloud)
 
 
 ## Pages of problems we faced
