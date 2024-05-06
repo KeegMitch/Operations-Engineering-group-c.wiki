@@ -46,9 +46,15 @@ sudo apt install php7.4
 - Confirm if php7.4 is the default
 `php -v`
 
-Install the php extensions we need:
+Install the php extensions we need (Note that we had issues with some dependencies not installing properly):
+
+[Link](https://www.digitalocean.com/community/tutorials/how-to-install-php-7-4-and-set-up-a-local-development-environment-on-ubuntu-20-04 ) that helped us figure out how to do this step
 
 ```
+sudo apt install -y apache2 libapache2-mod-php7.4
+
+sudo apt-get install -y php7.4-cli php7.4-json php7.4-common php7.4-mysql php7.4-zip php7.4-gd php7.4-mbstring php7.4-curl php7.4-xml php7.4-bcmath
+
 ```
 
 # Configure Apache Firewall
