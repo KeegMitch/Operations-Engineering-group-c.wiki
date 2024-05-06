@@ -117,7 +117,13 @@ In our example: `http://13.75.139.57`
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/af3f2ade-f5e4-451e-9ce1-6b2c1452633e)
 
-**Note:** we're currently having [issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-ownCloud-config-setup) with this
+**Note:** we've had [issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-ownCloud-config-setup) with this, but it works now
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d7f077e1-79e1-423e-940d-47152151c870)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/4b9a869b-02c4-4999-9bfe-e75a0b9f0df1)
+
+
 
 # Configure the database with Puppet
 
