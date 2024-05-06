@@ -1,4 +1,4 @@
-Lab 9.1 - Installing ownCloud
+Lab 9.1 - [Installing ownCloud](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Install-ownCloud)
 
 1. Getting issues with configuring the database
 
