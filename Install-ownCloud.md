@@ -104,8 +104,16 @@ Connect to the public ip address of your app server, you should have this output
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/6cfecce9-7a98-4d3d-9ab3-dd0db6f702bb)
 
+# ownCloud Setup
 
-# Configure the database
+- Create an admin account/Login as username "admin" and enter a password
+
+- Under the "configure the database" section:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/50b9deb6-d341-4701-ae51-b9c902642e33)
+
+
+# Configure the database with Puppet
 
 [Reference](https://doc.owncloud.com/server/10.14/admin_manual/installation/quick_guides/ubuntu_20_04.html#configure-the-database)
 
