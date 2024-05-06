@@ -1,4 +1,5 @@
 Lab 9.1 - [Installing ownCloud](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Install-ownCloud)
+
 **RT Ticket:** [#840](https://rttest.ict.op.ac.nz/Ticket/Display.html?id=840)
 
 1. Getting issues with configuring the database
