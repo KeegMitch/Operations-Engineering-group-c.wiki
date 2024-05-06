@@ -29,6 +29,7 @@
 ### OwnCloud
 
 - [Configure MySQL/PHP/Apache Firewall](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Configure-MySQL-and-PHP-for-OwnCloud)
+- [Install ownCloud](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Install-ownCloud)
 
 
 ## Pages of problems we faced
