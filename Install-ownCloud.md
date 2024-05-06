@@ -112,6 +112,7 @@ Connect to the public ip address of your app server, you should have this output
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/af3f2ade-f5e4-451e-9ce1-6b2c1452633e)
 
+**Note:** we're currently having [issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-ownCloud-config-setup) with this
 
 # Configure the database with Puppet
 
