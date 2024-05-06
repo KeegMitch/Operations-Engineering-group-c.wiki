@@ -141,7 +141,7 @@ class owncloud::dbconfig {
 # config using the db-c host name
 exec { 'configure_owncloud_database':
   command     => "mysql -u root -e \"CREATE DATABASE IF NOT EXISTS owncloud; \
-                  CREATE USER IF NOT EXISTS 'owncloud'@'db-c' IDENTIFIED BY 'CK@pass135'; \
+                  CREATE USER IF NOT EXISTS 'owncloud'@'db-c' IDENTIFIED BY 'password_here'; \
                   GRANT ALL PRIVILEGES ON owncloud.* TO 'owncloud'@'db-c' WITH GRANT OPTION; \
                   FLUSH PRIVILEGES;\"",
   path        => '/usr/bin:/usr/sbin:/bin',
