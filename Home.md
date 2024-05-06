@@ -10,7 +10,7 @@
 - [Troubleshooting using logs](Troubleshoot-issues-using-logs)
 - [Backup Puppet config](Backup-puppet-config)
 - [Prometheus](Prometheus)
-- [Upgrading from 18.04 to 20.04](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Upgrading-from-Ubuntu-18.04-to-Ubuntu-20.04)
+- [Upgrading Ubuntu server from 18.04 to 20.04](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Upgrading-from-Ubuntu-18.04-to-Ubuntu-20.04)
 
 ### Puppet
 - [Puppet](Puppet-‐-How-to-setup-and-configure)
