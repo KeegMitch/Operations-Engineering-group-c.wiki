@@ -1,3 +1,4 @@
+Make sure you have configured everything [here](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Configure-MySQL-and-PHP-for-OwnCloud)
 # Add the ownCloud server package to your host repository
 
 `echo 'deb https://download.opensuse.org/repositories/isv:/ownCloud:/server:/10.14.0/Ubuntu_20.04/ /' | sudo tee /etc/apt/sources.list.d/isv:ownCloud:server:10.14.0.list`
