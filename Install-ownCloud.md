@@ -106,3 +106,50 @@ Connect to the public ip address of your app server, you should have this output
 
 
 # Configure the database
+
+[Reference](https://doc.owncloud.com/server/10.14/admin_manual/installation/quick_guides/ubuntu_20_04.html#configure-the-database)
+
+in `dbconfig.pp` :
+
+```
+class owncloud::dbconfig {
+
+  # Ensure transaction-isolation level is set and performance_schema is on
+  exec { 'configure_mysql_settings':
+    command     => "sudo sed -i '/\\[mysqld\\]/atransaction-isolation = READ-COMMITTED\\nperformance_schema = on' /etc/mysql/mariadb.conf.d/50-server.cnf",
+    path        => '/usr/bin:/usr/sbin:/bin',
+    refreshonly => true,
+    notify      => Exec['restart_mysql_service'],
+  }
+
+  # Start MariaDB service
+  exec { 'start_mysql_service':
+    command     => 'sudo systemctl start mariadb',
+    path        => '/usr/bin:/usr/sbin:/bin',
+    refreshonly => true,
+    notify      => Exec['configure_database'],
+  }
+
+# config using the db-c host name
+exec { 'configure_owncloud_database':
+  command     => "mysql -u root -e \"CREATE DATABASE IF NOT EXISTS owncloud; \
+                  CREATE USER IF NOT EXISTS 'owncloud'@'db-c' IDENTIFIED BY 'CK@pass135'; \
+                  GRANT ALL PRIVILEGES ON owncloud.* TO 'owncloud'@'db-c' WITH GRANT OPTION; \
+                  FLUSH PRIVILEGES;\"",
+  path        => '/usr/bin:/usr/sbin:/bin',
+  refreshonly => true,
+}
+
+
+  # Restart MariaDB service when necessary
+  exec { 'restart_mysql_service':
+    command     => 'sudo systemctl restart mariadb',
+    path        => '/usr/bin:/usr/sbin:/bin',
+    refreshonly => true,
+  }
+
+}
+
+```
+
+- Apply puppet agent and restart apache2
