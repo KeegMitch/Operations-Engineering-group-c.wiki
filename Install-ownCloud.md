@@ -98,6 +98,11 @@ DocumentRoot /var/www/owncloud
 
 ```
 
+Apply the puppet agent on the app, `test_puppet_agent`, the restart apache using `sudo systemctl restart apache2`
+
+Connect to the public ip address of your app server, you should have this output:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/6cfecce9-7a98-4d3d-9ab3-dd0db6f702bb)
 
 
 # Configure the database
