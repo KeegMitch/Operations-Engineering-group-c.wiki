@@ -10,5 +10,15 @@ Apache web server works, but the admin setup isn't working
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/7699edac-ea21-49d3-99a4-083caf88e1a3)
 
+### **Solved:** the database config worked when I change the database host to "db-c"
+- Also stop apache2 on the app server first, then start again, works better than just restarting it
+
+and I can now login:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/91bca411-ee64-4134-9733-023e76f80157)
+
+
+
+
 
 
