@@ -10,7 +10,7 @@
 - [Troubleshooting using logs](Troubleshoot-issues-using-logs)
 - [Backup Puppet config](Backup-puppet-config)
 - [Prometheus](Prometheus)
-- [Upgrading Ubuntu server from 18.04 to 20.04](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Upgrading-from-Ubuntu-18.04-to-Ubuntu-20.04)
+
 
 ### Puppet
 - [Puppet](Puppet-‐-How-to-setup-and-configure)
@@ -30,7 +30,7 @@
 
 - [Configure MySQL/PHP/Apache Firewall](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Configure-MySQL-and-PHP-for-OwnCloud)
 - [Install ownCloud](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Install-ownCloud)
-
+- [Upgrading Ubuntu server from 18.04 to 20.04](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Upgrading-from-Ubuntu-18.04-to-Ubuntu-20.04)
 
 ## Pages of problems we faced
 
