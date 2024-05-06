@@ -43,6 +43,7 @@ Some links of problems we've faced based on various aspects of System admin
 - [NRPE setup](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-NRPE-setup)
 - [Nagios Slack notifications](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-Nagios-Notifications)
 - [Issues for Prometheus setup](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-Prometheus)
+- [ownCloud config issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-ownCloud-config-setup)
 
 
 
