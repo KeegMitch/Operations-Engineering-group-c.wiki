@@ -1,0 +1,12 @@
+Lab 9.1 - Installing ownCloud
+
+1. Getting issues with configuring the database
+
+Apache web server works, but the admin setup isn't working
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/79fdc43b-2e55-4fb9-8ba9-7fcee6df0e77)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/7699edac-ea21-49d3-99a4-083caf88e1a3)
+
+
+
