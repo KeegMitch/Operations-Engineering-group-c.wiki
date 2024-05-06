@@ -110,7 +110,7 @@ Connect to the public ip address of your app server, you should have this output
 
 - Under the "configure the database" section:
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/50b9deb6-d341-4701-ae51-b9c902642e33)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/af3f2ade-f5e4-451e-9ce1-6b2c1452633e)
 
 
 # Configure the database with Puppet
