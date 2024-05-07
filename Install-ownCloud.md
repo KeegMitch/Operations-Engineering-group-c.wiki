@@ -98,27 +98,35 @@ DocumentRoot /var/www/owncloud
 ",
   }
 
+# Below code doesn't work properly, do the following commands manually:
+
+# sudo sed -i "s#html#owncloud#" /etc/apache2/sites-available/000-default.conf
+# sudo a2ensite owncloud
+# sudo a2enmod dir env headers mime rewrite setenvif
+# sudo systemctl restart apache2
+
+
  # Add sed command to replace html with owncloud in 000-default.conf
-  exec { 'replace_html_with_owncloud':
-    command     => "sudo sed -i "s#html#owncloud#" /etc/apache2/sites-available/000-default.conf"                                                                                                                                                        
-    path        => '/usr/bin:/usr/sbin:/bin',
-    refreshonly => true,
-  }
+#  exec { 'replace_html_with_owncloud':
+ #   command     => "sudo sed -i 's#html#owncloud#' /etc/apache2/sites-available/000-default.conf",
+  #  path        => '/usr/bin:/usr/sbin:/bin',
+   # refreshonly => true,
+#  }
 
   # Enable owncloud site
-  exec { 'enable_owncloud_site':
-    command     => 'sudo a2ensite owncloud',
-    path        => '/usr/bin:/usr/sbin:/bin',
-    refreshonly => true,
-    notify      => Exec['restart_apache_service'],
-  }
+ # exec { 'enable_owncloud_site':
+  #  command     => 'sudo a2ensite owncloud',
+   # path        => '/usr/bin:/usr/sbin:/bin',
+   # refreshonly => true,
+   # notify      => Exec['restart_apache_service'],
+  #}
 
   # Restart Apache service when necessary
-  exec { 'restart_apache_service':
-    command     => 'sudo systemctl restart apache2',
-    path        => '/usr/bin:/usr/sbin:/bin',
-    refreshonly => true,
-  }
+ # exec { 'restart_apache_service':
+ #   command     => 'sudo systemctl restart apache2',
+ #   path        => '/usr/bin:/usr/sbin:/bin',
+ #   refreshonly => true,
+ # }
 
 
 }
