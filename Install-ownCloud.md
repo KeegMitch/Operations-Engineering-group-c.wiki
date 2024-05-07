@@ -79,6 +79,7 @@ class owncloud::apache {
     mode   => '0644',
     content => "
 <VirtualHost *:80>
+ServerName app-c
 DirectoryIndex index.php index.html
 DocumentRoot /var/www/owncloud
 <Directory /var/www/owncloud>
@@ -97,7 +98,31 @@ DocumentRoot /var/www/owncloud
 ",
   }
 
+ # Add sed command to replace html with owncloud in 000-default.conf
+  exec { 'replace_html_with_owncloud':
+    command     => "sudo sed -i 's#html#owncloud#' /etc/apache2/sites-available/                                                                                                                                                             000-default.conf",
+    path        => '/usr/bin:/usr/sbin:/bin',
+    refreshonly => true,
+  }
+
+  # Enable owncloud site
+  exec { 'enable_owncloud_site':
+    command     => 'sudo a2ensite owncloud',
+    path        => '/usr/bin:/usr/sbin:/bin',
+    refreshonly => true,
+    notify      => Exec['restart_apache_service'],
+  }
+
+  # Restart Apache service when necessary
+  exec { 'restart_apache_service':
+    command     => 'sudo systemctl restart apache2',
+    path        => '/usr/bin:/usr/sbin:/bin',
+    refreshonly => true,
+  }
+
+
 }
+
 
 ```
 
