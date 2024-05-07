@@ -126,7 +126,7 @@ In our example: `http://13.75.139.57`
 
 
 # Configure the database with Puppet
-
+**Note:** couldn't really get this to work properly so just did this manually 
 [Reference](https://doc.owncloud.com/server/10.14/admin_manual/installation/quick_guides/ubuntu_20_04.html#configure-the-database)
 
 in `dbconfig.pp` :
