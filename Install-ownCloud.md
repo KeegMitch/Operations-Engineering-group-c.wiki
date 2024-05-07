@@ -142,7 +142,7 @@ In our example: `http://13.75.139.57`
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/af3f2ade-f5e4-451e-9ce1-6b2c1452633e)
 
-**Note:** we've had [issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-ownCloud-config-setup) with this, but it works now
+**Note:** Screenshot above it is NOT app-c:5432, it seemed to work with db-c hostname, but it might work with the private ip address as well, we've had [issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-ownCloud-config-setup) with this, but it works now
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d7f077e1-79e1-423e-940d-47152151c870)
 
@@ -175,7 +175,7 @@ class owncloud::dbconfig {
     notify      => Exec['configure_database'],
   }
 
-# config using the db-c host name
+# config using the db-c host name (or private ip of db server)
 exec { 'configure_owncloud_database':
   command     => "mysql -u root -e \"CREATE DATABASE IF NOT EXISTS owncloud; \
                   CREATE USER IF NOT EXISTS 'owncloud'@'db-c' IDENTIFIED BY 'password_here'; \
