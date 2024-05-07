@@ -100,7 +100,7 @@ DocumentRoot /var/www/owncloud
 
  # Add sed command to replace html with owncloud in 000-default.conf
   exec { 'replace_html_with_owncloud':
-    command     => "sudo sed -i 's#html#owncloud#' /etc/apache2/sites-available/                                                                                                                                                             000-default.conf",
+    command     => "sudo sed -i 's#html#owncloud#' /etc/apache2/sites-available/000-default.conf"                                                                                                                                                        
     path        => '/usr/bin:/usr/sbin:/bin',
     refreshonly => true,
   }
