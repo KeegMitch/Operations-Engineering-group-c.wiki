@@ -1,4 +1,4 @@
-[Alias masterlist]()
+[Alias masterlist](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Alias-Masterlist)
 
 ### Creating a custom alias
 To create an alias,
