@@ -1,3 +1,5 @@
+[Alias masterlist]()
+
 ### Creating a custom alias
 To create an alias,
 
