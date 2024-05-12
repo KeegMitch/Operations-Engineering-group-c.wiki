@@ -47,3 +47,34 @@ To run the script:
 _Work in progress until this is figured out .._
 
 **Note`** I've tried to clone the repo directly in the server to test this out, but there seems to be an issue with the way SSH works within it in terms of pushing and pulling changes to the repo directly, so I think the best way to put it into the repo at the moment would be using WinSCP and clone the repo on our local computer and make changes there. Only thing is how to do this with the gateway server
+
+
+
+## Backup mgmt-c server script
+
+
+```
+#!/bin/bash
+
+# Define destination directory
+mgmt_backupdir="$HOME/mgmt_backups"
+destination="$mgmt_backupdir/mgmt_c_backup_$(date +%B_%d_%Y)"
+
+# Exclude these directories
+exclude_dirs="/home/*/.cache /tmp /var/log /var/tmp"
+
+# Create the destination directory (optional)
+sudo mkdir -p "$destination"
+
+# Archive everything except excluded directories
+sudo tar -czvf "$destination.tgz" --exclude="$exclude_dirs" /
+
+
+if [[ $? -eq 0 ]]; then
+  echo "Full server backup completed! Archive: $destination.tgz"
+fi
+
+
+# to run the script: sudo chmod +x backup_mgmt_c.sh, then ./backup_mgmt_c.sh in your home directory
+
+```
