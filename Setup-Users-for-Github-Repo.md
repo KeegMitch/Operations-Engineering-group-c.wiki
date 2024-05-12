@@ -1,15 +1,12 @@
 Work in progress page until this is figured out ...
 
-1. **Generate SSH Key Pairs for Each User**:
+1. **Generate SSH Key for repo**:
    - On each collaborator's local computer:
      - Open a terminal or command prompt (CMD or Powershell running as admin if doing this on Windows).
      - Run the following command to generate an SSH key pair:
        ```
-       ssh-keygen -t rsa -b 4096 -C "your.email@example.com" -f ~/.ssh/yourname_id_rsa
+       ssh-keygen -t rsa -b 4096 -C "your.email@example.com" -f ~/.ssh/id_rsa
        ```
-     - Replace `"your.email@example.com"` with the email address associated with the collaborator's Git account.
-	 - Replace the "name" in the custom file path with your name. Used here to avoid overwriting the ssh key
-     - When prompted, optionally provide a secure passphrase to protect the private key. Press Enter to leave it blank for no passphrase.
 
 2. **Save Private Keys Securely**:
    - After generating the SSH key pair, the private key (`id_rsa`) will be saved in the user's home directory (`~/.ssh/` directory) on their local computer.
@@ -18,7 +15,7 @@ Work in progress page until this is figured out ...
 
 3. **Add Public Keys to the Github Profile**:
    - Each collaborator needs to copy the contents of their public key (`yourname_id_rsa.pub`) to the Git server.
-     - They can do this by viewing the file using:  `cat ~/.ssh/yourname_id_rsa.pub`
+     - They can do this by viewing the file using:  `cat ~/.ssh/id_rsa.pub`
      - Copying the entire output.
      - Logging in to the Git server (e.g., GitHub, GitLab, Bitbucket) using a web browser. 
      - Navigating to the SSH keys section in their account settings.
