@@ -29,6 +29,7 @@ Backup-c server
 - Bash scripts for backing up our servers which are being automated by crontab
 - For our database server, we can use mysqldump to make an sql file to backup our databases
 
+- [Backup config](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Backup-server-config) page
 
 # Recovery
 
