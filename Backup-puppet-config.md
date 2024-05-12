@@ -4,7 +4,7 @@ For the SCP, do this with the OP network using the mgmt IP.
 
 ## Basic bash script (This one is used on mgmt server)
 
-```
+```bash
 #!/bin/bash
 
 # Define source directories
