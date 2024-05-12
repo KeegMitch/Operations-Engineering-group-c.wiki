@@ -8,9 +8,10 @@
 - [Creating Aliases](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Aliases:-Guide-to-creating)
 - [Changing the vim theme](Changing-the-colour-of-vim-editor-permanently)
 - [Troubleshooting using logs](Troubleshoot-issues-using-logs)
-- [Backup Puppet config](Backup-puppet-config)
 - [Prometheus](Prometheus)
 
+### Backup and Recovery
+- [Backup Puppet config](Backup-puppet-config)
 
 ### Puppet
 - [Puppet](Puppet-‐-How-to-setup-and-configure)
