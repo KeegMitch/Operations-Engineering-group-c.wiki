@@ -30,7 +30,7 @@ echo "Backup created: $HOME/mgmt_backups/$archive_name"
 fi
 
 
-# Calculate the size of the archive (relevant for git repositories as there's a size limit)
+# Calculate the size of the archive (relevant for git repositories as there's a 100MB size limit per git commit)
 # size=$(sudo du -h "$HOME/mgmt_backups/$archive_name" | cut -f1)
 # echo "Archive size: $size"
 ```
