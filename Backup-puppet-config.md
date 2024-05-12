@@ -24,7 +24,11 @@ sudo mkdir -p "$HOME/mgmt_backups"
 sudo tar -czvf "$HOME/mgmt_backups/$archive_name" "$modules_dir" "$site_pp"
 
 # Display archive information
+
+if [[ $? -eq 0 ]]; then
 echo "Backup created: $HOME/mgmt_backups/$archive_name"
+fi
+
 
 # Calculate the size of the archive (relevant for git repositories as there's a size limit)
 # size=$(sudo du -h "$HOME/mgmt_backups/$archive_name" | cut -f1)
