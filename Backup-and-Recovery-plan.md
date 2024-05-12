@@ -2,21 +2,20 @@
 
 ### What are we backing up?
 
-Mgmt Server: The puppet config files.
+- `Mgmt` Server: The puppet config files.
 
-App Server: Owncloud service
+- `App` Server: Owncloud service
 
-DB server: Owncloud database
+- `DB` server: Owncloud database
 
-Backup Server:
+- `Backup` Server:
 
 
 ### How often do we backup?
 
+- Once a week a full backup of the servers. To do this we might use the Rsync utility to handle any changes in the servers
 
-Once a week a full backup of the servers. To do this we might use the Rsync utility to handle any changes in the servers
-
-With a more common backup of once a day for more critical data e.g puppet configs, owncloud data
+- With a more common backup of once a day for more critical data e.g puppet configs, owncloud data
 
 
 ### Where do we backup to?
@@ -26,8 +25,10 @@ Backup-c server
 
 ### What tools are we using?
 
+- Rsync, Tar.gz files, crontab to help automate backups
+- Bash scripts for backing up our servers which are being automated by crontab
+- For our database server, we can use mysqldump to make an sql file to backup our databases
 
-Rsync, Tar.gz files, crontab to help automate backups
 
 # Recovery
 
