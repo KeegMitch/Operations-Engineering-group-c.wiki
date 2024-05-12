@@ -14,7 +14,7 @@ Backup Server:
 ### How often do we backup?
 
 
-Once a week a full backup of the servers.
+Once a week a full backup of the servers. To do this we might use the Rsync utility to handle any changes in the servers
 
 With a more common backup of once a day for more critical data e.g puppet configs, owncloud data
 
