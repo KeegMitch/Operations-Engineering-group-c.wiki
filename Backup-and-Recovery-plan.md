@@ -21,7 +21,10 @@ With a more common backup of once a day for more critical data e.g puppet config
 
 ### Where do we backup to?
 
+Backup-c server
 
 
 # Recovery
 
+
+In the event of a total Data loss/the server going down for a server we can use Rsync to preform a full back up (If on a new server may have to update the etc/hosts file to up date the IP address there. 
