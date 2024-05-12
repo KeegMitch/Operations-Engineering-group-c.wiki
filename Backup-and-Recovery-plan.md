@@ -13,8 +13,15 @@ Backup Server:
 
 ### How often do we backup?
 
+
+Once a week a full backup of the servers.
+
+With a more common backup of once a day for more critical data e.g puppet configs, owncloud data
+
+
 ### Where do we backup to?
 
 
 
 # Recovery
+
