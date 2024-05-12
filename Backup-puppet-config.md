@@ -47,7 +47,7 @@ To run the script:
 [Crontab guru](https://crontab.guru/) is a good resource
 
 - Open the crontab editor using `crontab -e`, and select the `vim.basic` option
-- Add your backup script inside the file, e.g. the puppet backup script above: `0 18 * * * ~/puppet_backup.sh  # Run every day at 6:00 PM`
+- Add your backup script inside the file, e.g. the puppet backup script above: `10 18 * * * ~/puppet_backup.sh  # Run every day at 6:10 PM`
 - check that it's listed in the list of scheduled tasks: `crontab -l`
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8d367eeb-844e-4991-bba4-7c4923fa0db3)
