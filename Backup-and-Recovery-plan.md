@@ -24,6 +24,11 @@ With a more common backup of once a day for more critical data e.g puppet config
 Backup-c server
 
 
+### What tools are we using?
+
+
+Rsync, Tar.gz files, crontab to help automate backups
+
 # Recovery
 
 
