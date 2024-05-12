@@ -31,7 +31,7 @@ Backup-c server
 
 - [Backup config](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Backup-server-config) page
 
-# Recovery
+# Recovery procedures
 
 
 In the event of a total Data loss/the server going down for a server we can use Rsync to preform a full back up (If on a new server may have to update the etc/hosts file to up date the IP address there. 
