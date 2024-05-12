@@ -2,33 +2,43 @@ We'll add to this later when we get up to labs involving backups and recovery bu
 
 For the SCP, do this with the OP network using the mgmt IP.
 
-## Basic bash script (This one is used on mgmt server)
+## Basic puppet backup bash script (This one is used on mgmt server)
 
 ```bash
 #!/bin/bash
 
 # Define source directories
-modules_dir="/etc/puppetlabs/code/modules"
-site_pp="/etc/puppetlabs/code/environments/production/manifests/site.pp"
+puppet_dir="/etc/puppetlabs/"
+# modules_dir="/etc/puppetlabs/code/modules"
+# site_pp="/etc/puppetlabs/code/environments/production/manifests/site.pp"
 
 # Get the current date and time
-current_date=$(date +"%B_%d_%Y")
+current_date=$(date +"%B_%d_%Y_%H%M%S")
 
 # Define archive filename
-archive_name="puppet_backup_$current_date.tar.gz"
+archive_name="puppetbackup_$current_date.tar.gz"
 
 # Create the mgmt_backups directory if it doesn't exist
-sudo mkdir -p "$HOME/mgmt_backups"
+backup_dir="$HOME/mgmt_backups"
+
+if [ ! -d "$backup_dir" ]; then
+    # Create the directory
+    sudo mkdir -p "$backup_dir"
+    echo "Directory $backup_dir created."
+else
+    echo "Directory $backup_dir already exists. Backing up puppet config ..."
+fi
 
 # Create a compressed tar archive directly from source files
-sudo tar -czvf "$HOME/mgmt_backups/$archive_name" "$modules_dir" "$site_pp"
-
-# Display archive information
+# sudo tar -czvf "$HOME/mgmt_backups/$archive_name" "$modules_dir" "$site_pp"
+sudo tar -czvf "$HOME/mgmt_backups/$archive_name" "$puppet_dir"
 
 if [[ $? -eq 0 ]]; then
 echo "Backup created: $HOME/mgmt_backups/$archive_name"
 fi
 
+# automated by the crontab as well that runs every day at 9:15am (testing)
+# 15 9 * * * ~/puppet_backup.sh
 
 # Calculate the size of the archive (relevant for git repositories as there's a 100MB size limit per git commit)
 # size=$(sudo du -h "$HOME/mgmt_backups/$archive_name" | cut -f1)
