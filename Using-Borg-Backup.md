@@ -24,6 +24,7 @@ check that the version is consistent:
 should be borg 1.1.15 for all the servers, works on both Ubuntu 18.04 and Ubuntu 20.04
 
 
+
 ## Setup
 
 Resources:
@@ -32,13 +33,22 @@ Resources:
 
 - https://borgbackup.readthedocs.io/en/stable/book.html 
 
-```
-borg init --encryption repokey <username>@<remote_server>:<path/to/repository>
-borg create <username>@<remote_server>:<path/to/repository>::my_server_backup /home
-borg create my_archive_dir::my_snapshot_name dir1/ dir2/ file1.txt file2.txt etc
-```
+https://borgbackup.readthedocs.io/en/stable/usage/init.html
 
+
+For the initial setup, you need to create the encryption key on backup server and initialise a repository within the backup server
+
+create the full_backups directory
+
+`sudo borg init --encryption repokey-blake2 /home/group-c/full_backups`
+
+You'll be prompted to enter a strong passphrase during initialization. This passphrase protects the encryption key.
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/656b1bdc-7c57-4c85-a314-4947515a84c0)
+
+
+
+
+## Backup our servers
 
 Create a script to automate regular backups using cron. The script would call borg create with the desired options. 
-
-
