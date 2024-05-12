@@ -1,4 +1,4 @@
-We'll add to this later when we get up to labs involving backups and recovery but since we've had issues with our mgmt server regarding puppet we'll make a simple script now  to back up our puppet config files using SCP
+We'll add to this later when we get up to labs involving backups and recovery but since we've had issues with our mgmt server regarding puppet we'll make a simple script now  to back up our puppet config files in a script and put them in our git repo using SCP
 
 For the SCP, do this with the OP network using the mgmt IP.
 
