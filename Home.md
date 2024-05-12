@@ -11,7 +11,7 @@
 - [Prometheus](Prometheus)
 
 ### Backup and Recovery
-- [Backup Puppet config](Backup-puppet-config)
+- [Backup servers config](Backup-server-config)
 
 ### Puppet
 - [Puppet](Puppet-‐-How-to-setup-and-configure)
