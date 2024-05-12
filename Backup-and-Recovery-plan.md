@@ -25,7 +25,7 @@ Backup-c server
 
 ### What tools are we using?
 
-- Rsync, Tar.gz files, crontab to help automate backups
+- Rsync, Tar.gz files, crontab to help automate backups, SCP
 - Bash scripts for backing up our servers which are being automated by crontab
 - For our database server, we can use mysqldump to make an sql file to backup our databases
 
