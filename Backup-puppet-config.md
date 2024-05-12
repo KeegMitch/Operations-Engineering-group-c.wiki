@@ -42,11 +42,13 @@ To run the script:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/0077a826-3d02-4b0c-b238-aa288a47730e)
 
+## Automate the script using the crontab task scheduler
 
-## Put it in our Github repo
-_Work in progress until this is figured out .._
+- Open the crontab editor using `crontab -e`, and select the `vim.basic` option
+- Add your backup script inside the file, e.g. the puppet backup script above: `18 0 * * * ~/puppet_backup.sh  # Run every day at 6:00 PM`
+- check that it's listed in the `crontab -l`
 
-**Note`** I've tried to clone the repo directly in the server to test this out, but there seems to be an issue with the way SSH works within it in terms of pushing and pulling changes to the repo directly, so I think the best way to put it into the repo at the moment would be using WinSCP and clone the repo on our local computer and make changes there. Only thing is how to do this with the gateway server
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8d367eeb-844e-4991-bba4-7c4923fa0db3)
 
 
 
@@ -78,3 +80,11 @@ fi
 # to run the script: sudo chmod +x backup_mgmt_c.sh, then ./backup_mgmt_c.sh in your home directory
 
 ```
+
+
+## Put it in our Github repo
+_Work in progress until this is figured out .._
+
+**Note`** I've tried to clone the repo directly in the server to test this out, but there seems to be an issue with the way SSH works within it in terms of pushing and pulling changes to the repo directly, so I think the best way to put it into the repo at the moment would be using WinSCP and clone the repo on our local computer and make changes there. Only thing is how to do this with the gateway server
+
+
