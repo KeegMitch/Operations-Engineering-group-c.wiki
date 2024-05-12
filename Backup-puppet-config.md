@@ -7,39 +7,28 @@ For the SCP, do this with the OP network using the mgmt IP.
 ```
 #!/bin/bash
 
-# Define source directory
+# Define source directories
 modules_dir="/etc/puppetlabs/code/modules"
 site_pp="/etc/puppetlabs/code/environments/production/manifests/site.pp"
 
-# Get the current date and time in YYYY-MM-DD_HH-MM-SS format
-current_datetime=$(date +"%Y-%m-%d_%T")
+# Get the current date and time
+current_date=$(date +"%B_%d_%Y")
 
-# Define destination directory
-destination="$HOME/mgmt_backups/puppet_filebackup_$current_datetime"
+# Define archive filename
+archive_name="puppet_backup_$current_date.tar.gz"
 
-# Create the destination directory if it doesn't exist
-sudo mkdir -p "$destination"
+# Create the mgmt_backups directory if it doesn't exist
+sudo mkdir -p "$HOME/mgmt_backups"
 
-# Function to copy files and directories recursively and updating the files
-copy_recursive() {
-    # Find files and directories under the specified directory and copy them recursively to the destination directory
-    sudo find "$1" -type f -exec sudo cp -uf -t "$2" {} +
-    sudo find "$1" -type d -exec sudo cp -ur -t "$2" {} +
-}
+# Create a compressed tar archive directly from source files
+sudo tar -czvf "$HOME/mgmt_backups/$archive_name" "$modules_dir" "$site_pp"
 
-# Copy all contents of /etc/puppetlabs to the destination directory recursively
-copy_recursive "$modules_dir" "$destination"
+# Display archive information
+echo "Backup created: $HOME/mgmt_backups/$archive_name"
 
-# copy site.pp code as well
-copy_recursive "$site_pp" "$destination"
-
-# Calculate the size of the destination directory
-size=$(sudo du -sh "$destination" | cut -f1)
-
-echo "Total size of copied files: $size"
-
-
-
+# Calculate the size of the archive (relevant for git repositories as there's a size limit)
+# size=$(sudo du -h "$HOME/mgmt_backups/$archive_name" | cut -f1)
+# echo "Archive size: $size"
 ```
 To run the script:
 `sudo chmod +x puppet_backup.sh`
