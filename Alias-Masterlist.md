@@ -39,6 +39,11 @@ alias start_nrpe='sudo systemctl start nagios-nrpe-server'
 alias stop_nrpe='sudo systemctl stop nagios-nrpe-server'
 alias is_nrpe_running='sudo systemctl status nagios-nrpe-server'
 
+alias restart_cron='sudo systemctl restart cron'
+alias start_cron='sudo systemctl start cron'
+alias stop_cron='sudo systemctl stop cron'
+alias is_cron_running='sudo systemctl status cron'
+
 ```
 
 
