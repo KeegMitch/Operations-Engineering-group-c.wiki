@@ -18,8 +18,13 @@ current_date=$(date +"%B_%d_%Y_%H%M%S")
 # Define archive filename
 archive_name="puppetbackup_$current_date.tar.gz"
 
+# Define remote server details
+remote_username="group-c"
+remote_host="backup-c"
+remote_directory="~/"
+
 # Create the mgmt_backups directory if it doesn't exist
-backup_dir="$HOME/mgmt_backups"
+backup_dir="home/group-c/mgmt_backups"
 
 if [ ! -d "$backup_dir" ]; then
     # Create the directory
@@ -31,18 +36,15 @@ fi
 
 # Create a compressed tar archive directly from source files
 # sudo tar -czvf "$HOME/mgmt_backups/$archive_name" "$modules_dir" "$site_pp"
-sudo tar -czvf "$HOME/mgmt_backups/$archive_name" "$puppet_dir"
+sudo tar -czvf "$backup_dir/$archive_name" "$puppet_dir"
 
 if [[ $? -eq 0 ]]; then
-echo "Backup created: $HOME/mgmt_backups/$archive_name"
+echo "Backup created: $backup_dir/$archive_name"
+
 fi
 
-# automated by the crontab as well that runs every day at 9:15am (testing)
-# 15 9 * * * ~/puppet_backup.sh
-
-# Calculate the size of the archive (relevant for git repositories as there's a 100MB size limit per git commit)
-# size=$(sudo du -h "$HOME/mgmt_backups/$archive_name" | cut -f1)
-# echo "Archive size: $size"
+# automated by the sudo crontab as well that runs every day at 6:15pm NZT / 6:15am UTC
+# 15 6 * * * home/group-c/puppet_backup.sh > logfile.log
 ```
 To run the script:
 `sudo chmod +x puppet_backup.sh`
