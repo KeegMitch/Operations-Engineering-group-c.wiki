@@ -74,32 +74,4 @@ You can redirect to a log as well, by default it uses an email thing, `0 4 * * *
 ## Backup mgmt-c server script
 
 
-```
-#!/bin/bash
-
-# Define destination directory
-mgmt_backupdir="$HOME/mgmt_backups"
-destination="$mgmt_backupdir/mgmt_c_backup_$(date +%B_%d_%Y)"
-
-# Exclude these directories
-exclude_dirs="/home/*/.cache /tmp /var/log /var/tmp"
-
-# Create the destination directory (optional)
-sudo mkdir -p "$destination"
-
-# Archive everything except excluded directories
-sudo tar -czvf "$destination.tgz" --exclude="$exclude_dirs" /
-
-
-if [[ $? -eq 0 ]]; then
-  echo "Full server backup completed! Archive: $destination.tgz"
-fi
-
-
-# to run the script: sudo chmod +x backup_mgmt_c.sh, then ./backup_mgmt_c.sh in your home directory
-
-```
-
-
-
-
+Using [Borg backup](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Using-Borg-Backup)
