@@ -51,4 +51,32 @@ You'll be prompted to enter a strong passphrase during initialization. This pass
 
 ## Backup our servers
 
-Create a script to automate regular backups using cron. The script would call borg create with the desired options. 
+Before doing the next steps, Change the following in the backup server
+```
+sudo chown -R group-c:group-c /home/group-c/full_backups
+sudo chmod -R 700 /home/group-c/full_backups
+```
+On all 3 of mgmt, app, and db servers:
+
+`sudo borg create --compression auto,lzma -e repokey-blake2 group-c@backup-c:/home/group-c/full_backups::weekly_app_backup ~/`
+
+
+
+Testing backing up the puppet config on mgmt server:
+
+
+`sudo borg create --compression auto,lzma -e repokey-blake2 group-c@backup-c:/home/group-c/full_backups::borg_puppet_mgmt /etc/puppetlabs/ >> borg_puppet.log 2>&1`
+
+the borg puppet log is just to test out any errors that occur during the process
+
+`sudo cat borg_puppet.log`
+
+
+Verify the backup creation and append it to a log file:
+
+On the other 3 servers: `sudo borg list group-c@backup-c:/home/group-c/full_backups >> borg_backup_list.log 2>&1`
+
+
+On just the backup server: `sudo borg list /home/group-c/full_backups >> borg_backup_list.log 2>&1`
+
+`sudo cat borg_backup_list.log`
