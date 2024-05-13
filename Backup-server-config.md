@@ -18,13 +18,8 @@ current_date=$(date +"%B_%d_%Y_%H%M%S")
 # Define archive filename
 archive_name="puppetbackup_$current_date.tar.gz"
 
-# Define remote server details
-remote_username="group-c"
-remote_host="backup-c"
-remote_directory="~/"
-
 # Create the mgmt_backups directory if it doesn't exist
-backup_dir="home/group-c/mgmt_backups"
+backup_dir="~/mgmt_backups"
 
 if [ ! -d "$backup_dir" ]; then
     # Create the directory
@@ -43,8 +38,12 @@ echo "Backup created: $backup_dir/$archive_name"
 
 fi
 
-# automated by the sudo crontab as well that runs every day at 6:15pm NZT / 6:15am UTC
-# 15 6 * * * home/group-c/puppet_backup.sh > logfile.log
+# automated by the sudo crontab as well that runs every day at 6pm NZT / 6am UTC
+
+# following commands in sudo crontab:
+# HOME=/home/group-c
+# 0 6 * * * home/group-c/puppet_backup.sh > logfile.log
+
 ```
 To run the script:
 `sudo chmod +x puppet_backup.sh`
@@ -63,6 +62,7 @@ To run the script:
 So if you want to have things backed up double check the time syntax
 
 - Open the crontab editor using `sudo crontab -e`, and select the `vim.basic` option
+- Add the HOME environment variable from the script: `HOME=/home/group-c`
 - Add your backup script inside the file, e.g. the puppet backup script above: `0 4 * * * ./puppet_backup.sh  # Run every day at 4pm NZT/4am UTC`
 - check that it's listed in the list of scheduled tasks: `sudo crontab -l`
 
