@@ -19,5 +19,3 @@ You should be able to find the `Pacific/Auckland` timezone as that's the one we'
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/7f52adcd-7a9b-415b-be55-5f07a115af41)
 
 
-
-
