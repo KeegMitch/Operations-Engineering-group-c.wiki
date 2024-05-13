@@ -19,7 +19,7 @@ current_date=$(date +"%B_%d_%Y_%H%M%S")
 archive_name="puppetbackup_$current_date.tar.gz"
 
 # Create the mgmt_backups directory if it doesn't exist
-backup_dir="~/mgmt_backups"
+backup_dir="$HOME/mgmt_backups"
 
 if [ ! -d "$backup_dir" ]; then
     # Create the directory
