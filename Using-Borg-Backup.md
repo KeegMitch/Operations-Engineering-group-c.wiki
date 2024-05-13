@@ -1,5 +1,7 @@
 # Borg backup
 
+Look at the borg documentation: https://borgbackup.readthedocs.io/en/stable/book.html 
+
 For our full server backup we decided to use borg backup over using rsync
 
 Reasons for choosing Borg Backup over rsync: 
@@ -33,7 +35,7 @@ Resources:
 
 - https://borgbackup.readthedocs.io/en/stable/book.html 
 
-https://borgbackup.readthedocs.io/en/stable/usage/init.html
+- https://borgbackup.readthedocs.io/en/stable/usage/init.html
 
 
 For the initial setup, you need to create the encryption key on backup server and initialise a repository within the backup server
