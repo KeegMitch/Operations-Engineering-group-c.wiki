@@ -99,9 +99,5 @@ fi
 ```
 
 
-## Put it in our Github repo
-_Work in progress until this is figured out .._
-
-**Note`** I've tried to clone the repo directly in the server to test this out, but there seems to be an issue with the way SSH works within it in terms of pushing and pulling changes to the repo directly, so I think the best way to put it into the repo at the moment would be using WinSCP and clone the repo on our local computer and make changes there. Only thing is how to do this with the gateway server
 
 
