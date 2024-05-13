@@ -59,7 +59,7 @@ To run the script:
 
 **Note:** crontab works using the UTC timezone by default so any backups at 4pm NZT will be 4am UTC time, also you have to use sudo crontab 
 
-So if you want to have things backed up double check the time syntax
+So if you want to have things backed up double check the time syntax, you can of course change the timezone as we ended up doing [here](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Change-Timezone-from-UTC-to-NZT)
 
 - Open the crontab editor using `sudo crontab -e`, and select the `vim.basic` option
 - Add the HOME environment variable from the script: `HOME=/home/group-c`
