@@ -15,7 +15,7 @@
 
 ### How often do we backup?
 
-- Once a week a full backup of the servers. To do this we might use the Rsync utility to handle any changes in the servers
+- Once a week a full backup of the servers. To do this we might use the Rsync or Borg backup utility to handle any changes in the servers
 
 - With a more common backup of once a day for more critical data e.g puppet configs, owncloud data
 
@@ -36,4 +36,4 @@ Backup-c server
 # Recovery procedures
 
 
-In the event of a total Data loss/the server going down for a server we can use Rsync to preform a full back up (If on a new server may have to update the etc/hosts file to up date the IP address there. 
+In the event of a total Data loss/the server going down for a server we can use Rsync/Borg Backup to preform a full back up (If on a new server may have to update the etc/hosts file to up date the IP address there. 
