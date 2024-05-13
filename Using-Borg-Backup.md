@@ -79,7 +79,7 @@ Verify the backup creation and append it to a log file:
 On the other 3 servers: `sudo borg list group-c@backup-c:/home/group-c/full_backups >> borg_backup_list.log 2>&1`
 
 
-On just the backup server: `sudo borg list /home/group-c/full_backups >> borg_backup_list.log 2>&1`
+On just the backup server: `sudo borg list /home/group-c/full_backups` (without the log)
 
 `sudo cat borg_backup_list.log`
 
