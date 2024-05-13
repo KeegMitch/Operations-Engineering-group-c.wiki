@@ -82,3 +82,7 @@ On the other 3 servers: `sudo borg list group-c@backup-c:/home/group-c/full_back
 On just the backup server: `sudo borg list /home/group-c/full_backups >> borg_backup_list.log 2>&1`
 
 `sudo cat borg_backup_list.log`
+
+This is the command without the log option:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/71fcafd3-dbfc-477c-a8a1-50d0d4cb68a1)
