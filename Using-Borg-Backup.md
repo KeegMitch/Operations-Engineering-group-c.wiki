@@ -67,7 +67,7 @@ On all 3 of mgmt, app, and db servers:
 Testing backing up the puppet config on mgmt server:
 
 
-`sudo borg create --compression auto,lzma -e repokey-blake2 group-c@backup-c:/home/group-c/full_backups::borg_puppet_mgmt /etc/puppetlabs/ >> borg_puppet.log 2>&1`
+`sudo borg create --compression auto,lzma -e repokey-blake2 group-c@backup-c:/home/group-c/full_backups::borg_puppet_mgmt2 /etc/puppetlabs/ --stats >> borg_puppet.log 2>&1`
 
 the borg puppet log is just to test out any errors that occur during the process
 
@@ -86,3 +86,14 @@ On just the backup server: `sudo borg list /home/group-c/full_backups >> borg_ba
 This is the command without the log option:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/71fcafd3-dbfc-477c-a8a1-50d0d4cb68a1)
+
+
+For the content of the backup file itself:
+
+On other 3 servers:
+`sudo borg list group-c@backup-c:/home/group-c/full_backups::borg_puppet_mgmt`
+
+On backup: 
+
+`sudo borg list /home/group-c/full_backups::borg_puppet_mgmt`
+
