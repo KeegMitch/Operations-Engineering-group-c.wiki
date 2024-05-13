@@ -56,12 +56,13 @@ To run the script:
 
 [Crontab guru](https://crontab.guru/) is a good resource
 
-**Note:** crontab works using the UTC timezone by default so any backups at 4pm NZT will be 4am UTC time
+**Note:** crontab works using the UTC timezone by default so any backups at 4pm NZT will be 4am UTC time, also you have to use sudo crontab 
+
 So if you want to have things backed up double check the time syntax
 
-- Open the crontab editor using `crontab -e`, and select the `vim.basic` option
+- Open the crontab editor using `sudo crontab -e`, and select the `vim.basic` option
 - Add your backup script inside the file, e.g. the puppet backup script above: `0 4 * * * ./puppet_backup.sh  # Run every day at 4pm NZT/4am UTC`
-- check that it's listed in the list of scheduled tasks: `crontab -l`
+- check that it's listed in the list of scheduled tasks: `sudo crontab -l`
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/e20add6f-463d-45ff-89a1-7b0c4d86451e)
 
