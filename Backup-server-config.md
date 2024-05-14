@@ -59,7 +59,19 @@ Script will send a copy of the tar file to the backup server using SCP
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/a860c4fc-0c16-4a6a-87ce-0368d515f6f4)
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/b6695a32-1e72-4b1c-834a-d2c8198d801e)
 
-This is the code that sends the copy, however this may mess with the cron as to transfer the file it requires the backup-c password
+This is the code that sends the copy, however this may mess with the cron as to transfer the file it requires the backup-c password.
+
+
+For this to work the directory needs to be owned by the user so that the copy can be written to on the backup-c
+
+```sudo chown -R group-c:group-c test_backups```
+
+
+There also needs to be a ssh key generated.
+
+
+```ssh-keygen -t rsa -b 4096 -f /home/group-c/testingKey/id_rsa```
+
 
 ```sudo tar -czvf "$backup_dir/$archive_name" "$puppet_dir" >> $log_file
 
