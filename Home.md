@@ -6,9 +6,11 @@
 - [Systemd guideline](Systemd-guideline)
 - [Change Hostname](Changing-Server-Hostname)
 - [Creating Aliases](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Aliases:-Guide-to-creating)
+- [Alias Masterlist](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Alias-Masterlist)
 - [Changing the vim theme](Changing-the-colour-of-vim-editor-permanently)
 - [Troubleshooting using logs](Troubleshoot-issues-using-logs)
 - [Prometheus](Prometheus)
+- [Change Default Timezone](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Change-Timezone-from-UTC-to-NZT)
 
 ### Backup and Recovery
 - [Backup servers config](Backup-server-config)
