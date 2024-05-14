@@ -1,7 +1,7 @@
 # Welcome to the Operations-Engineering-group-c wiki!
 
 ## Quick Links for our pages:
-
+### General
 - [Policies](Policies)
 - [Systemd guideline](Systemd-guideline)
 - [Change Hostname](Changing-Server-Hostname)
