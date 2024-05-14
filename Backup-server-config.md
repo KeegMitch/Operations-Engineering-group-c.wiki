@@ -53,6 +53,35 @@ To run the script:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/0077a826-3d02-4b0c-b238-aa288a47730e)
 
+
+Script will send a copy of the tar file to the backup server using SCP
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/a860c4fc-0c16-4a6a-87ce-0368d515f6f4)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/b6695a32-1e72-4b1c-834a-d2c8198d801e)
+
+This is the code that sends the copy, however this may mess with the cron as to transfer the file it requires the backup-c password
+
+```sudo tar -czvf "$backup_dir/$archive_name" "$puppet_dir" >> $log_file
+
+exit_status=$?
+
+if [[ $? -eq 0 ]]; then
+echo "Backup created: Check manual_puppetconf.log for output"
+echo "Backup created: $backup_dir/$archive_name" >> $log_file
+ scp -i /home/group-c/testingKey/id_rsa "$backup_dir/$archive_name" group-c@backup-c:~/test_backups
+
+    if [[ $? -eq 0 ]]; then
+        echo "Backup archive transferred successfully to destination server."
+    else
+        echo "Failed to transfer backup archive to destination server."
+    fi
+else
+  echo "Backup failed with exit code: $exit_status , Check manual_puppetconf.log for output"
+  echo "Backup failed with exit code: $exit_status" >> $log_file
+fi
+```
+
+
 ## Automate the script using the crontab task scheduler
 
 [Crontab guru](https://crontab.guru/) is a good resource
