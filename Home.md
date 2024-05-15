@@ -11,6 +11,7 @@
 - [Troubleshooting using logs](Troubleshoot-issues-using-logs)
 - [Prometheus](Prometheus)
 - [Change Default Timezone](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Change-Timezone-from-UTC-to-NZT)
+- [Generating SSH Keys](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Generating-SSH-keys)
 
 ### Backup and Recovery
 - [Backup servers config](Backup-server-config)
