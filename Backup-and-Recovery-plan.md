@@ -27,7 +27,7 @@ Backup-c server and storage server
 
 ### What tools are we using?
 
-- For our full server backups, [BorgBackup](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Using-Borg-Backup), Tar.gz files, crontab to help automate backups, SCP to backup and storage 
+- For our full server backups, [BorgBackup](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Using-Borg-Backup), [Rsync](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Rsync-backups), Tar.gz files, crontab to help automate backups, SCP to backup and storage 
 - Bash scripts for backing up our servers which are being automated by crontab
 - For our database server, we can use mysqldump to make an sql file to backup our databases
 - Rsync, Borgbackup and Tar compression. Ideally we want to use more than one backup tool
