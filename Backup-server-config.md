@@ -66,12 +66,12 @@ fi
 
 # following commands in sudo crontab:
 # HOME=/home/group-c
-# 0 19 * * * home/group-c/puppet_backup.sh > /logs/cron.log
+# 0 19 * * * home/group-c/rsync_puppetlabs.sh > /logs/cron.log
 
 ```
 To run the script:
-`sudo chmod +x puppet_backup.sh`
-`./puppet_backup.sh`
+`sudo chmod +x rsync_puppetlabs.sh`
+`./rsync_puppetlabs.sh`
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/612bf432-c061-4624-bccd-1e29676c2ac0)
 
