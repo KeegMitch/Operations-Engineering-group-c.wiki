@@ -1,5 +1,8 @@
 **RT Tickets:** [#855](https://rttest.ict.op.ac.nz/Ticket/Display.html?id=855) , [#859](https://rttest.ict.op.ac.nz/Ticket/Display.html?id=859)
 
+Update: after generating a new ssh key and configuring ssh for mgmt/backup, borg backup creation doesnt work as it has this error - 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c6c240a2-7c15-4b6b-971f-5d61371c5ffb). So for now we'll use rsync and compressing tar files
+
 # Borg backup
 
 Look at the borg documentation: https://borgbackup.readthedocs.io/en/stable/book.html 
