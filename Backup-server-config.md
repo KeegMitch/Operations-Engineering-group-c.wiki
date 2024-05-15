@@ -103,6 +103,24 @@ You do need to change the owner of the file your backing up to
 ```sudo chown group-c:group-c rsync_backup/```
 
 
+```
+# Define source directories
+puppet_dir="/etc/puppetlabs/"
+
+current_date=$(date +"%B_%d_%Y_%H%M%S")
+
+# Define archive filename
+archive_name="RsyncPuppetbackup_$current_date.tar.gz"
+
+sudo rsync -av --link-dest=/home/group-c/rsync_backup -e "ssh -i /home/group-c/.ssh/id_rsa" /etc/puppetlabs group-c@backup-c:~/rsync_backup
+
+if [[ $? -eq 0 ]]; then
+echo "Backup created: $archive_name"
+
+fi
+```
+
+
 ## Automate the script using the crontab task scheduler
 
 [Crontab guru](https://crontab.guru/) is a good resource
