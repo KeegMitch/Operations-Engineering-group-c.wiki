@@ -103,3 +103,5 @@ On backup:
 `sudo borg list /home/group-c/full_backups::borg_puppet_mgmt`
 
 ## Borg recovery
+
+- TBD
