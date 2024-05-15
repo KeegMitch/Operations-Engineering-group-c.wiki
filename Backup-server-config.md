@@ -94,6 +94,15 @@ fi
 ```
 
 
+Another way to backup files is with rsync
+
+```sudo rsync -av -e "ssh -i /home/group-c/.ssh/id_rsa" /etc/puppetlabs group-c@backup-c:~/rsync_backup```
+
+You do need to change the owner of the file your backing up to
+
+```sudo chown group-c:group-c rsync_backup/```
+
+
 ## Automate the script using the crontab task scheduler
 
 [Crontab guru](https://crontab.guru/) is a good resource
