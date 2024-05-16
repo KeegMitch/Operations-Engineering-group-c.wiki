@@ -1,7 +1,7 @@
 [Had some issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-SSH-keys)
 ## Generate SSH key
 
-`ssh-keygen -t rsa -b 4096`
+`ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_db_1`
 
 - Type the name of the generated key and make sure it's in the .ssh location (~/.ssh/id_rsa_db_1) then press enter.
 - Leave it blank for no passphrase as it will cause problems for when you try and automate your scripts when syncing into the remote servers.
