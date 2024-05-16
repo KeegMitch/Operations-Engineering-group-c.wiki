@@ -46,10 +46,11 @@ sudo tar -czvf "$backup_dir/$archive_name" "$puppet_dir" >> $log_file
 
 # rsync into backup server
 
-sudo rsync -av --link-dest=/home/group-c/rsync_backup -e "ssh -i /home/group-c/.ssh/id_rsa" "$backup_dir" group-c@backup-c:~/rsync_backup
+rsync -av --link-dest=/home/group-c/rsync_backup -e "ssh -i /home/group-c/.ssh/id_rsa" "$backup_dir" group-c@backup-c:~/rsync_backup
 
 # rsync into storage server
 
+rsync -avz --link-dest=~/mgmt-c/rsync_backup -e "ssh -i /home/group-c/.ssh/id_rsa_offsite" "$backup_dir" group-c@offsite:~/mgmt-c/rsync_backup
 
 
 exit_status=$?
