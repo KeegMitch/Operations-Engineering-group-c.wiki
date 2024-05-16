@@ -170,9 +170,9 @@ You can redirect to a log as well, by default it uses an email thing, `0 4 * * *
 
 - `sudo vim .env`
 
-- Inside the .env, `MYSQL_PASSWORD=yourpassword`
+- Inside the .env,add the following: `MYSQL_PASSWORD=yourpassword`
 
-- In your db script, add these lines:
+- Inside your db script, add these lines:
 
 ```bash
 source "$HOME/.env"
