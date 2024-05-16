@@ -199,22 +199,14 @@ Full script (also inside our actual repo):
 # read -s -p "Enter MySQL password: " mysql_password
 # echo
 
-# Check if GPG is installed
-if ! command -v gpg &> /dev/null; then
-    echo "Error: GPG (GNU Privacy Guard) is not installed. Please install it before proceeding." >&2
-    exit 1
-fi
+source "$HOME/.env"
 
-# Set the path to the hidden directory containing the encrypted password file
-hidden_directory="$HOME/.hidden_directory"
-encrypted_password_file="$hidden_directory/mysql_password.txt.gpg"
+# Retrieve MySQL password from environment variable
+mysql_password="$MYSQL_PASSWORD"
 
-# Decrypt the MySQL password file
-decrypted_password=$(gpg --quiet --decrypt "$encrypted_password_file")
-
-# Check if decryption was successful
-if [ $? -ne 0 ]; then
-    echo "Error: Failed to decrypt the MySQL password file." >&2
+# Check if MySQL password environment variable is set
+if [ -z "$mysql_password" ]; then
+    echo "Error: MySQL password environment variable not set. Please set the MYSQL_PASSWORD environment variable before running the script." >&2
     exit 1
 fi
 
@@ -229,7 +221,7 @@ backup_host="backup-c"
 storage_server="20.211.153.89"
 storage_host="offsite"
 
-remote_directory="/home/$remote_username"
+remote_directory="/home/$remote_username/database_backup"
 storage_directory="/home/$remote_username/db-c"
 
 
@@ -256,7 +248,7 @@ echo "Backup Log $(date +"%Y-%m-%d %H:%M:%S")" > "$log_file"
 for db in $databases; do
 
  # Create backup file
-    sudo mysqldump "$db" -p"$decrypted_password" > "$db.sql" || handle_error "Failed to create MySQL dump for database $db"
+    sudo mysqldump "$db" -p"$mysql_password" > "$db.sql" || handle_error "Failed to create MySQL dump for database $db"
     log_message "Created MySQL dump for database $db"
 
     # Rsync to BACKUP server
@@ -287,6 +279,5 @@ log_message "Backup process completed successfully"
 
 # sudo mysqldump -e -p owncloud > owncloud_backup.sql
 # sudo mysqldump -e -p --all-databases > db_backupv2.sql
-
 ```
 
