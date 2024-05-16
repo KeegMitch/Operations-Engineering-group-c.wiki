@@ -42,9 +42,10 @@ sudo touch ~/.ssh/authorized_keys
 
 ## Set permissions
 
+```
 sudo chmod 700 ~/.ssh
 sudo chmod 600 ~/.ssh/authorized_keys
-
+```
 
 
 ## SSH into the remote server
