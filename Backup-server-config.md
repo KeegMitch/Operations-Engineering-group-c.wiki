@@ -164,7 +164,126 @@ So if you want to have things backed up double check the time syntax, you can of
 You can redirect to a log as well, by default it uses an email thing, `0 4 * * * /home/group-c/puppet_backup.sh > logfile.log`
 
 
-## Backup mgmt-c server script
+## Backup db-c server 
+
+**Using gpg**
+
+Create a new directory (don't use sudo here!):
+
+```
+mkdir ~/.hidden_directory
+chmod 700 ~/.hidden_directory
+```
+
+- Create a file inside the directory to store the MySQL password and enter the password
+`vim mysql_password.txt`
+
+- Encrypt the file with GPG
+
+`gpg --symmetric --cipher-algo AES256 mysql_password.txt`
+
+- Enter a passphrase once you perform this command 
+
+`chmod 600 mysql_password.txt.gpg`
 
 
-Using [Borg backup](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Using-Borg-Backup)
+Full script (also inside our actual repo):
+
+```
+#!/bin/bash
+
+# Prompt for MySQL password, which we need to automate
+# read -s -p "Enter MySQL password: " mysql_password
+# echo
+
+# Check if GPG is installed
+if ! command -v gpg &> /dev/null; then
+    echo "Error: GPG (GNU Privacy Guard) is not installed. Please install it before proceeding." >&2
+    exit 1
+fi
+
+# Set the path to the hidden directory containing the encrypted password file
+hidden_directory="$HOME/.hidden_directory"
+encrypted_password_file="$hidden_directory/mysql_password.txt.gpg"
+
+# Decrypt the MySQL password file
+decrypted_password=$(gpg --quiet --decrypt "$encrypted_password_file")
+
+# Check if decryption was successful
+if [ $? -ne 0 ]; then
+    echo "Error: Failed to decrypt the MySQL password file." >&2
+    exit 1
+fi
+
+log_file="dbbackup_log.log"
+
+
+# Server credentials
+remote_username="group-c"
+backup_server="10.2.0.5" # private ip of backup-c
+backup_host="backup-c"
+
+storage_server="20.211.153.89"
+storage_host="offsite"
+
+remote_directory="/home/$remote_username"
+storage_directory="/home/$remote_username/db-c"
+
+
+# Get list of databases
+databases=$(sudo mysql -e "SHOW DATABASES;" | grep -Ev "(Database|information_schema|performance_schema|mysql)")
+
+# Function to handle errors
+handle_error() {
+    echo "Error: $1"
+	echo "$(date +"%Y-%m-%d %H:%M:%S") - Error: $1" >> "$log_file"
+    exit 1
+}
+
+# Another function to handle log messages for said errors
+log_message() {
+    echo "$(date +"%Y-%m-%d %H:%M:%S") - $1" >> "$log_file"
+}
+
+# Initialize log file
+echo "Backup Log $(date +"%Y-%m-%d %H:%M:%S")" > "$log_file"
+
+
+# Iterate over each database and create a backup file
+for db in $databases; do
+
+ # Create backup file
+    sudo mysqldump "$db" -p"$decrypted_password" > "$db.sql" || handle_error "Failed to create MySQL dump for database $db"
+    log_message "Created MySQL dump for database $db"
+
+    # Rsync to BACKUP server
+    if sudo rsync -av -e "ssh -i /home/group-c/.ssh/id_rsa_db_1" "$HOME/$db.sql" "$remote_username@$backup_host:$remote_directory/"; then
+        log_message "Rsynced backup to $backup_host"
+        # Remove local backup file if rsync succeeded
+        sudo rm "$db.sql" || handle_error "Failed to remove local backup file $db.sql"
+        log_message "Removed local backup file $db.sql"
+    else
+        handle_error "Failed to rsync backup to $backup_host"
+    fi
+
+    # Rsync to STORAGE server (commented out for testing)
+    #if ! sudo rsync -av -e "ssh -i /home/group-c/.ssh/id_rsa_db_offsite" "$HOME/$db.sql" "$remote_username@$storage_host:$storage_directory/"; then
+    #    handle_error "Failed to rsync backup to $storage_host"
+    #fi
+    #log_message "Rsynced backup to $storage_host"
+
+	
+done
+
+echo "Backup process completed successfully"
+log_message "Backup process completed successfully"
+
+# Manual testing commands 
+# sudo rsync -av -e "ssh -i /home/group-c/.ssh/id_rsa_db_1" "$HOME/owncloud.sql" group-c@backup-c:~
+# sudo rsync -av -e "ssh -i /home/group-c/.ssh/id_rsa_db_offsite" "$HOME/owncloud.sql" group-c@20.211.153.89:~/db-c
+
+# sudo mysqldump -e -p owncloud > owncloud_backup.sql
+# sudo mysqldump -e -p --all-databases > db_backupv2.sql
+
+```
+
