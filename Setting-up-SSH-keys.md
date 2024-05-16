@@ -1,3 +1,4 @@
+[Had some issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-SSH-keys)
 ## Generate SSH key
 
 `ssh-keygen -t rsa -b 4096`
