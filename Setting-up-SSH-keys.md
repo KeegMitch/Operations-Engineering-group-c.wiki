@@ -52,3 +52,7 @@ sudo chmod 600 ~/.ssh/authorized_keys
 `ssh -i ~/.ssh/id_rsa_db_1 group-c@backup-c`
 
 **Note:** you can also use the -v (verbose) flag to troubleshoot any errors
+
+You should be able to connect to the remote server when you specify the ssh key specific to server, and it should automatically be added to the authorized_keys file
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/ba94171f-81cf-47cd-90cc-9b56013c9b26)
