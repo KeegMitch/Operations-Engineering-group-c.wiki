@@ -192,7 +192,7 @@ For the mysqldump command itself use the `mysql_password` variable (and yes you 
 
 Full script (also inside our actual repo):
 
-```
+```bash
 #!/bin/bash
 
 # Prompt for MySQL password, which we need to automate
