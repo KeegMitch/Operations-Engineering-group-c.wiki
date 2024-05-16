@@ -3,10 +3,10 @@
 
 `ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_db_1`
 
-- Type the name of the generated key and make sure it's in the .ssh location (~/.ssh/id_rsa_db_1) then press enter.
 - Leave it blank for no passphrase as it will cause problems for when you try and automate your scripts when syncing into the remote servers.
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/ee4ad657-ed83-4696-96ba-3522f69f9acf)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2894bdf4-1fd7-4312-8120-ded7793c1e81)
+
 
 
 ## Copy into the remote server
