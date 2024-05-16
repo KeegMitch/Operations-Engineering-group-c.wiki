@@ -1,0 +1,47 @@
+## Generate SSH key
+
+`ssh-keygen -t rsa -b 4096`
+
+- Type the name of the generated key and make sure it's in the .ssh location (~/.ssh/id_rsa_db_1) then press enter.
+- Leave it blank for no passphrase as it will cause problems for when you try and automate your scripts when syncing into the remote servers.
+
+## Copy into the remote server
+
+**Note:** This example is from the database server into backup but do this with the storage server as well with mgmt, db, and app
+
+`ssh-copy-id -i ~/.ssh/id_rsa_db_1.pub group-c@backup-c`
+
+
+
+## Manually copy it (if ssh-copy-id isn't working properly)
+
+- Copy the contents of your public key into a notepad editor, you can find it using this command
+
+`sudo cat ~/.ssh/id_rsa_db_1.pub`
+
+- Create these if they don't already exist
+
+```
+sudo mkdir -p ~/.ssh
+sudo touch ~/.ssh/authorized_keys
+```
+
+- Edit the `authorized_keys` file
+
+`sudo vim ~/.ssh/authorized_keys`
+
+- Paste the contents of your public key here
+
+
+## Set permissions
+
+sudo chmod 700 ~/.ssh
+sudo chmod 600 ~/.ssh/authorized_keys
+
+
+
+## SSH into the remote server
+
+`ssh -i ~/.ssh/id_rsa_db_1 group-c@backup-c`
+
+**Note:** you can also use the -v (verbose) flag to troubleshoot any errors
