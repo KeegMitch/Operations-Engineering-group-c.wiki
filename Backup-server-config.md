@@ -166,7 +166,7 @@ You can redirect to a log as well, by default it uses an email thing, `0 4 * * *
 
 ## Backup db-c server 
 
-**Using gpg**
+**Using gpg** as a secure way of storing MySQL password
 
 Create a new directory (don't use sudo here!):
 
