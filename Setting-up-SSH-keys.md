@@ -15,6 +15,9 @@
 
 `ssh-copy-id -i ~/.ssh/id_rsa_db_1.pub group-c@backup-c`
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/9aa9eeab-5aa5-40a1-b5cf-060eaf340eb6)
+
+
 
 
 ## Manually copy it (if ssh-copy-id isn't working properly)
