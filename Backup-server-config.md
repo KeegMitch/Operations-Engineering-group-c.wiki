@@ -166,27 +166,25 @@ You can redirect to a log as well, by default it uses an email thing, `0 4 * * *
 
 ## Backup db-c server 
 
-**Using gpg** as a secure way of storing MySQL password
+### Use a `.env` file
 
-Create a new directory (don't use sudo here!):
+- `sudo vim .env`
 
+- Inside the .env, `MYSQL_PASSWORD=yourpassword`
+
+- In your db script, add these lines:
+
+```bash
+source "$HOME/.env"
+mysql_password="$MYSQL_PASSWORD"
 ```
-mkdir ~/.hidden_directory
-chmod 700 ~/.hidden_directory
-```
 
-- Create a file inside the directory to store the MySQL password and enter the password
-`vim mysql_password.txt`
+For the mysqldump command itself use the `mysql_password` variable (and yes you do need to have NO space between the -p), `sudo mysqldump "$db" -p"$mysql_password" > "$db.sql"` 
 
-- Encrypt the file with GPG
+- Manually run the script: `./db_backups.sh`
+- Set up a cron job for this script
 
-`gpg --symmetric --cipher-algo AES256 mysql_password.txt`
-
-- Enter a passphrase once you perform this command 
-
-`chmod 600 mysql_password.txt.gpg`
-
-Add to sudoers file to bypass sudo prompt:
+- Add this to sudoers file to bypass sudo prompt:
 
 `group-c ALL=(ALL) NOPASSWD: /home/group-c/db_backups.sh`
 
