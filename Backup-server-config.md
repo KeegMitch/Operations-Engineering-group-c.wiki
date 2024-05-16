@@ -186,6 +186,11 @@ chmod 700 ~/.hidden_directory
 
 `chmod 600 mysql_password.txt.gpg`
 
+Add to sudoers file to bypass sudo prompt:
+
+`group-c ALL=(ALL) NOPASSWD: /home/group-c/db_backups.sh`
+
+
 
 Full script (also inside our actual repo):
 
