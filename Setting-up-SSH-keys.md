@@ -43,6 +43,7 @@ sudo touch ~/.ssh/authorized_keys
 
 - Paste the contents of your public key here
 
+- Restart ssh on **both** the servers in in question: `sudo systemctl restart ssh`
 
 ## Set permissions
 
