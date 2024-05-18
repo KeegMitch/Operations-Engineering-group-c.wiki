@@ -153,12 +153,12 @@ So if you want to have things backed up double check the time syntax, you can of
 
 - Open the crontab editor using `sudo crontab -e`, and select the `vim.basic` option
 - Add the HOME environment variable from the script: `HOME=/home/group-c`
-- Add your backup script inside the file, e.g. the puppet backup script above: `0 4 * * * /home/group-c/puppet_backup.sh`
+- Add your backup script inside the file, e.g. the puppet backup script above: `0 4 * * * /home/group-c/rsync_puppetlabs.sh`
 - check that it's listed in the list of scheduled tasks: `sudo crontab -l`
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/e20add6f-463d-45ff-89a1-7b0c4d86451e)
 
-You can redirect to a log as well, by default it uses an email thing, `0 4 * * * /home/group-c/puppet_backup.sh > logfile.log`
+You can redirect to a log as well, by default it uses an email thing, `0 4 * * * /home/group-c/rsync_puppetlabs.sh > logfile.log`
 
 
 ## Backup db-c server 
