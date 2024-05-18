@@ -343,3 +343,28 @@ class app_backup {
 ```
 
 In the files of that module is the puppet_app_backup.sh
+
+
+In the backup_backup module manifest init.pp
+
+
+```
+class backup_backup {
+
+    package { 'mysql-client':
+      ensure => installed,
+    }
+
+
+  # Deploy the backup script
+  file { '/home/group-c/puppet_backup2storage.sh':
+    ensure  => file,
+    source  => 'puppet:///modules/backup_backup/puppet_backup2storage.sh',
+    owner   => 'group-c',
+    group   => 'group-c',
+    mode    => '0700',
+  }
+
+}
+
+```
