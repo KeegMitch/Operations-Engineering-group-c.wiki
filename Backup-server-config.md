@@ -281,3 +281,65 @@ log_message "Backup process completed successfully"
 # sudo mysqldump -e -p --all-databases > db_backupv2.sql
 ```
 
+
+#Puppet
+
+On the mgmt-c server in the /etc/puppetlabs/code/modules/db_backup/manifests/init.pp
+
+
+```
+class db_backup {
+
+  # Ensure necessary packages are installed
+  package { 'mysql-client':
+    ensure => installed,
+  }
+
+  # Deploy the .env file
+  file { '/home/group-c/.env':
+    ensure  => file,
+    source  => 'puppet:///modules/db_backup/.env',
+    owner   => 'group-c',
+    group   => 'group-c',
+    mode    => '0600',
+  }
+
+  # Deploy the backup script
+  file { '/home/group-c/puppet_db_backups.sh':
+    ensure  => file,
+    source  => 'puppet:///modules/db_backup/puppet_db_backup.sh',
+    owner   => 'group-c',
+    group   => 'group-c',
+    mode    => '0700',
+  }
+
+}
+```
+
+In the files of that module is the puppet_db_backup.sh and the .env file
+
+
+In the app_backup module manifest init.pp
+
+
+```
+class app_backup {
+
+    package { 'mysql-client':
+      ensure => installed,
+    }
+
+
+  # Deploy the backup script
+  file { '/home/group-c/puppet_app_backups.sh':
+    ensure  => file,
+    source  => 'puppet:///modules/app_backup/puppet_app_backup.sh',
+    owner   => 'group-c',
+    group   => 'group-c',
+    mode    => '0700',
+  }
+
+}
+```
+
+In the files of that module is the puppet_app_backup.sh
