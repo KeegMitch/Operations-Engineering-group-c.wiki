@@ -245,42 +245,40 @@ log_message() {
 # Initialize log file
 echo "Backup Log $(date +"%Y-%m-%d %H:%M:%S")" > "$log_file"
 
-
 # Iterate over each database and create a backup file
 for db in $databases; do
 
  # Create backup file
-    sudo mysqldump "$db" -p"$mysql_password" > "$db.sql" || handle_error "Failed to create MySQL dump for database $db"
+    sudo mysqldump "$db" -p"$mysql_password" > "$HOME/$db.sql" || handle_error "Failed to create MySQL dump for database $db"
     log_message "Created MySQL dump for database $db"
 
     # Rsync to BACKUP server
     if sudo rsync -av -e "ssh -i /home/group-c/.ssh/id_rsa_db_1" "$HOME/$db.sql" "$remote_username@$backup_host:$remote_directory/"; then
         log_message "Rsynced backup to $backup_host"
-        # Remove local backup file if rsync succeeded
-        sudo rm "$db.sql" || handle_error "Failed to remove local backup file $db.sql"
-        log_message "Removed local backup file $db.sql"
     else
         handle_error "Failed to rsync backup to $backup_host"
     fi
 
-    # Rsync to STORAGE server (commented out for testing)
-    #if ! sudo rsync -av -e "ssh -i /home/group-c/.ssh/id_rsa_db_offsite" "$HOME/$db.sql" "$remote_username@$storage_host:$storage_directory/"; then
-    #    handle_error "Failed to rsync backup to $storage_host"
-    #fi
-    #log_message "Rsynced backup to $storage_host"
+    # Rsync to STORAGE server
+    if ! sudo rsync -av -e "ssh -i /home/group-c/.ssh/id_rsa_db_storage" "$HOME/$db.sql" "$user@$storage_server:$storage_directory/"; then
+        handle_error "Failed to rsync backup to $storage_host"
+    fi
+    log_message "Rsynced backup to $storage_host"
 
-	
+
 done
 
 echo "Backup process completed successfully"
 log_message "Backup process completed successfully"
 
-# Manual testing commands 
+# Manual testing commands
 # sudo rsync -av -e "ssh -i /home/group-c/.ssh/id_rsa_db_1" "$HOME/owncloud.sql" group-c@backup-c:~
-# sudo rsync -av -e "ssh -i /home/group-c/.ssh/id_rsa_db_offsite" "$HOME/owncloud.sql" group-c@20.211.153.89:~/db-c
+# sudo rsync -av -e "ssh -i /home/group-c/.ssh/id_rsa_db_storage" "$HOME/owncloud.sql" group-c@20.211.153.89:~/db-c
 
 # sudo mysqldump -e -p owncloud > owncloud_backup.sql
 # sudo mysqldump -e -p --all-databases > db_backupv2.sql
+
+
 ```
 
 
