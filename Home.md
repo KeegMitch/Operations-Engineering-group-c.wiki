@@ -17,6 +17,7 @@
 - [Backup servers config](Backup-server-config)
 - [Backup and Recovery plan](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Backup-and-Recovery-plan)
 - [Borg backup](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Using-Borg-Backup) (doing rsync instead, but keeping documentation)
+- [Bacula](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Bacula)
 
 ### Puppet
 - [Puppet](Puppet-‐-How-to-setup-and-configure)
