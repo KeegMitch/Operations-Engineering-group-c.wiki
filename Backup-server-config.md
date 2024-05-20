@@ -259,11 +259,12 @@ for db in $databases; do
         handle_error "Failed to rsync backup to $backup_host"
     fi
 
-    # Rsync to STORAGE server
-    if ! sudo rsync -av -e "ssh -i /home/group-c/.ssh/id_rsa_db_storage" "$HOME/$db.sql" "$user@$storage_server:$storage_directory/"; then
-        handle_error "Failed to rsync backup to $storage_host"
-    fi
-    log_message "Rsynced backup to $storage_host"
+       # Rsync to STORAGE server (commented out until we get no password prompt to the storage server)
+#    if ! sudo rsync -av -e "ssh -i /home/group-c/.ssh/id_rsa_db_storage" "$HOME/$db.sql" "$user@$storage_server:$storage_directory/"; then
+#        handle_error "Failed to rsync backup to $storage_host"
+#    fi
+#    log_message "Rsynced backup to $storage_host"
+
 
 
 done
