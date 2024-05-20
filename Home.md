@@ -52,5 +52,6 @@ Some links of problems we've faced based on various aspects of System admin
 - [Issues for Prometheus setup](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-Prometheus)
 - [ownCloud config issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-ownCloud-config-setup)
 - [SSH key issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-SSH-keys)
+- [Backup scripting issues](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Issues-for-Backup-scripting)
 
 
