@@ -11,10 +11,24 @@ This screenshot is what happens when I try to ssh into the storage server (works
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/a8a88d07-5d11-420c-8aab-fbe9f9d4e600)
 
+
+
 Only thing we can really think of at this point is the version of OpenBSD and OpenSSH on the storage server is newer than the one on the backup server, or it's something to do with ssh-copy-id:
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1e1efc93-c6b1-4a76-a223-5ad0f36d9313)
 
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c84a35f9-5c8d-40e2-8df8-bf14b25ed5ce)
+
+Solved: Turns out you have to change the ownership of both the .ssh directory and the authorized_keys in order for ssh-copy-id to work
+
+```
+sudo chown group-c:group-c ~/.ssh
+sudo chown group-c:group-c ~/.ssh/authorized_keys
+```
+
+Now ssh-copy-id works properly and now I can ssh into the storage server:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/adb60257-05c6-4f7a-8992-179720e61671)
+
 
