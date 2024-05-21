@@ -22,9 +22,15 @@ e.g.
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/9aa9eeab-5aa5-40a1-b5cf-060eaf340eb6)
 
 
+For the storage server to use `ssh-copy-id` you have to change ownership to this:
+
+```
+sudo chown group-c:group-c ~/.ssh
+sudo chown group-c:group-c ~/.ssh/authorized_keys
+```
 
 
-## Manually copy it (if ssh-copy-id isn't working properly)
+## Manually copy it (not recommended unless you want a constant password prompt)
 
 - Copy the contents of your public key into a notepad editor, you can find it using this command
 
