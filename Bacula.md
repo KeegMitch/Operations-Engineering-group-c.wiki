@@ -5,6 +5,8 @@ Install with this command
 
 ```sudo apt-get install bacula-server bacula-client```
 
+Bacula has a puppet module 
+
 
 
 # Bacula vs Rsync
