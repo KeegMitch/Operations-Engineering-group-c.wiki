@@ -4,14 +4,27 @@
 
 ### What are we backing up?
 
-- `Mgmt` Server: The puppet config files.
+- `Mgmt` Server: 
+> The puppet config files.
+>  - All of our puppet modules
+>  - Puppetserver and Puppet service  (in other words find a way to 
+>  - Nagios config
 
-- `App` Server: Owncloud service
+- `App` Server:
+>  - ownCloud web server
+>  - all the php 7.4 config, apache2
+>  - puppet service
+>  - Nagios NRPE
 
-- `DB` server: Owncloud database
+- `DB` server:  
+>  - MariaDB service
+>  - all the databases that are on the server, especially the owncloud one that we need for our app server
+>  - puppet service
+>  - Nagios NRPE
+ 
 
 - `Backup` Server:
-
+> Using this server as a place to restore our servers
 
 ### How often do we backup?
 
