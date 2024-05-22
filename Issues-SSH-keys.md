@@ -20,7 +20,7 @@ Only thing we can really think of at this point is the version of OpenBSD and Op
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/c84a35f9-5c8d-40e2-8df8-bf14b25ed5ce)
 
-**Solved:** Turns out you have to change the ownership of both the .ssh directory and the authorized_keys in order for ssh-copy-id to work
+**Solved:** Turns out you have to change the ownership of both the `.ssh` directory and the `authorized_keys` in order for `ssh-copy-id` to work
 
 ```
 sudo chown group-c:group-c ~/.ssh
