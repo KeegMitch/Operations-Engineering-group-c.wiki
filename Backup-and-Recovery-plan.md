@@ -52,3 +52,28 @@ Storage server, but while testing we also used the Backup server
 
 
 In the event of a total Data loss/the server going down for a server we can use Rsync/Borg Backup to preform a full back up (If on a new server may have to update the etc/hosts file to up date the IP address there. 
+
+## Things to restore
+
+ ### DB server
+ 
+ - MariaDB service
+ - all the databases that are on the server, especially the owncloud one that we need for our app server
+ - puppet service
+ - Nagios NRPE
+ 
+ ### Mgmt server
+ 
+ - All of our puppet modules
+ - puppetserver service
+ - Nagios
+ 
+ 
+ ### App server
+ 
+ - ownCloud web server
+ - all the php 7.4 config, apache2
+ - puppet service
+ - Nagios NRPE
+ 
+
