@@ -1,5 +1,8 @@
 We have a backup server which we can test how to restore our Management, Database, and App servers.
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/457c14e5-df2e-4296-81fd-7ecfe3c61762)
+
+
 ## Restore Management server
 
 
@@ -9,7 +12,6 @@ We have a backup server which we can test how to restore our Management, Databas
 ## Restore App server
 
 On the backup server
-
 
 restore-app.sh
 
