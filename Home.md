@@ -40,6 +40,10 @@
 - [Install ownCloud](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Install-ownCloud)
 - [Upgrading Ubuntu server from 18.04 to 20.04](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Upgrading-from-Ubuntu-18.04-to-Ubuntu-20.04)
 
+### Team operation tasks
+
+
+
 ## Pages of problems we faced
 
 Some links of problems we've faced based on various aspects of System admin
