@@ -24,8 +24,8 @@
  
 
 - `Backup` Server:
-> Backups of our testing backups to the storage server
-> Using this server as a place to restore our servers
+> - Backups of our testing backups to the storage server
+> - Using this server as a place to restore our servers
 
 ### How often do we backup?
 
