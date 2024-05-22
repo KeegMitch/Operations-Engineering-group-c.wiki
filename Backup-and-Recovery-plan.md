@@ -51,7 +51,7 @@ Storage server, but while testing we also used the Backup server
 # Recovery procedures
 
 
-In the event of a total Data loss/the server going down for a server we can use Rsync/Borg Backup to preform a full back up (If on a new server may have to update the etc/hosts file to up date the IP address there. 
+In the event of a total Data loss/the server going down for a server we can use Rsync/Borg Backup to preform a full back up (If on a new server may have to update the etc/hosts file to up date the IP address there.  To test our restoration process we will use our backup server
 
 ## Things to restore
 
