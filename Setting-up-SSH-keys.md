@@ -11,7 +11,7 @@ e.g.
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2894bdf4-1fd7-4312-8120-ded7793c1e81)
 
-Set the permissions of both the public and private key to this: `sudo chmod 600 ~/.ssh/id_rsa_db_1`
+Set the permissions of both the public and private key to this: `sudo chmod 600 ~/.ssh/id_rsa_db_1` & `sudo chmod 600 ~/.ssh/id_rsa_db_1.pub`
 
 
 ## Copy into the remote server
