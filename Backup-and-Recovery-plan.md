@@ -24,6 +24,7 @@
  
 
 - `Backup` Server:
+> Backups of our testing backups to the storage server
 > Using this server as a place to restore our servers
 
 ### How often do we backup?
@@ -35,7 +36,7 @@
 
 ### Where do we backup to?
 
-Backup-c server and storage server
+Storage server, but while testing we also used the Backup server
 
 
 ### What tools are we using?
