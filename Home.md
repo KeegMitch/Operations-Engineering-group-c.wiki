@@ -42,7 +42,7 @@
 
 ### Team operation tasks
 
-
+Any wiki page within this category **must** have `Team Operation Task #Number: Specific Task`
 
 ## Pages of problems we faced
 
