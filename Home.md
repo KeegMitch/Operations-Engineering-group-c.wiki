@@ -40,9 +40,6 @@
 - [Install ownCloud](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Install-ownCloud)
 - [Upgrading Ubuntu server from 18.04 to 20.04](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Upgrading-from-Ubuntu-18.04-to-Ubuntu-20.04)
 
-### Team operation tasks
-
-Any wiki page within this category **must** have `Team Operation Task #Number: Specific Task`
 
 ## Pages of problems we faced
 
