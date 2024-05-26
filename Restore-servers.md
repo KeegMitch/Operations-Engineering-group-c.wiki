@@ -47,7 +47,7 @@ sudo rm -r "$SOURCE_DIR"/*
 
 
 
-On the db-c server mysql_restore.sh
+On the db-c server mysql_restore.sh, run with sudo
 
 
 ```
@@ -156,7 +156,7 @@ done >> "$log_file"
 
 echo "Restore Log $(date +"%Y-%m-%d %H:%M:%S")" >> "$log_file"
 
-
+#Then with rsync send backups to the db-c server
 
 ```
 
