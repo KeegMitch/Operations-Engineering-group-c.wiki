@@ -45,6 +45,41 @@ sudo rm -r "$SOURCE_DIR"/*
 
 ## Restore Database server
 
+
+
+On the db-c server mysql_restore.sh
+
+
+```
+#!/bin/bash
+
+# MySQL credentials
+username="root"
+read -rsp "Enter MySQL root password for db-c server: " password
+
+# Directory containing backup files
+backup_dir="/home/group-c/testing_mysql_restore"
+
+# Function to restore a database from a backup file
+restore_database() {
+    local db_name="$1"
+    local backup_file="$2"
+
+    echo "Restoring $db_name database from $backup_file..."
+    mysql -u "$username" -p"$password" "$db_name" < "$backup_file"
+    echo "Database $db_name restored successfully."
+}
+
+# Restore the 'owncloud' database
+restore_database "owncloud" "$backup_dir/owncloud.sql"
+
+# Restore the 'test_restore' database
+restore_database "test_restore" "$backup_dir/test_restore.sql"
+
+```
+
+
+
 restore-db-c.sh
 
 ```
