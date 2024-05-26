@@ -45,6 +45,8 @@ sudo rm -r "$SOURCE_DIR"/*
 
 ## Restore Database server
 
+restore-db-c.sh
+
 ```
 #!/bin/bash
 
