@@ -221,7 +221,7 @@ nagios_service { 'check_http_ip':
 ```
 Note that the check command is `check_http_ip` and NOT `check_http`, we're just specifying the ip address of the app server here
 
-- Apply the puppet agent: `test_puppet_agent`
+- Apply the puppet agent: `test_puppet_agent` or `sudo /opt/puppetlabs/puppet/bin/puppet agent --test`
 
 - Restart nagios again
 
