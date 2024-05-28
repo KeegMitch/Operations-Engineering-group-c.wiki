@@ -199,6 +199,7 @@ nagios_hostgroup {"owncloud-app-http":
 }
 
 ```
+```
 # created a custom command inside the /etc/nagios-plugins/http.cfg
 nagios_service { 'check_http_ip':
   service_description    => 'Check ownCloud HTTP',
