@@ -49,3 +49,5 @@ done
 echo "User creation completed. Credentials are saved in $OUTPUT_FILE."
 
 ```
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/d1d4cbbc-ae2d-432b-a06f-0134b52d64ad)
