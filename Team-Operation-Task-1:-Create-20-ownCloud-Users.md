@@ -2,7 +2,8 @@
 
 Ticket: [#895](https://rttest.ict.op.ac.nz/Ticket/Display.html?id=895&results=0586fa35ccf36ea292bd176636183324)
 
-Resource: https://doc.owncloud.com/server/next/admin_manual/configuration/server/occ_command.html
+Resources: https://doc.owncloud.com/server/next/admin_manual/configuration/server/occ_command.html
+https://doc.owncloud.com/server/next/admin_manual/configuration/server/occ_command.html#creating-users 
 
 - First Issue I've noticed is that in the app server the php version has changed into 8.3 rather than 7.4 which was configured
 
