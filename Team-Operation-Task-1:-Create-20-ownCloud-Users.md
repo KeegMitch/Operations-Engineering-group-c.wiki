@@ -12,3 +12,11 @@ Solution: `sudo update-alternatives --config php`
 
 Press 1 to change it back to php 7.4
 
+### Testing before making a script
+
+This works, gotta find my way around doing this in a script and making the passwords as secure as possible
+
+`sudo -u www-data php /var/www/owncloud/occ user:add testuser`
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d343ca3e-7245-4292-b127-1972250181c0)
+
