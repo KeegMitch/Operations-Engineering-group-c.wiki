@@ -164,4 +164,66 @@ mode => "0444",
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/32d2cad5-97a3-4239-9212-5805141edd18)
 
+## Adding a Nagios check for HTTP in the app server
 
+- For using an IP address of app server to track HTTP requests, I added a custom command inside `/etc/nagios-plugins/http.cfg` (`sudo vim /etc/nagios-plugins/http.cfg`)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/5dd8d97e-1da2-4f4d-b272-060d113b5a3e)
+
+The `check_http_ip` is the one that I have created here:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/39658c5d-67e3-4e3f-8938-3cf949e8a3b2)
+
+
+```
+#  'check_http_ip' command definition
+
+define command{
+        command_name    check_http_ip
+        command_line    /usr/lib/nagios/plugins/check_http -I '$HOSTADDRESS$' '$ARG1$'
+        }
+
+
+```
+
+- Restart Nagios : `sudo systemctl restart nagios3`
+
+- Add the HTTP nagios service and hostgroup inside your Nagios puppet module inside `config.pp`
+
+```
+nagios_hostgroup {"owncloud-app-http":
+   target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
+   mode => "0444",
+   alias => "HTTP requests for owncloud",
+   members => "app-c",
+}
+
+```
+# created a custom command inside the /etc/nagios-plugins/http.cfg
+nagios_service { 'check_http_ip':
+  service_description    => 'Check ownCloud HTTP',
+  hostgroup_name         => 'owncloud-app-http',
+  target                 => '/etc/nagios3/conf.d/ppt_services.cfg',
+  check_command          => 'check_http_ip!10.2.0.4',
+  max_check_attempts     => 3,
+  retry_check_interval   => 1,
+  normal_check_interval  => 5,
+  check_period           => '24x7',
+  notification_interval  => 30,
+  notification_period    => '24x7',
+  notification_options   => 'w,u,c',
+  contact_groups         => 'slackgroup',
+  mode => "0444",
+
+}
+
+```
+Note that the check command is `check_http_ip` and NOT `check_http`, we're just specifying the ip address of the app server here
+
+- Apply the puppet agent: `test_puppet_agent`
+
+- Restart nagios again
+
+- Verify that it shows up as "OK" on your server
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/0a592646-3f48-4bb5-98b0-2834c99a8d0e)
