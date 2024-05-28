@@ -52,3 +52,8 @@ echo "User creation completed. Credentials are saved in $OUTPUT_FILE."
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/d1d4cbbc-ae2d-432b-a06f-0134b52d64ad)
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/6c3c0828-4fda-4ad2-91fd-25d425f29b87)
+
+
+**Note:** When ownCloud has a user created with a password, the password is automatically hashed using the bcrypt algorithm and stored inside the owncloud database
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/84b2ab70-70e0-495b-8c52-8ed8d1d598c0)
