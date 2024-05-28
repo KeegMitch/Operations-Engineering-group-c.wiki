@@ -21,3 +21,31 @@ This works, gotta find my way around doing this in a script and making the passw
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/d343ca3e-7245-4292-b127-1972250181c0)
 
+
+
+```
+#!/bin/bash
+
+#generate a secure password
+generate_password() {
+  tr -dc 'A-Za-z0-9!@#$%^&*()-_=+{}[]<>?~' < /dev/urandom | head -c 16
+}
+
+# File to save the usernames and passwords
+OUTPUT_FILE="owncloud_users.txt"
+
+#output file is empty before starting
+> "$OUTPUT_FILE"
+
+# Loop to create 20 users
+for i in $(seq 1 20); do
+  USERNAME=$(printf "ocuser%02d" $i)
+  PASSWORD=$(generate_password)
+  export OC_PASS="$PASSWORD"
+  sudo -E -u www-data php /var/www/owncloud/occ user:add --password-from-env --display-name="$USERNAME" "$USERNAME"
+  echo "$USERNAME: $PASSWORD" >> "$OUTPUT_FILE"
+done
+
+echo "User creation completed. Credentials are saved in $OUTPUT_FILE."
+
+```
