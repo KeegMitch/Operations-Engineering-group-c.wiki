@@ -166,7 +166,7 @@ mode => "0444",
 
 ## Adding a Nagios check for HTTP in the app server
 
-- For using an IP address of app server to track HTTP requests, I added a custom command inside `/etc/nagios-plugins/http.cfg` (`sudo vim /etc/nagios-plugins/http.cfg`)
+- For using an IP address of app server to track HTTP requests, I added a custom command inside `/etc/nagios-plugins/config/http.cfg` (`sudo vim /etc/nagios-plugins/config/http.cfg`)
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/5dd8d97e-1da2-4f4d-b272-060d113b5a3e)
 
@@ -200,7 +200,7 @@ nagios_hostgroup {"owncloud-app-http":
 
 ```
 ```
-# created a custom command inside the /etc/nagios-plugins/http.cfg
+# created a custom command inside the /etc/nagios-plugins/config/http.cfg
 nagios_service { 'check_http_ip':
   service_description    => 'Check ownCloud HTTP',
   hostgroup_name         => 'owncloud-app-http',
