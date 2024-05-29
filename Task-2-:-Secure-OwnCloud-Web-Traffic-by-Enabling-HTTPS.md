@@ -25,8 +25,9 @@ In the /etc/apache2/sites-available/owncloud.conf
 
 ```
 
+
 <VirtualHost *:443>
-ServerName owncloud
+ServerName app-c
 DirectoryIndex index.php index.html
 DocumentRoot /var/www/owncloud
 <Directory /var/www/owncloud>
@@ -46,8 +47,8 @@ DocumentRoot /var/www/owncloud
    SSLCertificateKeyFile /etc/ssl/private/apache-selfsigned.key
 </VirtualHost>
 <VirtualHost *:80>
-        ServerName owncloud
-        Redirect / https://owncloud/
+        ServerName app-c
+        Redirect / https://13.75.139.57/
 </VirtualHost>
 
 ```
