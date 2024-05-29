@@ -51,3 +51,12 @@ DocumentRoot /var/www/owncloud
 </VirtualHost>
 
 ```
+
+Once the changes are made use these commands 
+
+```
+sudo apachectl configtest
+sudo systemctl reload apache2
+```
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/833e9a37-6fd3-405e-a390-d90ae565c025)
