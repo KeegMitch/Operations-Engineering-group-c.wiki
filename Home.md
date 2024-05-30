@@ -43,6 +43,7 @@
 ### Team Operation Tasks
 
 - [Task 1: Create 20 ownCloud Users](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Team-Operation-Task-1:-Create-20-ownCloud-Users)
+- [Task 2: Secure OwnCloud Web Traffic by Enabling HTTPS](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Task-2-:-Secure-OwnCloud-Web-Traffic-by-Enabling-HTTPS)
 
 ## Pages of problems we faced
 
