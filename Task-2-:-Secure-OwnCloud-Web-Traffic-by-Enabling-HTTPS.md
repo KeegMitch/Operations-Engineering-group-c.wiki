@@ -61,3 +61,14 @@ sudo systemctl restart apache2
 ```
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/833e9a37-6fd3-405e-a390-d90ae565c025)
+
+
+Output:
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/31b36da1-13ea-4257-b0e5-a98d2ca6eebf)
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/7b43a498-b048-41f5-8726-b201ab590700)
+
+
+
+
