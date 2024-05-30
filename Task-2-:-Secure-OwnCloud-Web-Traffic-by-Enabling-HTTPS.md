@@ -16,7 +16,7 @@ State or Province Name (full name) []:.
 Locality Name (eg, city) [Default City]:.
 Organization Name (eg, company) [Default Company Ltd]:.
 Organizational Unit Name (eg, section) []:.
-Common Name (eg, your name or your server's hostname) []:owncloud
+Common Name (eg, your name or your server's hostname) []:app-c
 Email Address []:.
 ```
 
