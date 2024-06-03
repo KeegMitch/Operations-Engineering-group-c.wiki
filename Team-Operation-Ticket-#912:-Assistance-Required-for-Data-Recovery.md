@@ -1,7 +1,8 @@
 Ticket [#912](https://rttest.ict.op.ac.nz/Ticket/Display.html?id=912)
 
-
-It appears that the MYPRIVATEDOCs files are in the database and inside owncloud when logged in : 
+**Date and Time Issued:** Tue Jun 04 09:19:38 2024
+**Date and Time Resolved:** Tue Jun 04 09:59:53 2024
+It appears that the MYPRIVATEDOCs files are in the database and inside owncloud when logged in: 
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/1b5633d1-426a-4172-987c-2fce8d9a9411)
 
