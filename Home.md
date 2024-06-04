@@ -44,6 +44,10 @@
 
 - [Task 1: Create 20 ownCloud Users](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Team-Operation-Task-1:-Create-20-ownCloud-Users)
 - [Task 2: Secure OwnCloud Web Traffic by Enabling HTTPS](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Task-2-:-Secure-OwnCloud-Web-Traffic-by-Enabling-HTTPS)
+- [Task 3: Broken ownCloud](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Task-3:-Broken-Owncloud)
+- [Task 4: resetting a user's password](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Task-4:-Resetting-password)
+- [Ticket #912: Assistance Required for Data Recovery](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Team-Operation-Ticket-%23912:-Assistance-Required-for-Data-Recovery)
+
 
 ## Pages of problems we faced
 
