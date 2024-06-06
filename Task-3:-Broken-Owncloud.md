@@ -117,3 +117,12 @@ Once the errors had been corrected owncloud came back up
 
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/483d16d8-12f5-448b-bfcf-0ae00b82219d)
+
+
+
+
+
+MYSQL attack that we lost all user data in. Our backups were flawed and ended up overwriting the backup with the user data with a backup that didn't have any. After this incident the backup where updated to include there date, This means that each backup is now distinct and will not overwrite themselves again.
+
+
+There was a change in the etc/apache2/sites-available/owncloud.conf: the document root was changed to var/www/non-existent when it should have been var/www/owncloud. The permission on the var/www/owncloud were also changed and had to be fixed with ```sudo chmod 755 /var/www/owncloud```  
