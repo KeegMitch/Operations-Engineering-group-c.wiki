@@ -1,6 +1,6 @@
-Ticket: [#929](https://rttest.ict.op.ac.nz/Ticket/Update.html?Action=Comment;id=929)
+Ticket:https://rttest.ict.op.ac.nz/Ticket/Update.html?Action=Comment;id=929
 
-## Add a script to check SSH Failed Logins to all 4 servers
+
 
 ```
 #!/bin/bash
@@ -52,6 +52,9 @@ else
 fi
 
 ```
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/372409e2-5e33-49fd-bac9-f03135dfded6)
 
 
 
