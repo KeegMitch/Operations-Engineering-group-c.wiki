@@ -54,11 +54,6 @@ fi
 ```
 
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/372409e2-5e33-49fd-bac9-f03135dfded6)
-
-
-
-
 1. Open the sudoers configuration for editing:
  `sudo visudo -f /etc/sudoers.d/nagios`
 2. Add the following line to allow the nagios user to run the required commands without a password:
@@ -72,4 +67,18 @@ to test
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/df3235f8-6f56-4d84-9d61-436d48315b19)
 
 
+## Apply to all the nrpe.cfg files
+
+In `mgmt`, `db`, `app`, and `backup`
+
+1. `sudo vim /etc/nagios/plugins/nrpe.cfg`
+
+2. Add this line to your other nrpe commands: `command[check_ssh_logins]=/usr/lib/nagios/plugins/check_ssh_logins.sh`
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/372409e2-5e33-49fd-bac9-f03135dfded6)
+
+3. Inside the `mgmt` server also add the line above to `/etc/puppetlabs/code/modules/nrpe/files/nrpe.cfg`
+
+
+## Make Nagios check
 
