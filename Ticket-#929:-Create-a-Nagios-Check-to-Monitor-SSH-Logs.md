@@ -60,13 +60,16 @@ fi
 
 
 1. Open the sudoers configuration for editing:
- sudo visudo -f /etc/sudoers.d/nagios
+ `sudo visudo -f /etc/sudoers.d/nagios`
 2. Add the following line to allow the nagios user to run the required commands without a password:
-nagios ALL=(ALL) NOPASSWD: /usr/bin/awk, /bin/date, /usr/lib/nagios/plugins/check_ssh_logins.sh
+`nagios ALL=(ALL) NOPASSWD: /usr/bin/awk, /bin/date, /usr/lib/nagios/plugins/check_ssh_logins.sh`
 to test
 3. After setting up the sudoers configuration, test running the script as the
-sudo -u nagios /usr/lib/nagios/plugins/check_ssh_logins.sh
+`sudo -u nagios /usr/lib/nagios/plugins/check_ssh_logins.sh`
 
 
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/df3235f8-6f56-4d84-9d61-436d48315b19)
+
+
+
