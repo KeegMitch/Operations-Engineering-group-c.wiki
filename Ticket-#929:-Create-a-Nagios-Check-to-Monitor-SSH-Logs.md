@@ -86,7 +86,7 @@ In `mgmt`, `db`, `app`, and `backup`
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/595b29cb-719e-4372-af12-e0b7eab1f86b)
 
-**Note:** If your Nagios check is coming up `UNKNOWN` and the message is something along the lines of "check_ssh_login is not defined", **double check** the `nrpe.cfg` in the nrpe puppet module (no, not the one inside  and see if the check command is inside there, otherwise it wouldn't work
+**Note:** If your Nagios check is coming up `UNKNOWN` and the message is something along the lines of "check_ssh_login is not defined", **double check** the `nrpe.cfg` in the nrpe puppet module (no, not the one inside `/etc/nagios`) and see if the check command is inside there, otherwise it won't work properly
 
 4. Apply the changes: `sudo /opt/puppetlabs/puppet/bin/puppet agent --test` or our alias `test_puppet_agent`
 
