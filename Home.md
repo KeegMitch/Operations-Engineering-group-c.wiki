@@ -47,7 +47,9 @@
 - [Task 3: Broken ownCloud](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Task-3:-Broken-Owncloud)
 - [Task 4: resetting a user's password](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Task-4:-Resetting-password)
 - [Ticket #912: Assistance Required for Data Recovery](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Team-Operation-Ticket-%23912:-Assistance-Required-for-Data-Recovery)
+- [Task 3.2 : Broken Onwcloud](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Task-3%E2%80%902:-Broken-Owncloud)
 - [Ticket #918: Custom NRPE Database Logs](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Team-Operation-Ticket-%23918:-Create-Custom-NRPE-to-monitor-logs)
+- [Ticket #929: Create a Nagios Check to Monitor SSH Logins](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Ticket-%23929:-Create-a-Nagios-Check-to-Monitor-SSH-Logs)
 
 
 ## Pages of problems we faced
