@@ -53,6 +53,7 @@ fi
 
 ```
 
+In order to not get the `UNKNOWN` status in your Nagios server:
 
 1. Open the sudoers configuration for editing:
  `sudo visudo -f /etc/sudoers.d/nagios`
