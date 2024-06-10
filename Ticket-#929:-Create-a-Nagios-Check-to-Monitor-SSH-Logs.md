@@ -66,3 +66,7 @@ nagios ALL=(ALL) NOPASSWD: /usr/bin/awk, /bin/date, /usr/lib/nagios/plugins/chec
 to test
 3. After setting up the sudoers configuration, test running the script as the
 sudo -u nagios /usr/lib/nagios/plugins/check_ssh_logins.sh
+
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/df3235f8-6f56-4d84-9d61-436d48315b19)
