@@ -80,8 +80,12 @@ In `mgmt`, `db`, `app`, and `backup`
 
 3. Inside the `mgmt` server also add the line above to `/etc/puppetlabs/code/modules/nrpe/files/nrpe.cfg`
 
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/595b29cb-719e-4372-af12-e0b7eab1f86b)
 
-## Make Nagios check
+4. Apply the changes: `sudo /opt/puppetlabs/bin/puppet agent --test` or our alias `test_puppet_agent`
+
+
+## Make Nagios check inside puppet module
 
 
 
