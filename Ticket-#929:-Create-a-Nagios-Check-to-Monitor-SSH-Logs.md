@@ -2,6 +2,10 @@ Ticket: [#929](https://rttest.ict.op.ac.nz/Ticket/Update.html?Action=Comment;id=
 
 ## Create script for SSH failed logins on all 4 servers
 
+1. Do this command to create the same script for all 4 servers: `sudo vim /usr/lib/nagios/plugins/check_ssh_logins.sh`
+
+2. Add the following inside the scripts:
+
 ```
 #!/bin/bash
 
