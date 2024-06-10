@@ -76,7 +76,7 @@ to test
 
 In `mgmt`, `db`, `app`, and `backup`
 
-1. `sudo vim /etc/nagios/plugins/nrpe.cfg`
+1. `sudo vim /etc/nagios/nrpe.cfg`
 
 2. Add this line to your other nrpe commands: `command[check_ssh_logins]=/usr/lib/nagios/plugins/check_ssh_logins.sh`
 
