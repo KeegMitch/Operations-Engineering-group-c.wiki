@@ -82,13 +82,52 @@ In `mgmt`, `db`, `app`, and `backup`
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/595b29cb-719e-4372-af12-e0b7eab1f86b)
 
-4. Apply the changes: `sudo /opt/puppetlabs/bin/puppet agent --test` or our alias `test_puppet_agent`
+4. Apply the changes: `sudo /opt/puppetlabs/puppet/bin/puppet agent --test` or our alias `test_puppet_agent`
 
 
 ## Make Nagios check inside puppet module
 
+1. Go inside the nagios puppet config: `sudo vim /etc/puppetlabs/code/modules/nagios/manifests/config.pp`
+
+2. Add a new Nagios hostgroup for failed SSH logins:
+
+```
+nagios_hostgroup {"Check-SSH-Logins":
+  target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
+  mode => "0444",
+  alias => "Check failed ssh logins",
+  members => "db-c, mgmt-c, app-c, backup-c",
+}
+
+```
 
 
+3. Add a new NRPE service check:
+
+```
+nagios_service { "ssh_failed_logins":
+  service_description => "SSH Failed Logins",
+  hostgroup_name => "Check-SSH-Logins",
+  target => "/etc/nagios3/conf.d/ppt_services.cfg",
+  check_command => "check_nrpe!check_ssh_logins",
+  max_check_attempts => 3,
+  retry_check_interval => 1,
+  normal_check_interval => 5,
+  check_period => "24x7",
+  notification_interval => 30,
+  notification_period => "24x7",
+  notification_options => "w,u,c,r",
+  contact_groups => "slackgroup",
+  mode => "0444",
+}
+
+```
+
+4. Apply the changes: `sudo /opt/puppetlabs/puppet/bin/puppet agent --test` or the alias `test_puppet_agent` 
+
+5. Restart nagios: `sudo systemctl restart nagios3` (we have an alias for this called `restart_nagios`)
+
+Your output in Nagios should look like this:
 
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/4d574269-a151-4f1e-94b2-294f5fbadd55)
