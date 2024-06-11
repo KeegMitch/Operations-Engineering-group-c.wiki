@@ -127,7 +127,7 @@ class ssh_disable_root_login (
 
 ```
 
-- Go to `site.pp` and apply the `update_ssh` module to all of the server nodes, by adding `include ssh_disable_root_login`:
+- Go to `site.pp` and apply the `ssh_disable_root_login` module to all of the server nodes, by adding `include ssh_disable_root_login`:
 
 `sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp` or our alias `site_pp`
 
@@ -192,7 +192,7 @@ class ssh_disable_password_auth (
 
 ```
 
-Go to `site.pp` and apply the update_ssh module to all of the server nodes (try just mgmt first to test!), by adding include `ssh_disable_root_login`:
+Go to `site.pp` and apply the `ssh_disable_password_auth` module to all of the server nodes (try just mgmt first to test!), by adding include `ssh_disable_password_auth`:
 `sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp` or our alias `site_pp`
 
 - **Important:** Troubleshoot the SSH keys BEFORE applying the agent, or you will risk getting locked out of your servers!
