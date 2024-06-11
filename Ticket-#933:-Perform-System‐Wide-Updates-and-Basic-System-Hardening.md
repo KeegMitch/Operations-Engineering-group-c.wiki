@@ -18,7 +18,44 @@ sudo touch init.pp
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/6f09917f-77ba-431c-8985-5950aaeadbc4)
 
+- Inside the init.pp we are going to do update and upgrade everything for security 
 
+```
+class update_ssh {
+
+  # Ensure the apt package list is up to date
+  exec { 'apt_update':
+    command => '/usr/bin/apt-get update',
+    path    => ['/usr/bin', '/usr/sbin'],
+    unless  => 'test $(find /var/lib/apt/periodic/update-success-stamp -mtime -1 -print)',
+  }
+
+  # Ensure the openssh-server package is updated
+  package { 'openssh-server':
+    ensure => latest,
+    require => Exec['apt_update'],
+  }
+
+  # Upgrade all other packages on the system
+  exec { 'apt_upgrade':
+    command     => '/usr/bin/apt-get upgrade -y',
+    path        => ['/usr/bin', '/usr/sbin'],
+    refreshonly => true,
+    subscribe   => Exec['apt_update'],
+  }
+}
+
+
+```
+
+
+- Go to `site.pp` and apply the `update_ssh` module to all of the server nodes, by adding `include update_ssh`:
+
+`sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp`
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2c5e70a6-99be-4e23-89a4-5780588b7d3c)
+
+- Apply the puppet agent to all of the servers: 
 
 ## Disable Root Login
 
