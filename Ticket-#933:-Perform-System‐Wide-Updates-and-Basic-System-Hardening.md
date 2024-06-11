@@ -13,7 +13,6 @@ sudo mkdir manifests
 
 cd manifests 
 sudo touch init.pp
-
 ```
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/6f09917f-77ba-431c-8985-5950aaeadbc4)
@@ -43,8 +42,13 @@ class update_ssh {
     refreshonly => true,
     subscribe   => Exec['apt_update'],
   }
+  
+  # Log a message indicating the update is complete
+  notify { 'SSH update and system upgrade complete':
+    require => Exec['apt_upgrade'],
+  }
+ 
 }
-
 
 ```
 
@@ -58,6 +62,8 @@ class update_ssh {
 - Apply the puppet agent to all of the servers: `sudo /opt/puppetlabs/puppet/bin/puppet agent --test` or our alias `test_puppet_agent`
 
  
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/27c47ff6-9182-4e5a-b22c-6f9457f2abfc)
+
 
 ## Disable Root Login
 
