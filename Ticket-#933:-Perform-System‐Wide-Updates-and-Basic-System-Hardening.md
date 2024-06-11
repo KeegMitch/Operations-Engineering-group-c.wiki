@@ -22,33 +22,41 @@ sudo touch init.pp
 ```
 class update_ssh {
 
+  # Ensure grep is installed
+  package { 'grep':
+    ensure => installed,
+  }
+
   # Ensure the apt package list is up to date
   exec { 'apt_update':
-    command => '/usr/bin/apt-get update',
-    path    => ['/usr/bin', '/usr/sbin'],
-    unless  => 'test $(find /var/lib/apt/periodic/update-success-stamp -mtime -1 -print)',
+    command   => '/usr/bin/apt-get update',
+    path      => ['/usr/local/sbin', '/usr/sbin', '/sbin', '/usr/local/bin', '/usr/bin', '/bin'],
+    unless    => 'test $(find /var/lib/apt/periodic/update-success-stamp -mtime -1 -print)',
+    logoutput => true,
+    require   => Package['grep'],
   }
 
   # Ensure the openssh-server package is updated
   package { 'openssh-server':
-    ensure => latest,
+    ensure  => latest,
     require => Exec['apt_update'],
   }
 
   # Upgrade all other packages on the system
   exec { 'apt_upgrade':
     command     => '/usr/bin/apt-get upgrade -y',
-    path        => ['/usr/bin', '/usr/sbin'],
-    refreshonly => true,
-    subscribe   => Exec['apt_update'],
+    path        => ['/usr/local/sbin', '/usr/sbin', '/sbin', '/usr/local/bin', '/usr/bin', '/bin'],
+    unless      => '/usr/bin/apt-get upgrade --just-print | /bin/grep "0 upgraded"',
+    logoutput   => true,
+    require     => Exec['apt_update'],
   }
-  
+
   # Log a message indicating the update is complete
   notify { 'SSH update and system upgrade complete':
     require => Exec['apt_upgrade'],
   }
- 
 }
+
 
 ```
 
@@ -61,8 +69,9 @@ class update_ssh {
 
 - Apply the puppet agent to all of the servers: `sudo /opt/puppetlabs/puppet/bin/puppet agent --test` or our alias `test_puppet_agent`
 
- 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/27c47ff6-9182-4e5a-b22c-6f9457f2abfc)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/9c3dc7a3-d101-4324-aad5-ad83e145cf69)
+
+
 
 
 ## Disable Root Login
