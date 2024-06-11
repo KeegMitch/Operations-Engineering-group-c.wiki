@@ -92,7 +92,7 @@ sudo vim init.pp
 
 ```
 
-- Add the following code:
+- Add the following code ( be careful, if you have the wrong code it could end up deleting all the other settings!):
 
 ```
 class ssh_disable_root_login (
