@@ -50,6 +50,7 @@
 - [Task 3.2 : Broken Onwcloud](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Task-3%E2%80%902:-Broken-Owncloud)
 - [Ticket #918: Custom NRPE Database Logs](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Team-Operation-Ticket-%23918:-Create-Custom-NRPE-to-monitor-logs)
 - [Ticket #929: Create a Nagios Check to Monitor SSH Logins](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Ticket-%23929:-Create-a-Nagios-Check-to-Monitor-SSH-Logs)
+- [Ticket #933: Perform System-Wide Updates and Basic System Hardening](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Ticket-%23933:-Perform-System%E2%80%90Wide-Updates-and-Basic-System-Hardening)
 
 
 ## Pages of problems we faced
