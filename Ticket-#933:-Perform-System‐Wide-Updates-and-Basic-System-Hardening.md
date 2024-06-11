@@ -61,7 +61,7 @@ class update_ssh {
 ```
 
 
-- Go to `site.pp` and apply the `update_ssh` module to all of the server nodes, by adding `include update_ssh`:
+- Go to `site.pp` and apply the `ssh_disable_root_login` module to all of the server nodes, by adding `include ssh_disable_root_login`:
 
 `sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp` or our alias `site_pp`
 
@@ -143,6 +143,60 @@ class ssh_disable_root_login (
 
 
 ## Disable Password Authentication and Enable Public Key Authentication
+
+- Create a backup of sshd_config if you somehow haven't already
+- Create a puppet module called `ssh_disable_password_auth` inside `/etc/puppetlabs/code/modules`
+
+
+```
+class ssh_disable_password_auth (
+  Boolean $disable_password_auth = true,
+) {
+  package { 'nano':
+    ensure => installed,
+  }
+
+  service { 'ssh':
+    ensure => running,
+    enable => true,
+    require => Package['openssh-server'],
+  }
+
+  $password_auth = if $disable_password_auth {
+    'no'
+  } else {
+    'yes'
+  }
+
+  augeas { 'disable_root_login':
+    context => '/files/etc/ssh/sshd_config',
+    changes => [
+      "set PasswordAuthentication ${password_auth}",
+    ],
+    onlyif  => "match PasswordAuthentication[. = '${password_auth}'] size == 0",
+    require => Package['openssh-server'],
+    notify  => Service['ssh'],
+  }
+  
+  # enable PubkeyAuthentication
+   augeas { 'enable_pubkey_auth':
+    context => '/files/etc/ssh/sshd_config',
+    changes => [
+      'set PubkeyAuthentication yes',
+    ],
+    onlyif  => "match PubkeyAuthentication[. = 'yes'] size == 0",
+    require => Package['openssh-server'],
+    notify  => Service['ssh'],
+  }
+}
+
+```
+
+Go to `site.pp` and apply the update_ssh module to all of the server nodes (try just mgmt first to test!), by adding include `ssh_disable_root_login`:
+`sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp` or our alias `site_pp`
+
+- **Important:** Troubleshoot the SSH keys BEFORE applying the agent, or you will risk getting locked out of your servers!
+
 
 
 ## Regularly Monitor SSH Logs using Nagios
