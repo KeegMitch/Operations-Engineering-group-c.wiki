@@ -55,7 +55,9 @@ class update_ssh {
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/2c5e70a6-99be-4e23-89a4-5780588b7d3c)
 
-- Apply the puppet agent to all of the servers: 
+- Apply the puppet agent to all of the servers: `sudo /opt/puppetlabs/puppet/bin/puppet agent --test` or our alias `test_puppet_agent`
+
+ 
 
 ## Disable Root Login
 
