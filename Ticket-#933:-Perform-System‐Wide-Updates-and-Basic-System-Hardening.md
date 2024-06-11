@@ -77,6 +77,8 @@ Screenshot is when tested in mgmt, but output should be the same on all the serv
 
 ## Disable Root Login
 
+- Before doing anything, make a backup of the sshd_config file: `sudo cp /etc/ssh/sshd_config /etc/ssh/sshd_config.bak`
+
 - Create another puppet module called `ssh_disable_root_login` inside `/etc/puppetlabs/code/modules`
 
 ```
@@ -106,12 +108,18 @@ class ssh_disable_root_login (
     require => Package['openssh-server'],
   }
 
-  file { '/etc/ssh/sshd_config':
-    ensure  => present,
-    content => $disable_root_login ? {
-      true  => "PermitRootLogin no\n",
-      false => "PermitRootLogin yes\n",
-    },
+  $permit_root_login = if $disable_root_login {
+    'no'
+  } else {
+    'yes'
+  }
+
+  augeas { 'disable_root_login':
+    context => '/files/etc/ssh/sshd_config',
+    changes => [
+      "set PermitRootLogin ${permit_root_login}",
+    ],
+    onlyif  => "match PermitRootLogin[. = '${permit_root_login}'] size == 0",
     require => Package['openssh-server'],
     notify  => Service['ssh'],
   }
@@ -126,7 +134,8 @@ class ssh_disable_root_login (
 
 - Apply the puppet agent to all of the servers: `sudo /opt/puppetlabs/puppet/bin/puppet agent --test` or our alias `test_puppet_agent`
 
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/8db7837c-aec7-44b7-868e-e723f061ca17)
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/382bc32b-9ac5-4c63-a3eb-12e1b9cfbd6c)
+
 
 
 
