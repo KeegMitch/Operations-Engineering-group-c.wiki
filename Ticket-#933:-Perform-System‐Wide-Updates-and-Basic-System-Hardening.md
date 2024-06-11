@@ -44,7 +44,7 @@ class update_ssh {
 
   # Upgrade all other packages on the system
   exec { 'apt_upgrade':
-    command     => '/usr/bin/apt-get upgrade -y',
+    command     => '/usr/bin/apt-get upgrade ssh -y',
     path        => ['/usr/local/sbin', '/usr/sbin', '/sbin', '/usr/local/bin', '/usr/bin', '/bin'],
     unless      => '/usr/bin/apt-get upgrade --just-print | /bin/grep "0 upgraded"',
     logoutput   => true,
