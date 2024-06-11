@@ -69,6 +69,7 @@ class update_ssh {
 
 - Apply the puppet agent to all of the servers: `sudo /opt/puppetlabs/puppet/bin/puppet agent --test` or our alias `test_puppet_agent`
 
+Screenshot is when tested in mgmt, but output should be the same on all the servers
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/9c3dc7a3-d101-4324-aad5-ad83e145cf69)
 
 
