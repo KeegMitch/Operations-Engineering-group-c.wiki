@@ -193,6 +193,29 @@ class fail2ban {
 ```
 
 
+templates/jail.local.erb
+
+```
+[DEFAULT]
+bantime  = 600
+findtime  = 600
+maxretry = 5
+ignoreip = 127.0.0.1/8
+
+[sshd]
+enabled  = true
+port     = ssh
+filter   = sshd
+logpath  = /var/log/auth.log
+maxretry = 5
+bantime  = 360
+
+```
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/d4f0b5bd-b989-4b99-8e25-336dcfedce90)
+
+
+
 ## Disable Password Authentication and Enable Public Key Authentication
 
 - Create a backup of sshd_config if you somehow haven't already
