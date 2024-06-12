@@ -275,17 +275,26 @@ Go to `site.pp` and apply the `ssh_disable_password_auth` module to all of the s
 
 Setup SSH Keys page [here](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Setting-up-SSH-keys)
 
-
+Table of all the keys we set up:
 
 | From      | To        | SSH Key Name                    |
 |-----------|-----------|---------------------------------|
 | mgmt      | backup    | ~/.ssh/id_rsa      |
 | mgmt      | storage   | ~/.ssh/id_rsa_offsite      |
+| mgmt      | app       | ~/.ssh/id_rsa_mgmt_app    |
+| mgmt      | db        | ~/.ssh/id_rsa_mgmt_db     |
 | db        | backup    | ~/.ssh/id_rsa_db_1         |
 | db        | storage   | ~/.ssh/id_rsa_db_storage        |
+| db        | mgmt      | ~/.ssh/id_rsa_db_mgmt        |
+| db        | app       | ~/.ssh/id_rsa_db_app        |
 | app       | backup    | ~/.ssh/id_rsa_app_backup        |
 | app       | storage   | ~/.ssh/id_rsa_app_storage       |
+| app       | mgmt      | ~/.ssh/id_rsa_app_mgmt        |
+| app       | db        | ~/.ssh/id_rsa_app_db       |
 | backup    | storage   | ~/.ssh/id_rsa_backup_storage    |
+| backup    | app       | ~/.ssh/id_rsa_backup_app    |
+| backup    | mgmt      | ~/.ssh/id_rsa_backup_mgmt    |
+| backup    | db        | ~/.ssh/id_rsa_backup_db   |
 | gateway   | mgmt      | ~/.ssh/id_rsa_gateway_mgmt      |
 | gateway   | db        | ~/.ssh/id_rsa_gateway_db        |
 | gateway   | app       | ~/.ssh/id_rsa_gateway_app       |
