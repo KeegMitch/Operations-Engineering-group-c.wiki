@@ -271,7 +271,7 @@ Go to `site.pp` and apply the `ssh_disable_password_auth` module to all of the s
 
 - **Important:** Troubleshoot the SSH keys BEFORE applying the agent, or you will risk getting locked out of your servers!
 
-### Setup all the SSH keys to each other including the gateway server 
+## Setup all the SSH keys to each other including the gateway server 
 
 Setup SSH Keys page [here](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Setting-up-SSH-keys)
 
