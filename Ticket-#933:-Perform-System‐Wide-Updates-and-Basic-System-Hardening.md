@@ -350,8 +350,17 @@ logout
 
 ## Limit SSH Access
 
+- Create a puppet module inside the same directory as the previous ones, and add the following:
+
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/86ca0fb6-404d-4775-a639-a72999215f37)
 
+- Contents from `sshd_config.erb`
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/55ab5df2-9093-4339-b570-7c37a3aac000)
 
+- Allow only your group username, it will deny any other user from accessing the system
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/618adb5c-8a01-4b95-bacc-80a1ac39c613)
+
+- Include the module inside all the servers in `site.pp`
+
+- Apply the puppet agent to all the servers
