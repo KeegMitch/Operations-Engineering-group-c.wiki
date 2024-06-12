@@ -299,6 +299,7 @@ Table of all the keys we set up:
 | gateway   | db        | ~/.ssh/id_rsa_gateway_db        |
 | gateway   | app       | ~/.ssh/id_rsa_gateway_app       |
 | gateway   | backup    | ~/.ssh/id_rsa_gateway_backup    |
+| gateway   | storage   | ~/.ssh/id_rsa_gateway_offsite   |
 
 
 
@@ -329,6 +330,13 @@ ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_gateway_app
 chmod 600 ~/.ssh/id_rsa_gateway_app && chmod 600 ~/.ssh/id_rsa_gateway_app.pub
 ssh-copy-id -i ~/.ssh/id_rsa_gateway_app.pub group-c@13.75.139.57
 ssh -i ~/.ssh/id_rsa_gateway_app group-c@13.75.139.57
+logout
+
+ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_gateway_offsite
+chmod 600 ~/.ssh/id_rsa_gateway_offsite && chmod 600 ~/.ssh/id_rsa_gateway_offsite.pub
+ssh-copy-id -i ~/.ssh/id_rsa_gateway_offsite.pub group-c@20.211.153.89
+ssh -i ~/.ssh/id_rsa_gateway_offsite group-c@20.211.153.89
+logout
 ```
 
 
