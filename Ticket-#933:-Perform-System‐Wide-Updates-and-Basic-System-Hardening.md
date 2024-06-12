@@ -342,7 +342,7 @@ ssh -i ~/.ssh/id_rsa_gateway_offsite group-c@20.211.153.89
 logout
 ```
 
-Note: This applies for each member of the team as well, check out the `authorized_keys` file inside the server you are setting up the gateway ssh to, it should come up with your username and "@fthictedge01" at the end of the key.
+**Note:** This applies for each member of the team as well, check out the `authorized_keys` file inside the server you are setting up the gateway ssh to, it should come up with your username and "@fthictedge01" at the end of the key.
 
 
 ## Regularly Monitor SSH Logs using Nagios
