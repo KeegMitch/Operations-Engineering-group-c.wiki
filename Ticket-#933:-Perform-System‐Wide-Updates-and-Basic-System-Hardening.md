@@ -359,10 +359,18 @@ logout
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/86ca0fb6-404d-4775-a639-a72999215f37)
 
 ```
-
+class ssh_group_c {
+  file { '/etc/ssh/sshd_config':
+    ensure  => file,
+    content => template('ssh_group_c/sshd_config.erb'),
+    notify  => Service['ssh'],
+  }
+}
 ```
 
 - Contents from `sshd_config.erb`
+
+The contents: just copy and paste the /etc/ssh/sshd_config, then add the allow users
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/55ab5df2-9093-4339-b570-7c37a3aac000)
 
