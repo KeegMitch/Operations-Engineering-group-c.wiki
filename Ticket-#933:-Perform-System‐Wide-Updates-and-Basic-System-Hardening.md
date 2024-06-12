@@ -136,6 +136,14 @@ class ssh_disable_root_login (
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/382bc32b-9ac5-4c63-a3eb-12e1b9cfbd6c)
 
+
+## Enable fail2ban
+
+Create the puppet module folders and files
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/70160048-dac7-43ac-af82-e5e121e5010b)
+
+
 config.pp
 
 
@@ -183,15 +191,6 @@ class fail2ban {
         include fail2ban::service
 }
 ```
-
-
-## Enable fail2ban
-
-Create the puppet module folders and files
-
-![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/70160048-dac7-43ac-af82-e5e121e5010b)
-
-
 
 
 ## Disable Password Authentication and Enable Public Key Authentication
