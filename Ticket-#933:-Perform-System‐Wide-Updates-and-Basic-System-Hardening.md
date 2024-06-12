@@ -271,6 +271,57 @@ Go to `site.pp` and apply the `ssh_disable_password_auth` module to all of the s
 
 - **Important:** Troubleshoot the SSH keys BEFORE applying the agent, or you will risk getting locked out of your servers!
 
+### Setup all the SSH keys to each other including the gateway server 
+
+Setup SSH Keys page [here](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Setting-up-SSH-keys)
+
+
+
+| From      | To        | SSH Key Name                    |
+|-----------|-----------|---------------------------------|
+| mgmt      | backup    | ~/.ssh/id_rsa      |
+| mgmt      | storage   | ~/.ssh/id_rsa_offsite      |
+| db        | backup    | ~/.ssh/id_rsa_db_1         |
+| db        | storage   | ~/.ssh/id_rsa_db_storage        |
+| app       | backup    | ~/.ssh/id_rsa_app_backup        |
+| app       | storage   | ~/.ssh/id_rsa_app_storage       |
+| backup    | storage   | ~/.ssh/id_rsa_backup_storage    |
+| gateway   | mgmt      | ~/.ssh/id_rsa_gateway_mgmt      |
+| gateway   | db        | ~/.ssh/id_rsa_gateway_db        |
+| gateway   | app       | ~/.ssh/id_rsa_gateway_app       |
+| gateway   | backup    | ~/.ssh/id_rsa_gateway_backup    |
+
+
+
+To add your ssh key from the gateway server, do the following:
+
+```
+ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_gateway_mgmt
+chmod 600 ~/.ssh/id_rsa_gateway_mgmt && chmod 600 ~/.ssh/id_rsa_gateway_mgmt.pub
+ssh-copy-id -i ~/.ssh/id_rsa_gateway_mgmt.pub group-c@20.191.245.182
+ssh -i ~/.ssh/id_rsa_gateway_mgmt group-c@20.191.245.182
+logout
+
+ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_gateway_db
+chmod 600 ~/.ssh/id_rsa_gateway_db && chmod 600 ~/.ssh/id_rsa_gateway_db.pub
+ssh-copy-id -i ~/.ssh/id_rsa_gateway_db.pub group-c@13.75.139.150
+ssh -i ~/.ssh/id_rsa_gateway_db group-c@13.75.139.150
+logout
+
+
+ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_gateway_backup
+chmod 600 ~/.ssh/id_rsa_gateway_backup && chmod 600 ~/.ssh/id_rsa_gateway_backup.pub
+ssh-copy-id -i ~/.ssh/id_rsa_gateway_backup.pub group-c@13.75.139.76
+ssh -i ~/.ssh/id_rsa_gateway_backup group-c@13.75.139.76
+logout
+
+
+ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_gateway_app
+chmod 600 ~/.ssh/id_rsa_gateway_app && chmod 600 ~/.ssh/id_rsa_gateway_app.pub
+ssh-copy-id -i ~/.ssh/id_rsa_gateway_app.pub group-c@13.75.139.57
+ssh -i ~/.ssh/id_rsa_gateway_app group-c@13.75.139.57
+```
+
 
 
 ## Regularly Monitor SSH Logs using Nagios
