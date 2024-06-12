@@ -136,10 +136,62 @@ class ssh_disable_root_login (
 
 ![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/87682183/382bc32b-9ac5-4c63-a3eb-12e1b9cfbd6c)
 
+config.pp
 
+
+```
+class fail2ban::config {
+  file { '/etc/fail2ban/jail.local':
+    ensure  => 'file',
+    content => template('fail2ban/jail.local.erb'),
+    require => Package['fail2ban'],
+  }
+}
+```
+
+install.pp
+
+
+```
+class fail2ban::install {
+  package { 'fail2ban':
+    ensure => 'present',
+  }
+}
+```
+
+
+service.pp
+
+```
+class fail2ban::service {
+  service { 'fail2ban':
+    ensure    => 'running',
+    enable    => true,
+    require   => [Package['fail2ban'], File['/etc/fail2ban/jail.local']],
+  }
+}
+```
+
+
+init.pp
+
+```
+class fail2ban {
+        include fail2ban::install
+        include fail2ban::config
+        include fail2ban::service
+}
+```
 
 
 ## Enable fail2ban
+
+Create the puppet module folders and files
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/70160048-dac7-43ac-af82-e5e121e5010b)
+
+
 
 
 ## Disable Password Authentication and Enable Public Key Authentication
