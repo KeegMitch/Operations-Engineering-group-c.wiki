@@ -349,3 +349,9 @@ logout
 
 
 ## Limit SSH Access
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/86ca0fb6-404d-4775-a639-a72999215f37)
+
+
+![image](https://github.com/KeegMitch/Operations-Engineering-group-c/assets/104882397/55ab5df2-9093-4339-b570-7c37a3aac000)
+
