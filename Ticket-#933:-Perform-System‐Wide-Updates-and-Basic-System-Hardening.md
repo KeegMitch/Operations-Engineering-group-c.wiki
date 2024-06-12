@@ -242,7 +242,7 @@ class ssh_disable_password_auth (
     'yes'
   }
 
-  augeas { 'disable_root_login':
+  augeas { 'disable_password_auth':
     context => '/files/etc/ssh/sshd_config',
     changes => [
       "set PasswordAuthentication ${password_auth}",
