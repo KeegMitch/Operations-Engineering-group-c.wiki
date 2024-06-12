@@ -1,4 +1,7 @@
-Ticket: [#933](https://rttest.ict.op.ac.nz/Ticket/Display.html?id=933)
+**Ticket:** [#933](https://rttest.ict.op.ac.nz/Ticket/Display.html?id=933)
+
+**Subtickets:** [#935](https://rttest.ict.op.ac.nz/Ticket/Display.html?id=935) , [#936](https://rttest.ict.op.ac.nz/Ticket/Display.html?id=936), [#937](https://rttest.ict.op.ac.nz/Ticket/Display.html?id=937)
+
 ## Keep SSH Updated
 
 - Inside the mgmt server, go inside this directory to create a new puppet module: `/etc/puppetlabs/code/modules`
@@ -347,6 +350,7 @@ logout
 
 ## Regularly Monitor SSH Logs using Nagios
 
+- Nagios SSH log script configured [here](https://github.com/KeegMitch/Operations-Engineering-group-c/wiki/Ticket-%23929:-Create-a-Nagios-Check-to-Monitor-SSH-Logs)
 
 ## Limit SSH Access
 
