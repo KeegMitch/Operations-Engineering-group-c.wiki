@@ -306,32 +306,35 @@ Table of all the keys we set up:
 To add your ssh key from the gateway server, do the following:
 
 ```
+# from gateway to mgmt server
 ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_gateway_mgmt
 chmod 600 ~/.ssh/id_rsa_gateway_mgmt && chmod 600 ~/.ssh/id_rsa_gateway_mgmt.pub
 ssh-copy-id -i ~/.ssh/id_rsa_gateway_mgmt.pub group-c@20.191.245.182
 ssh -i ~/.ssh/id_rsa_gateway_mgmt group-c@20.191.245.182
 logout
 
+# from gateway to db server
 ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_gateway_db
 chmod 600 ~/.ssh/id_rsa_gateway_db && chmod 600 ~/.ssh/id_rsa_gateway_db.pub
 ssh-copy-id -i ~/.ssh/id_rsa_gateway_db.pub group-c@13.75.139.150
 ssh -i ~/.ssh/id_rsa_gateway_db group-c@13.75.139.150
 logout
 
-
+# from gateway to backup server
 ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_gateway_backup
 chmod 600 ~/.ssh/id_rsa_gateway_backup && chmod 600 ~/.ssh/id_rsa_gateway_backup.pub
 ssh-copy-id -i ~/.ssh/id_rsa_gateway_backup.pub group-c@13.75.139.76
 ssh -i ~/.ssh/id_rsa_gateway_backup group-c@13.75.139.76
 logout
 
-
+# from gateway to app server
 ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_gateway_app
 chmod 600 ~/.ssh/id_rsa_gateway_app && chmod 600 ~/.ssh/id_rsa_gateway_app.pub
 ssh-copy-id -i ~/.ssh/id_rsa_gateway_app.pub group-c@13.75.139.57
 ssh -i ~/.ssh/id_rsa_gateway_app group-c@13.75.139.57
 logout
 
+# from gateway to offsite/storage server
 ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_gateway_offsite
 chmod 600 ~/.ssh/id_rsa_gateway_offsite && chmod 600 ~/.ssh/id_rsa_gateway_offsite.pub
 ssh-copy-id -i ~/.ssh/id_rsa_gateway_offsite.pub group-c@20.211.153.89
